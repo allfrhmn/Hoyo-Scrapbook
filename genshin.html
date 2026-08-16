@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <!-- ===================================== -->
+    <!-- Meta -->
+    <!-- ===================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Personal HoYoverse Character Scrapbook"
+    >
+
+    <title>
+
+        Genshin Impact | Hoyo Scrapbook
+
+    </title>
+
+    <!-- ===================================== -->
+    <!-- Bulma -->
+    <!-- ===================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"
+    >
+
+    <!-- ===================================== -->
+    <!-- Google Fonts -->
+    <!-- ===================================== -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- ===================================== -->
+    <!-- Base -->
+    <!-- ===================================== -->
+
+    <link 
+        rel="stylesheet" 
+        href="css/base/reset.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/base/variables.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/base/variables-genshin.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/base/typography.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/base/global.css"
+    >
+
+    <!-- ===================================== -->
+    <!-- Components -->
+    <!-- ===================================== -->
+    
+    <link 
+        rel="stylesheet" 
+        href="css/components/navbar.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/button.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/birthday-calendar.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/pagination.css"
+    >
+    
+    <link 
+    rel="stylesheet" 
+    href="css/components/footer.css"
+    >
+    
+    <!-- ===================================== -->
+    <!-- Pages -->
+    <!-- ===================================== -->
+    
+    <link
+    rel="stylesheet"
+    href="css/pages/genshin/hero.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/pages/genshin/summary.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/pages/genshin/toolbar.css"
+    >
+
+
+    <link 
+        rel="stylesheet" 
+        href="css/pages/genshin/card.css"
+    >
+
+
+    <link 
+        rel="stylesheet" 
+        href="css/pages/genshin/grid.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- ===================================== -->
+    <!-- Header -->
+    <!-- ===================================== -->
+
+    <header
+        class="site-header"
+    >
+
+        <nav
+            class="navbar"
+            id="navbar"
+        >
+
+        </nav>
+
+    </header>
+
+    <!-- ===================================== -->
+    <!-- Main -->
+    <!-- ===================================== -->
+
+    <main
+        class="site-main"
+    >
+
+        <!-- ===================================== -->
+        <!-- Hero -->
+        <!-- ===================================== -->
+
+        <section
+            id="hero"
+            class="hero-section"
+        >
+
+            <div class="container">
+
+                <div class="hero-content">
+
+                    <!-- ===================================== -->
+                    <!-- Hero Text -->
+                    <!-- ===================================== -->
+
+                    <div class="hero-text">
+
+                        <p class="hero-eyebrow">
+                            Characters Archive
+                        </p>
+
+                        <h1 class="hero-title">
+                            Genshin Impact
+                        </h1>
+
+                        <p class="hero-description">
+                            Browse every collected character from Teyvat.
+                        </p>
+
+                        <div class="hero-actions">
+
+                            <a
+                                href="#toolbar"
+                                class="btn btn-primary"
+                            >
+                                Browse Characters
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- ===================================== -->
+                    <!-- Hero Media -->
+                    <!-- ===================================== -->
+
+                    <div class="hero-media">
+
+                        <div class="hero-media-card">
+
+                            <span class="hero-media-label">
+                                Teyvat Archive
+                            </span>
+
+                            <span class="hero-media-title">
+                                Character Collection
+                            </span>
+
+                            <span class="hero-media-subtitle">
+                                An ongoing scrapbook of collected characters.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- Summary -->
+        <!-- ===================================== -->
+
+        <section
+            id="summary"
+            class="summary-section"
+        >
+
+            <div class="container">
+
+                <!-- ===================================== -->
+                <!-- Summary Header -->
+                <!-- ===================================== -->
+
+                <div class="summary-header">
+
+                    <p class="summary-eyebrow">
+                        Collection Overview
+                    </p>
+
+                    <h2 class="summary-title">
+                        Genshin Collection
+                    </h2>
+
+                    <p class="summary-description">
+                        A quick overview of the characters currently available in the archive.
+                    </p>
+
+                </div>
+
+                <!-- ===================================== -->
+                <!-- Summary Grid -->
+                <!-- ===================================== -->
+
+                <div class="summary-grid">
+
+                    <article class="summary-card">
+                        
+                        <span class="summary-icon">
+                            ◈
+                        </span>
+
+                        <h3
+                            id="totalCharacters"
+                            class="summary-value"
+                        >
+                            0
+                        </h3>
+
+                        <p class="summary-label">
+                            Total Characters
+                        </p>
+
+                    </article>
+
+                    <article class="summary-card">
+
+                        <span class="summary-icon">
+                            5★
+                        </span>
+
+                        <h3
+                            id="fiveStarCharacters"
+                            class="summary-value"
+                        >
+                            0
+                        </h3>
+
+                        <p class="summary-label">
+                            5-Star Characters
+                        </p>
+
+                    </article>
+
+                    <article class="summary-card">
+                        
+                        <span class="summary-icon">
+                            4★
+                        </span>
+
+                        <h3
+                            id="fourStarCharacters"
+                            class="summary-value"
+                        >
+                            0
+                        </h3>
+
+                        <p class="summary-label">
+                            4-Star Characters
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- Birthday Calendar -->
+        <!-- ===================================== -->
+
+        <section
+            id="birthday"
+            class="birthday-calendar-section"
+        >
+
+            <div class="container">
+
+                <div
+                    id="birthdayCalendar"
+                    class="birthday-calendar"
+                >
+
+                    <!-- ===================================== -->
+                    <!-- Header -->
+                    <!-- ===================================== -->
+
+                    <div class="birthday-calendar-header">
+
+                        <div class="birthday-calendar-heading">
+
+                            <p class="birthday-calendar-eyebrow">
+
+                                Character Birthdays
+
+                            </p>
+
+                            <h2 class="birthday-calendar-title">
+
+                                Birthday Calendar
+
+                            </h2>
+
+                            <p class="birthday-calendar-description">
+
+                                Browse character birthdays throughout the year.
+
+                            </p>
+
+                        </div>
+
+                        <!-- ===================================== -->
+                        <!-- Navigation -->
+                        <!-- ===================================== -->
+
+                        <div class="birthday-calendar-navigation">
+
+                            <button
+                                type="button"
+                                id="birthdayPrevious"
+                                class="birthday-calendar-button"
+                                aria-label="Previous month"
+                            >
+
+                                ◀
+
+                            </button>
+
+                            <button
+                                type="button"
+                                id="birthdayToday"
+                                class="birthday-calendar-today"
+                            >
+
+                                Today
+
+                            </button>
+
+                            <button
+                                type="button"
+                                id="birthdayNext"
+                                class="birthday-calendar-button"
+                                aria-label="Next month"
+                            >
+
+                                ▶
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- ===================================== -->
+                    <!-- Calendar -->
+                    <!-- ===================================== -->
+
+                    <div class="birthday-calendar-month">
+
+                        <!-- Month Heading -->
+
+                        <div class="birthday-calendar-month-heading">
+
+                            <h3
+                                id="birthdayMonthTitle"
+                                class="birthday-calendar-month-title"
+                            >
+
+                            </h3>
+
+                        </div>
+
+                        <!-- Weekdays -->
+
+                        <div
+                            id="birthdayWeekdays"
+                            class="birthday-calendar-weekdays"
+                        >
+
+                        </div>
+
+                        <!-- Days -->
+
+                        <div
+                            id="birthdayDays"
+                            class="birthday-calendar-days"
+                        >
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- Toolbar -->
+        <!-- ===================================== -->
+
+        <section
+            id="toolbar"
+            class="toolbar-section"
+        >
+
+            <div class="container">
+
+                <!-- ===================================== -->
+                <!-- Toolbar Header -->
+                <!-- ===================================== -->
+
+                <div class="toolbar-header">
+
+                    <p class="toolbar-eyebrow">
+                        Character Explorer
+                    </p>
+
+                    <h2 class="toolbar-title">
+                        Browse Characters
+                    </h2>
+
+                    <p class="toolbar-description">
+                        Search, filter, and sort every playable character from Teyvat.
+                    </p>
+
+                </div>
+
+                <!-- ===================================== -->
+                <!-- Toolbar Card -->
+                <!-- ===================================== -->
+
+                <div class="toolbar-card">
+
+                    <!-- ===================================== -->
+                    <!-- Search -->
+                    <!-- ===================================== -->
+
+                    <div class="toolbar-search">
+
+                        <label
+                            for="searchInput"
+                            class="toolbar-label"
+                        >
+                            Search Character
+                        </label>
+
+                        <div class="toolbar-search-field">
+
+                            <span
+                                class="toolbar-search-icon"
+                                aria-hidden="true"
+                            >
+                                ⌕
+                            </span>
+
+                            <input
+                                id="searchInput"
+                                class="toolbar-input"
+                                type="search"
+                                placeholder="Search character..."
+                                autocomplete="off"
+                            >
+
+                        </div>
+
+                    </div>
+
+                    <!-- ===================================== -->
+                    <!-- Controls -->
+                    <!-- ===================================== -->
+
+                    <div class="toolbar-controls">
+
+                        <!-- Filters -->
+
+                        <div class="toolbar-filters">
+
+                            <div class="toolbar-field">
+
+                                <label
+                                    for="elementFilter"
+                                    class="toolbar-label"
+                                >
+                                    Element
+                                </label>
+
+                                <select
+                                    id="elementFilter"
+                                    class="toolbar-select"
+                                >
+
+                                    <option value="">
+                                        All Elements
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="toolbar-field">
+
+                                <label
+                                    for="regionFilter"
+                                    class="toolbar-label"
+                                >
+                                    Region
+                                </label>
+
+                                <select
+                                    id="regionFilter"
+                                    class="toolbar-select"
+                                >
+
+                                    <option value="">
+                                        All Regions
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="toolbar-field">
+
+                                <label
+                                    for="qualityFilter"
+                                    class="toolbar-label"
+                                >
+                                    Quality
+                                </label>
+
+                                <select
+                                    id="qualityFilter"
+                                    class="toolbar-select"
+                                >
+
+                                    <option value="">
+                                        All Qualities
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Actions -->
+
+                        <div class="toolbar-actions">
+
+                            <div class="toolbar-field">
+
+                                <label
+                                    for="sortSelect"
+                                    class="toolbar-label"
+                                >
+                                    Sort By
+                                </label>
+
+                                <select
+                                    id="sortSelect"
+                                    class="toolbar-select"
+                                >
+
+                                    <option value="az">
+                                        Name (A → Z)
+                                    </option>
+
+                                    <option value="za">
+                                        Name (Z → A)
+                                    </option>
+
+                                    <option value="quality-desc">
+                                        Highest Quality
+                                    </option>
+
+                                    <option value="quality-asc">
+                                        Lowest Quality
+                                    </option>
+
+                                    <option value="release-desc">
+                                        Newest Release
+                                    </option>
+
+                                    <option value="release-asc">
+                                        Oldest Release
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                            <button
+                                id="resetButton"
+                                class="btn btn-secondary toolbar-reset"
+                            >
+                                Reset
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- Grid -->
+        <!-- ===================================== -->
+
+        <section
+            id="grid"
+            class="grid-section"
+        >
+
+            <div class="container">
+
+                <!-- ===================================== -->
+                <!-- Grid Header -->
+                <!-- ===================================== -->
+
+                <div class="grid-header">
+
+                    <p class="grid-eyebrow">
+                        Character Archive
+                    </p>
+
+                    <h2 class="grid-title">
+                        Collected Characters
+                    </h2>
+
+                    <p class="grid-description">
+                        Browse the complete collection of playable characters from Teyvat.
+                    </p>
+
+                </div>
+
+                <!-- ===================================== -->
+                <!-- Character Grid -->
+                <!-- ===================================== -->
+
+                <div
+                    id="characterGrid"
+                    class="character-grid"
+                >
+
+                    <!-- Empty State -->
+
+                    <div class="grid-empty">
+
+                        <span
+                            class="grid-empty-icon"
+                            aria-hidden="true"
+                        >
+                            🎴
+                        </span>
+
+                        <h3 class="grid-empty-title">
+                            Character Grid
+                        </h3>
+
+                        <p class="grid-empty-description">
+                            Character cards will appear here once the collection is loaded.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+            Pagination
+        ===================================== -->
+
+        <section
+            class="pagination-wrapper"
+        >
+
+            <button
+
+                id="previousPage"
+
+                class="pagination-button"
+
+            >
+
+                ◀
+
+            </button>
+
+            <div
+
+                id="paginationNumbers"
+
+                class="pagination-numbers"
+
+            ></div>
+
+            <button
+
+                id="nextPage"
+
+                class="pagination-button"
+
+            >
+
+                ▶
+
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- ===================================== -->
+    <!-- Footer -->
+    <!-- ===================================== -->
+
+    <footer
+        class="site-footer"
+        id="footer"
+    >
+
+        <div 
+            class="footer-container"
+        >
+
+        </div>
+
+    </footer>
+
+
+    <!-- ===================================== -->
+    <!-- Config -->
+    <!-- ===================================== -->
+
+    <script src="js/config/config.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Utilities -->
+    <!-- ===================================== -->
+
+    <script src="js/utils/helper.js"></script>
+    
+    <script src="js/utils/formatter.js"></script>
+    
+    
+    <script src="js/utils/validator.js"></script>
+    
+    <!-- ===================================== -->
+    <!-- Services -->
+    <!-- ===================================== -->
+    
+    <script src="js/services/genshin.js"></script>
+    
+    <!-- ===================================== -->
+    <!-- Storage -->
+    <!-- ===================================== -->
+    
+    <script src="js/storage/collection.js"></script>
+    
+    <script src="js/storage/progress.js"></script>
+    
+    <script src="js/storage/statistics.js"></script>
+    
+    <!-- ===================================== -->
+    <!-- Filters -->
+    <!-- ===================================== -->
+    
+    <script src="js/filters/search.js"></script>
+    
+    <script src="js/filters/filter.js"></script>
+    
+    <script src="js/filters/sort.js"></script>
+    
+    <script src="js/filters/pipeline.js"></script>
+    
+    <!-- ===================================== -->
+    <!-- Components -->
+    <!-- ===================================== -->
+    
+    <script src="js/components/navbar.js"></script>
+    
+    <script src="js/components/birthday-calendar.js"></script>
+
+    <script src="js/components/pagination.js"></script>
+
+    <script src="js/components/footer.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Page -->
+    <!-- ===================================== -->
+
+    <script src="js/pages/genshin.js"></script>
+
+</body>
+
+</html>

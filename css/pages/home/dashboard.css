@@ -1,0 +1,141 @@
+/* =====================================
+   Dashboard Section
+===================================== */
+
+.dashboard-section {
+
+    position: relative;
+
+    padding: 6rem 0;
+
+}
+
+/* =====================================
+   Grid
+===================================== */
+
+.dashboard-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 2rem;
+
+}
+
+/* =====================================
+   Card
+===================================== */
+
+.dashboard-card {
+
+    background: var(--glass-background);
+
+    backdrop-filter: var(--glass-backdrop);
+
+    -webkit-backdrop-filter: var(--glass-backdrop);
+
+    border: 1px solid var(--glass-border);
+
+    border-radius: var(--radius-xl);
+
+    box-shadow: var(--shadow-card);
+
+    transition: var(--transition-normal);
+
+    overflow: hidden;
+
+}
+
+.dashboard-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: rgba(106,168,255,.35);
+
+    box-shadow: var(--shadow-glow-primary);
+
+}
+
+/* =====================================
+   Content
+===================================== */
+
+.dashboard-card .card-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: .75rem;
+
+    min-height: 180px;
+
+    text-align: center;
+
+    padding: 2rem;
+
+}
+
+/* =====================================
+   Label
+===================================== */
+
+.dashboard-label {
+
+    font-size: .9rem;
+
+    font-weight: 600;
+
+    letter-spacing: .08em;
+
+    text-transform: uppercase;
+
+    color: var(--color-text-muted);
+
+}
+
+/* =====================================
+   Value
+===================================== */
+
+.dashboard-value {
+
+    font-size: clamp(2rem, 4vw, 3rem);
+
+    font-weight: 700;
+
+    color: var(--color-primary);
+
+    line-height: 1;
+
+}
+
+/* =====================================
+   Responsive
+===================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .dashboard-grid {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+@media screen and (max-width: 640px) {
+
+    .dashboard-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}

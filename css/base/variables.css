@@ -1,0 +1,135 @@
+/* =====================================
+   Colors
+===================================== */
+
+:root {
+
+    /* Primary */
+
+    --color-primary: #6aa8ff;
+    --color-primary-hover: #82b8ff;
+
+    /* Secondary */
+
+    --color-secondary: #9d7dff;
+    --color-secondary-hover: #b296ff;
+
+    /* Accent */
+
+    --color-accent: #54d8ff;
+    --color-success: #65f0b2;
+    --color-warning: #ffd166;
+    --color-danger: #ff6b81;
+
+    /* Background */
+
+    --color-background: #050814;
+    --color-surface: #101827;
+    --color-surface-light: #172033;
+
+    /* Text */
+
+    --color-text: #f5f8ff;
+    --color-text-muted: #b6c2dd;
+
+}
+
+/* =====================================
+   Glassmorphism
+===================================== */
+
+:root {
+
+    --glass-background: rgba(255,255,255,.08);
+
+    --glass-background-hover: rgba(255,255,255,.12);
+
+    --glass-border: rgba(255,255,255,.16);
+
+    --glass-backdrop: blur(18px);
+
+}
+
+/* =====================================
+   Glow
+===================================== */
+
+:root {
+
+    --shadow-glow-primary:
+
+        0 0 20px rgba(106,168,255,.35);
+
+    --shadow-glow-secondary:
+
+        0 0 20px rgba(157,125,255,.30);
+
+    --shadow-card:
+
+        0 12px 35px rgba(0,0,0,.35);
+
+}
+
+/* =====================================
+   Radius
+===================================== */
+
+:root {
+
+    --radius-xs: .5rem;
+
+    --radius-sm: .75rem;
+
+    --radius-md: 1rem;
+
+    --radius-lg: 1.5rem;
+
+    --radius-xl: 2rem;
+
+}
+
+/* =====================================
+   Spacing
+===================================== */
+
+:root {
+
+    --space-xs: .5rem;
+
+    --space-sm: .75rem;
+
+    --space-md: 1rem;
+
+    --space-lg: 1.5rem;
+
+    --space-xl: 2rem;
+
+    --space-2xl: 3rem;
+
+}
+
+/* =====================================
+   Layout
+===================================== */
+
+:root {
+
+    --container-width: 1200px;
+
+    --navbar-height: 80px;
+
+}
+
+/* =====================================
+   Transition
+===================================== */
+
+:root {
+
+    --transition-fast: .2s ease;
+
+    --transition-normal: .3s ease;
+
+    --transition-slow: .45s ease;
+
+}

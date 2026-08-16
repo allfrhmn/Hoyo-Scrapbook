@@ -1,0 +1,244 @@
+# HoYoverse Character Scrapbook
+
+A personal fan-made scrapbook for collecting and organizing characters from
+HoYoverse games.
+
+Currently supported:
+
+- Genshin Impact
+- Zenless Zone Zero
+
+This project is designed primarily as a personal, local-first scrapbook and
+frontend development project.
+
+---
+
+## ✨ Overview
+
+HoYoverse Character Scrapbook is a frontend application for browsing,
+organizing, and managing a personal collection of characters from supported
+HoYoverse games.
+
+The project provides dedicated archive pages for each game, character detail
+pages, a centralized collection dashboard, local collection management,
+JSON backup functionality, and PDF export.
+
+The project does not use a backend or external database for collection
+management.
+
+---
+
+## 🎮 Supported Games
+
+### Genshin Impact
+
+The Genshin Impact archive provides information such as:
+
+- Character name
+- Element
+- Region
+- Quality
+- Release version
+- Release date
+- Portrait
+- Full Wish artwork
+- Collection status
+
+### Zenless Zone Zero
+
+The Zenless Zone Zero archive provides information such as:
+
+- Agent name
+- Attribute
+- Faction
+- Rank
+- Release version
+- Release date
+- Portrait
+- Mindscape artwork
+- Collection status
+
+---
+
+## 🌟 Features
+
+### Character Archives
+
+Separate archive pages are available for each supported game.
+
+- Genshin Impact character archive
+- Zenless Zone Zero agent archive
+
+Each archive uses responsive character cards with game-specific metadata.
+
+---
+
+### 🔎 Search
+
+Search characters and agents by name.
+
+---
+
+### 🏷️ Filters
+
+#### Genshin Impact
+
+- Element
+- Region
+- Quality
+
+#### Zenless Zone Zero
+
+- Attribute
+- Faction
+- Rank
+
+#### Collection
+
+The centralized collection page provides combined filters for the supported
+games.
+
+---
+
+### ↕️ Sorting
+
+Available sorting options include:
+
+- Name A → Z
+- Name Z → A
+- Highest Quality / Rank
+- Lowest Quality / Rank
+- Newest Release
+- Oldest Release
+
+---
+
+### ❤️ Collection System
+
+Characters can be marked as collected from their respective archive pages.
+
+The collected characters are then available through the centralized
+Collection page.
+
+---
+
+### 👤 Collection Owner
+
+The collection supports an owner name so the scrapbook can identify the owner
+of the current collection.
+
+---
+
+### 📊 Collection Dashboard
+
+The Collection page provides an overview of the current collection:
+
+- Total Collection
+- Genshin Impact Collection
+- Zenless Zone Zero Collection
+- Completion percentage
+
+---
+
+### 📄 Character Detail
+
+Each character has a dedicated detail page.
+
+The detail page contains:
+
+- Character portrait
+- Character name
+- Character description
+- Character gallery
+- Character information
+- Collection statistics
+
+Artwork shown in the gallery depends on the supported game.
+
+For example:
+
+- Genshin Impact → Full Wish artwork
+- Zenless Zone Zero → Mindscape artwork
+
+---
+
+### 💾 JSON Import & Export
+
+The collection can be exported to JSON for local backup.
+
+Previously exported collection data can also be imported again.
+
+This allows the collection to be backed up without requiring a database or
+online account.
+
+---
+
+### 📑 PDF Export
+
+The collection can be exported as a formatted PDF document.
+
+The PDF generator is separated into multiple modules for:
+
+- Document configuration
+- Theme
+- Image processing
+- Layout
+- Statistics
+- Cover
+- Summary
+- Collection cards
+- Footer
+- PDF export
+
+---
+
+### 📱 Responsive UI
+
+The interface is designed to adapt to different screen sizes.
+
+The archive, collection, character detail, and shared components use
+responsive layouts throughout the project.
+
+---
+
+## 🧩 Shared UI
+
+The project uses shared UI patterns between pages, including:
+
+- Navbar
+- Footer
+- Buttons
+- Badges
+- Section headers
+- Pagination
+- Character cards
+- Collection cards
+
+Game-specific pages reuse the same overall UI structure while displaying
+their own metadata.
+
+---
+
+# 📚 Documentation
+
+More detailed project documentation is available inside the `docs/` directory.
+
+### API
+
+Technical information related to the project's API/data sources.
+
+[Read API Documentation](docs/API.md)
+
+### Folder Structure
+
+A detailed explanation of the project's directory and file organization.
+
+[Read Folder Structure](docs/FolderStructure.md)
+
+### JSON Schema
+
+Documentation for the structure of the character and agent JSON data.
+
+[Read JSON Schema](docs/JSON%20Schema.md)
+
+---

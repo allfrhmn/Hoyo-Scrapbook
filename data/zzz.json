@@ -1,0 +1,842 @@
+[
+    {
+        "id": 2001,
+        "slug": "alexandrina-sebastiane",
+        "name": "Alexandrina Sebastiane",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "electric",
+        "specialty": "support",
+        "faction": "victoria-housekeeping-co.",
+        "birthday": "09-23",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2002,
+        "slug": "anby-demara",
+        "name": "Anby Demara",
+        "gender": "female",
+        "rank": "a",
+        "attribute": "electric",
+        "specialty": "stun",
+        "faction": "cunning-hares",
+        "birthday": "02-20",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2003,
+        "slug": "anton-ivanov",
+        "name": "Anton Ivanov",
+        "gender": "male",
+        "rank": "a",
+        "attribute": "electric",
+        "specialty": "attack",
+        "faction": "belobog-heavy-industries",
+        "birthday": "05-02",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2004,
+        "slug": "ben-bigger",
+        "name": "Ben Bigger",
+        "gender": "male",
+        "rank": "a",
+        "attribute": "fire",
+        "specialty": "defense",
+        "faction": "belobog-heavy-industries",
+        "birthday": "12-23",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2005,
+        "slug": "billy-kid",
+        "name": "Billy Kid",
+        "gender": "male",
+        "rank": "a",
+        "attribute": "physical",
+        "specialty": "attack",
+        "faction": "cunning-hares",
+        "birthday": "11-25",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2006,
+        "slug": "corin-wickes",
+        "name": "Corin Wickes",
+        "gender": "female",
+        "rank": "a",
+        "attribute": "physical",
+        "specialty": "attack",
+        "faction": "victoria-housekeeping-co.",
+        "birthday": "06-02",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2007,
+        "slug": "ellen-joe",
+        "name": "Ellen Joe",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "ice",
+        "specialty": "attack",
+        "faction": "victoria-housekeeping-co.",
+        "birthday": "01-04",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2008,
+        "slug": "grace-howard",
+        "name": "Grace Howard",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "electric",
+        "specialty": "anomaly",
+        "faction": "belobog-heavy-industries",
+        "birthday": "04-14",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2009,
+        "slug": "koleda-belobog",
+        "name": "Koleda Belobog",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "fire",
+        "specialty": "stun",
+        "faction": "belobog-heavy-industries",
+        "birthday": "08-10",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2010,
+        "slug": "luciana-de-montefio",
+        "name": "Luciana de Montefio",
+        "gender": "female",
+        "rank": "a",
+        "attribute": "fire",
+        "specialty": "support",
+        "faction": "sons-of-calydon",
+        "birthday": "08-14",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2011,
+        "slug": "nekomiya-mana",
+        "name": "Nekomiya Mana",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "physical",
+        "specialty": "attack",
+        "faction": "cunning-hares",
+        "birthday": "07-30",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2012,
+        "slug": "nicole-demara",
+        "name": "Nicole Demara",
+        "gender": "female",
+        "rank": "a",
+        "attribute": "ether",
+        "specialty": "support",
+        "faction": "cunning-hares",
+        "birthday": "11-11",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2013,
+        "slug": "piper-wheel",
+        "name": "Piper Wheel",
+        "gender": "female",
+        "rank": "a",
+        "attribute": "physical",
+        "specialty": "anomaly",
+        "faction": "sons-of-calydon",
+        "birthday": "10-21",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2014,
+        "slug": "soldier-11",
+        "name": "Soldier 11",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "fire",
+        "specialty": "attack",
+        "faction": "obol-squad",
+        "birthday": "03-21",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2015,
+        "slug": "soukaku",
+        "name": "Soukaku",
+        "gender": "female",
+        "rank": "a",
+        "attribute": "ice",
+        "specialty": "stun",
+        "faction": "hollow-special-operations-section-6",
+        "birthday": "01-01",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2016,
+        "slug": "von-lycaon",
+        "name": "Von Lycaon",
+        "gender": "male",
+        "rank": "s",
+        "attribute": "ice",
+        "specialty": "stun",
+        "faction": "victoria-housekeeping-co.",
+        "birthday": "10-04",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-04"
+    },
+    
+    {
+        "id": 2017,
+        "slug": "zhu-yuan",
+        "name": "Zhu Yuan",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "ether",
+        "specialty": "attack",
+        "faction": "criminal-investigation-special-response-team",
+        "birthday": "09-01",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2024-07-24"
+    },
+
+    {
+        "id": 2018,
+        "slug": "qingyi",
+        "name": "Qingyi",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "electric",
+        "specialty": "stun",
+        "faction": "criminal-investigation-special-response-team",
+        "birthday": "01-01",
+        "version": "1.1",
+        "orderVersion": 11,
+        "releaseDate": "2024-08-14"
+    },
+
+    {
+        "id": 2019,
+        "slug": "jane-doe",
+        "name": "Jane Doe",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "physical",
+        "specialty": "anomaly",
+        "faction": "criminal-investigation-special-response-team",
+        "birthday": "02-16",
+        "version": "1.1",
+        "orderVersion": 11,
+        "releaseDate": "2024-09-04"
+    },
+
+    {
+        "id": 2020,
+        "slug": "seth-lowell",
+        "name": "Seth Lowel",
+        "gender": "male",
+        "rank": "a",
+        "attribute": "electric",
+        "specialty": "defense",
+        "faction": "criminal-investigation-special-response-team",
+        "birthday": "04-08",
+        "version": "1.1",
+        "orderVersion": 11,
+        "releaseDate": "2024-09-04"
+    },
+
+    {
+        "id": 2021,
+        "slug": "caesar-king",
+        "name": "Caesar King",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "physical",
+        "specialty": "defense",
+        "faction": "sons-of-calydon",
+        "birthday": "03-16",
+        "version": "1.2",
+        "orderVersion": 12,
+        "releaseDate": "2024-09-25"
+    },
+
+    {
+        "id": 2022,
+        "slug": "burnice-white",
+        "name": "Burnice White",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "fire",
+        "specialty": "anomaly",
+        "faction": "sons-of-calydon",
+        "birthday": "05-23",
+        "version": "1.2",
+        "orderVersion": 12,
+        "releaseDate": "2024-10-16"
+    },
+
+    {
+        "id": 2023,
+        "slug": "tsukishiro-yanagi",
+        "name": "Tsukishiro Yanagi",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "electric",
+        "specialty": "anomaly",
+        "faction": "hollow-special-operations-section-6",
+        "birthday": "09-21",
+        "version": "1.3",
+        "orderVersion": 13,
+        "releaseDate": "2024-11-08"
+    },
+
+    {
+        "id": 2024,
+        "slug": "lighter",
+        "name": "Lighter",
+        "gender": "male",
+        "rank": "s",
+        "attribute": "electric",
+        "specialty": "stun",
+        "faction": "sons-of-calydon",
+        "birthday": "12-27",
+        "version": "1.3",
+        "orderVersion": 13,
+        "releaseDate": "2024-11-27"
+    },
+
+    {
+        "id": 2025,
+        "slug": "asaba-harumasa",
+        "name": "Asaba Harumasa",
+        "gender": "male",
+        "rank": "s",
+        "attribute": "electric",
+        "specialty": "attack",
+        "faction": "hollow-special-operations-section-6",
+        "birthday": "07-19",
+        "version": "1.4",
+        "orderVersion": 14,
+        "releaseDate": "2024-12-18"
+    },
+
+    {
+        "id": 2026,
+        "slug": "hoshimi-miyabi",
+        "name": "Hoshimi Miyabi",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "frost",
+        "specialty": "anomaly",
+        "faction": "hollow-special-operations-section-6",
+        "birthday": "06-19",
+        "version": "1.4",
+        "orderVersion": 14,
+        "releaseDate": "2024-12-18"
+    },
+
+    {
+        "id": 2027,
+        "slug": "astra-yao",
+        "name": "Astra Yao",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "ether",
+        "specialty": "support",
+        "faction": "stars-of-lyra",
+        "birthday": "01-31",
+        "version": "1.5",
+        "orderVersion": 15,
+        "releaseDate": "2025-01-22"
+    },
+
+    {
+        "id": 2028,
+        "slug": "evelyn-chevalier",
+        "name": "Evelyn Chevalier",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "fire",
+        "specialty": "attack",
+        "faction": "stars-of-lyra",
+        "birthday": "10-07",
+        "version": "1.5",
+        "orderVersion": 15,
+        "releaseDate": "2025-02-12"
+    },
+
+    {
+        "id": 2029,
+        "slug": "pulchra-fellini",
+        "name": "Pulchra Fellini",
+        "gender": "female",
+        "rank": "a",
+        "attribute": "physical",
+        "specialty": "stun",
+        "faction": "sons-of-calydon",
+        "birthday": "06-19",
+        "version": "1.6",
+        "orderVersion": 16,
+        "releaseDate": "2025-03-12"
+    },
+
+    {
+        "id": 2030,
+        "slug": "soldier-0-anby",
+        "name": "Soldier 0 - Anby",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "electric",
+        "specialty": "attack",
+        "faction": "defense-force-silver-squad",
+        "birthday": "02-20",
+        "version": "1.6",
+        "orderVersion": 16,
+        "releaseDate": "2025-03-12"
+    },
+
+    {
+        "id": 2031,
+        "slug": "trigger",
+        "name": "Trigger",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "electric",
+        "specialty": "stun",
+        "faction": "obol-squad",
+        "birthday": "04-21",
+        "version": "1.6",
+        "orderVersion": 16,
+        "releaseDate": "2025-04-02"
+    },
+
+    {
+        "id": 2032,
+        "slug": "vivian-banshee",
+        "name": "Vivian Banshee",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "ether",
+        "specialty": "anomaly",
+        "faction": "mockingbird",
+        "birthday": "04-10",
+        "version": "1.7",
+        "orderVersion": 17,
+        "releaseDate": "2025-04-23"
+    },
+
+    {
+        "id": 2033,
+        "slug": "hugo-vlad",
+        "name": "Hugo Vlad",
+        "gender": "male",
+        "rank": "s",
+        "attribute": "ice",
+        "specialty": "attack",
+        "faction": "mockingbird",
+        "birthday": "08-20",
+        "version": "1.7",
+        "orderVersion": 17,
+        "releaseDate": "2025-05-14"
+    },
+
+    {
+        "id": 2034,
+        "slug": "pan-yinhu",
+        "name": "Pan Yinhu",
+        "gender": "male",
+        "rank": "a",
+        "attribute": "physical",
+        "specialty": "defense",
+        "faction": "yunkui-summit",
+        "birthday": "05-10",
+        "version": "2.0",
+        "orderVersion": 20,
+        "releaseDate": "2025-06-06"
+    },
+
+    {
+        "id": 2035,
+        "slug": "yixuan",
+        "name": "Yixuan",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "auric-ink",
+        "specialty": "rupture",
+        "faction": "yunkui-summit",
+        "birthday": "12-03",
+        "version": "2.0",
+        "orderVersion": 20,
+        "releaseDate": "2025-06-06"
+    },
+
+    {
+        "id": 2036,
+        "slug": "ju-fufu",
+        "name": "Ju Fufu",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "fire",
+        "specialty": "stun",
+        "faction": "yunkui-summit",
+        "birthday": "01-06",
+        "version": "2.0",
+        "orderVersion": 20,
+        "releaseDate": "2025-06-25"
+    },
+
+    {
+        "id": 2037,
+        "slug": "ukinami-yuzuha",
+        "name": "Ukinami Yuzuha",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "physical",
+        "specialty": "support",
+        "faction": "spook-shack",
+        "birthday": "11-02",
+        "version": "2.1",
+        "orderVersion": 21,
+        "releaseDate": "2025-07-16"
+    },
+
+    {
+        "id": 2038,
+        "slug": "alice-thymefield",
+        "name": "Alice Thymefield",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "physical",
+        "specialty": "anomaly",
+        "faction": "spook-shack",
+        "birthday": "08-30",
+        "version": "2.1",
+        "orderVersion": 21,
+        "releaseDate": "2024-07-04"
+    },
+
+    {
+        "id": 2039,
+        "slug": "seed",
+        "name": "Seed",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "electric",
+        "specialty": "attack",
+        "faction": "obol-squad",
+        "birthday": "11-22",
+        "version": "2.2",
+        "orderVersion": 22,
+        "releaseDate": "2025-09-04"
+    },
+
+    {
+        "id": 2040,
+        "slug": "orphie-magnusson-&-magus",
+        "name": "Orphie-Magnusson & Magus",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "fire",
+        "specialty": "attack",
+        "faction": "obol-squad",
+        "birthday": "11-03",
+        "version": "2.2",
+        "orderVersion": 22,
+        "releaseDate": "2025-09-24"
+    },
+
+    {
+        "id": 2041,
+        "slug": "komano-manato",
+        "name": "Komano Manato",
+        "gender": "male",
+        "rank": "a",
+        "attribute": "fire",
+        "specialty": "rupture",
+        "faction": "spook-shack",
+        "birthday": "01-05",
+        "version": "2.3",
+        "orderVersion": 23,
+        "releaseDate": "2025-10-15"
+    },
+
+    {
+        "id": 2042,
+        "slug": "lucia-elowen",
+        "name": "Lucia Elowen",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "ether",
+        "specialty": "support",
+        "faction": "spook-shack",
+        "birthday": "03-17",
+        "version": "2.3",
+        "orderVersion": 23,
+        "releaseDate": "2025-10-15"
+    },
+
+    {
+        "id": 2043,
+        "slug": "yidhari-murphy",
+        "name": "Yidhari Murphy",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "ice",
+        "specialty": "rupture",
+        "faction": "spook-shack",
+        "birthday": "03-19",
+        "version": "2.3",
+        "orderVersion": 23,
+        "releaseDate": "2025-11-26"
+    },
+
+    {
+        "id": 2044,
+        "slug": "dialyn",
+        "name": "Dialyn",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "physical",
+        "specialty": "stun",
+        "faction": "krampus-compliance-authority",
+        "birthday": "05-28",
+        "version": "2.4",
+        "orderVersion": 24,
+        "releaseDate": "2025-11-26"
+    },
+
+    {
+        "id": 2045,
+        "slug": "banyue",
+        "name": "Banyue",
+        "gender": "male",
+        "rank": "s",
+        "attribute": "fire",
+        "specialty": "rupture",
+        "faction": "krampus-compliance-authority",
+        "birthday": "07-24",
+        "version": "2.4",
+        "orderVersion": 24,
+        "releaseDate": "2025-12-17"
+    },
+
+    {
+        "id": 2046,
+        "slug": "ye-shunguang",
+        "name": "Ye Shunguang",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "honed-edge",
+        "specialty": "attack",
+        "faction": "yunkui-summit",
+        "birthday": "01-20",
+        "version": "2.5",
+        "orderVersion": 25,
+        "releaseDate": "2025-12-30"
+    },
+
+    {
+        "id": 2047,
+        "slug": "zhao",
+        "name": "Zhao",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "ice",
+        "specialty": "defense",
+        "faction": "krampus-compliance-authority",
+        "birthday": "10-14",
+        "version": "2.5",
+        "orderVersion": 25,
+        "releaseDate": "2025-12-30"
+    },
+
+    {
+        "id": 2048,
+        "slug": "sunna",
+        "name": "Sunna",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "physical",
+        "specialty": "support",
+        "faction": "angels-of-delusion",
+        "birthday": "07-18",
+        "version": "2.6",
+        "orderVersion": 26,
+        "releaseDate": "2026-02-06"
+    },
+
+    {
+        "id": 2049,
+        "slug": "aria",
+        "name": "Aria",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "ether",
+        "specialty": "anomaly",
+        "faction": "angels-of-delusion",
+        "birthday": "06-07",
+        "version": "2.6",
+        "orderVersion": 26,
+        "releaseDate": "2026-03-04"
+    },
+
+    {
+        "id": 2050,
+        "slug": "nangong-yu",
+        "name": "Nangong Yu",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "ether",
+        "specialty": "stun",
+        "faction": "angels-of-delusion",
+        "birthday": "09-29",
+        "version": "2.7",
+        "orderVersion": 27,
+        "releaseDate": "2026-03-24"
+    },
+
+    {
+        "id": 2051,
+        "slug": "cissia",
+        "name": "Cissia",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "electric",
+        "specialty": "attack",
+        "faction": "metropolitan-order-division",
+        "birthday": "01-10",
+        "version": "2.7",
+        "orderVersion": 27,
+        "releaseDate": "2026-04-15"
+    },
+
+    {
+        "id": 2052,
+        "slug": "promeia",
+        "name": "Promeia",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "ice",
+        "specialty": "anomaly",
+        "faction": "krampus-compliance-authority",
+        "birthday": "12-23",
+        "version": "2.8",
+        "orderVersion": 28,
+        "releaseDate": "2026-05-06"
+    },
+
+    {
+        "id": 2053,
+        "slug": "starlight-billy-kid",
+        "name": "Starlight - Billy Kid",
+        "gender": "male",
+        "rank": "s",
+        "attribute": "physical",
+        "specialty": "rupture",
+        "faction": "cunning-hares",
+        "birthday": "11-25",
+        "version": "2.8",
+        "orderVersion": 28,
+        "releaseDate": "2026-05-27"
+    },
+
+    {
+        "id": 2054,
+        "slug": "velina-airgid",
+        "name": "Velina Airgid",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "wind",
+        "specialty": "anomaly",
+        "faction": "external-strategy-department",
+        "birthday": "09-22",
+        "version": "3.0",
+        "orderVersion": 30,
+        "releaseDate": "2026-06-17"
+    },
+
+    {
+        "id": 2055,
+        "slug": "norma-hollowell",
+        "name": "Norma Hollowell",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "fire",
+        "specialty": "stun",
+        "faction": "external-strategy-department",
+        "birthday": "07-26",
+        "version": "3.0",
+        "orderVersion": 30,
+        "releaseDate": "2026-07-08"
+    },
+
+    {
+        "id": 2056,
+        "slug": "remielle-dan",
+        "name": "Remielle Dan",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "lumiflux",
+        "specialty": "anomaly",
+        "faction": "covenant-of-dayat",
+        "birthday": "03-14",
+        "version": "3.1",
+        "orderVersion": 31,
+        "releaseDate": "2026-07-29"
+    }
+
+]

@@ -1,0 +1,205 @@
+/* =====================================
+   Header
+===================================== */
+
+.site-header {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    padding: 1rem 0;
+
+}
+
+/* =====================================
+   Navbar
+===================================== */
+
+.navbar {
+
+    width: min(var(--container-width), 92%);
+
+    margin: 0 auto;
+
+    padding: 1rem 1.5rem;
+
+    background: var(--glass-background);
+
+    backdrop-filter: var(--glass-backdrop);
+
+    -webkit-backdrop-filter: var(--glass-backdrop);
+
+    border: 1px solid var(--glass-border);
+
+    border-radius: var(--radius-xl);
+
+    box-shadow: var(--shadow-card);
+
+    transition: var(--transition-normal);
+
+}
+
+.navbar:hover {
+
+    box-shadow: var(--shadow-glow-primary);
+
+}
+
+/* =====================================
+   Navbar Container
+===================================== */
+
+.navbar-container {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 2rem;
+
+}
+
+/* =====================================
+   Brand
+===================================== */
+
+.navbar-brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: .75rem;
+
+    flex-shrink: 0;
+
+}
+
+.navbar-logo {
+
+    width: 42px;
+
+    height: 42px;
+
+    object-fit: contain;
+
+}
+
+.navbar-title {
+
+    font-family: "Cinzel", serif;
+
+    font-size: 1.2rem;
+
+    font-weight: 700;
+
+    color: var(--color-text);
+
+}
+
+/* =====================================
+   Navigation
+===================================== */
+
+.navbar-navigation {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: .5rem;
+
+    flex: 1;
+
+}
+
+/* =====================================
+   Navigation Item
+===================================== */
+
+.navbar-item {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: .7rem 1rem;
+
+    border-radius: var(--radius-md);
+
+    color: var(--color-text-muted);
+
+    font-weight: 600;
+
+    transition: var(--transition-fast);
+
+}
+
+.navbar-item:hover {
+
+    background: rgba(255,255,255,.08);
+
+    color: var(--color-primary);
+
+}
+
+/* =====================================
+   Active
+===================================== */
+
+.navbar-item-active {
+
+    color: var(--color-primary);
+
+    background: rgba(106,168,255,.10);
+
+}
+
+/* =====================================
+   Actions
+===================================== */
+
+.navbar-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: .75rem;
+
+    flex-shrink: 0;
+
+}
+
+/* =====================================
+   Responsive
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .navbar-container {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .navbar-navigation {
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+    }
+
+}

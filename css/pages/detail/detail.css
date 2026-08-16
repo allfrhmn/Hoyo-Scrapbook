@@ -1,0 +1,151 @@
+/* ===================================== */
+/* Detail Page */
+/* ===================================== */
+
+
+/* ===================================== */
+/* Scroll Offset */
+/* ===================================== */
+
+.hero-section,
+.gallery-section,
+.information-section,
+.statistics-section {
+
+    scroll-margin-top:
+        80px;
+
+}
+
+
+/* ===================================== */
+/* Section Spacing */
+/* ===================================== */
+
+.gallery-section,
+.information-section,
+.statistics-section {
+
+    border-top:
+        1px solid
+        var(--border-color);
+
+}
+
+
+/* ===================================== */
+/* Responsive */
+/* ===================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* --------------------------------- */
+    /* Hero */
+    /* --------------------------------- */
+
+    .hero-content {
+
+        flex-direction:
+            column;
+
+        text-align:
+            center;
+
+        gap:
+            2rem;
+
+    }
+
+
+    .hero-text {
+
+        width:
+            100%;
+
+    }
+
+
+    .hero-description {
+
+        margin-inline:
+            auto;
+
+    }
+
+
+    .hero-actions {
+
+        justify-content:
+            center;
+
+    }
+
+
+    .hero-media {
+
+        flex:
+            0 0 auto;
+
+        width:
+            min(100%, 280px);
+
+    }
+
+
+    .hero-media img {
+
+        max-width:
+            100%;
+
+    }
+
+
+    /* --------------------------------- */
+    /* Section */
+    /* --------------------------------- */
+
+    .gallery-section,
+    .information-section,
+    .statistics-section {
+
+        scroll-margin-top:
+            70px;
+
+    }
+
+}
+
+
+/* ===================================== */
+/* Small Mobile */
+/* ===================================== */
+
+@media screen and (max-width: 576px) {
+
+    .hero-section {
+
+        padding-block:
+            3rem;
+
+    }
+
+
+    .hero-actions {
+
+        flex-direction:
+            column;
+
+        align-items:
+            stretch;
+
+    }
+
+
+    .hero-actions .btn {
+
+        width:
+            100%;
+
+    }
+
+}

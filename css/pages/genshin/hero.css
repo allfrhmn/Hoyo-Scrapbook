@@ -1,0 +1,405 @@
+/* ===================================== */
+/* Hero Section */
+/* ===================================== */
+
+.hero-section {
+
+    padding-block: 5rem 4rem;
+
+}
+
+
+/* ===================================== */
+/* Hero Content */
+/* ===================================== */
+
+.hero-content {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(320px, 0.8fr);
+
+    align-items: center;
+
+    gap: 4rem;
+
+    min-height: 460px;
+
+}
+
+
+/* ===================================== */
+/* Hero Text */
+/* ===================================== */
+
+.hero-text {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 1.25rem;
+
+}
+
+
+/* ===================================== */
+/* Eyebrow */
+/* ===================================== */
+
+.hero-eyebrow {
+
+    margin: 0;
+
+    font-size: 0.8rem;
+
+    font-weight: 700;
+
+    letter-spacing: 0.14em;
+
+    text-transform: uppercase;
+
+    color: var(--primary-color);
+
+}
+
+
+/* ===================================== */
+/* Title */
+/* ===================================== */
+
+.hero-title {
+
+    margin: 0;
+
+    max-width: 700px;
+
+    font-size:
+        clamp(2.75rem, 6vw, 4.75rem);
+
+    font-weight: 800;
+
+    line-height: 1.02;
+
+    letter-spacing: -0.035em;
+
+    color: var(--text-primary);
+
+}
+
+
+/* ===================================== */
+/* Description */
+/* ===================================== */
+
+.hero-description {
+
+    margin: 0;
+
+    max-width: 540px;
+
+    font-size: 1.05rem;
+
+    line-height: 1.7;
+
+    color: var(--text-secondary);
+
+}
+
+
+/* ===================================== */
+/* Hero Actions */
+/* ===================================== */
+
+.hero-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 1rem;
+
+    margin-top: 0.5rem;
+
+    flex-wrap: wrap;
+
+}
+
+
+/* ===================================== */
+/* Hero Media */
+/* ===================================== */
+
+.hero-media {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 420px;
+
+}
+
+
+/* ===================================== */
+/* Hero Media Card */
+/* ===================================== */
+
+.hero-media-card {
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-end;
+
+    width: min(100%, 390px);
+
+    min-height: 390px;
+
+    padding: 2rem;
+
+    overflow: hidden;
+
+    border: 1px solid
+        color-mix(
+            in srgb,
+            var(--primary-color) 35%,
+            transparent
+        );
+
+    border-radius:
+        var(--radius-lg);
+
+    background:
+
+        radial-gradient(
+            circle at 70% 25%,
+            color-mix(
+                in srgb,
+                var(--primary-color) 18%,
+                transparent
+            ),
+            transparent 35%
+        ),
+
+        linear-gradient(
+            145deg,
+            color-mix(
+                in srgb,
+                var(--primary-color) 10%,
+                var(--background-color)
+            ),
+            var(--background-color)
+        );
+
+    box-shadow:
+        0 20px 50px
+        color-mix(
+            in srgb,
+            var(--text-primary) 8%,
+            transparent
+        );
+
+}
+
+
+/* ===================================== */
+/* Decorative Circle */
+/* ===================================== */
+
+.hero-media-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+
+    height: 220px;
+
+    top: -70px;
+
+    right: -50px;
+
+    border: 1px solid
+        color-mix(
+            in srgb,
+            var(--primary-color) 45%,
+            transparent
+        );
+
+    border-radius: 50%;
+
+}
+
+
+/* ===================================== */
+/* Decorative Circle */
+/* ===================================== */
+
+.hero-media-card::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 140px;
+
+    height: 140px;
+
+    top: -30px;
+
+    right: 15px;
+
+    border: 1px solid
+        color-mix(
+            in srgb,
+            var(--primary-color) 25%,
+            transparent
+        );
+
+    border-radius: 50%;
+
+}
+
+
+/* ===================================== */
+/* Media Label */
+/* ===================================== */
+
+.hero-media-label {
+
+    position: relative;
+
+    z-index: 1;
+
+    margin-bottom: 0.75rem;
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    letter-spacing: 0.14em;
+
+    text-transform: uppercase;
+
+    color: var(--primary-color);
+
+}
+
+
+/* ===================================== */
+/* Media Title */
+/* ===================================== */
+
+.hero-media-title {
+
+    position: relative;
+
+    z-index: 1;
+
+    font-size: 1.8rem;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    color: var(--text-primary);
+
+}
+
+
+/* ===================================== */
+/* Media Subtitle */
+/* ===================================== */
+
+.hero-media-subtitle {
+
+    position: relative;
+
+    z-index: 1;
+
+    max-width: 280px;
+
+    margin-top: 0.75rem;
+
+    font-size: 0.85rem;
+
+    line-height: 1.6;
+
+    color: var(--text-secondary);
+
+}
+
+
+/* ===================================== */
+/* Responsive */
+/* ===================================== */
+
+@media (max-width: 900px) {
+
+    .hero-content {
+
+        grid-template-columns: 1fr;
+
+        gap: 3rem;
+
+        min-height: auto;
+
+    }
+
+    .hero-media {
+
+        min-height: 320px;
+
+    }
+
+    .hero-media-card {
+
+        min-height: 320px;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .hero-section {
+
+        padding-block:
+            3.5rem 3rem;
+
+    }
+
+    .hero-title {
+
+        font-size:
+            clamp(2.4rem, 12vw, 3.5rem);
+
+    }
+
+    .hero-description {
+
+        font-size: 0.95rem;
+
+    }
+
+    .hero-media-card {
+
+        min-height: 280px;
+
+        padding: 1.5rem;
+
+    }
+
+}

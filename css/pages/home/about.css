@@ -1,0 +1,105 @@
+/* =====================================
+   About Section
+===================================== */
+
+.about-section {
+
+    position: relative;
+
+    padding: 6rem 0;
+
+}
+
+/* =====================================
+   About Content
+===================================== */
+
+.about-content {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2.5rem;
+
+    padding: 3rem;
+
+    background: var(--glass-background);
+
+    backdrop-filter: var(--glass-backdrop);
+
+    -webkit-backdrop-filter: var(--glass-backdrop);
+
+    border: 1px solid var(--glass-border);
+
+    border-radius: var(--radius-xl);
+
+    box-shadow: var(--shadow-card);
+
+}
+
+/* =====================================
+   Header
+===================================== */
+
+.about-header {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: .75rem;
+
+}
+
+.about-header .section-eyebrow {
+
+    width: fit-content;
+
+}
+
+.about-header .section-title {
+
+    max-width: 640px;
+
+}
+
+/* =====================================
+   Body
+===================================== */
+
+.about-body {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 1.5rem;
+
+    max-width: 760px;
+
+}
+
+.about-body p {
+
+    color: var(--color-text-muted);
+
+    line-height: 1.9;
+
+    font-size: 1rem;
+
+}
+
+/* =====================================
+   Responsive
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .about-content {
+
+        padding: 2rem;
+
+    }
+
+}

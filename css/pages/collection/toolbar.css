@@ -1,0 +1,329 @@
+/* ===================================== */
+/* Toolbar Section */
+/* ===================================== */
+
+.toolbar-section {
+
+    padding-block: var(--space-3xl);
+
+}
+
+
+/* ===================================== */
+/* Toolbar */
+/* ===================================== */
+
+.toolbar {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2rem;
+
+    padding: 2rem;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: var(--radius-lg);
+
+    background: var(--surface-color);
+
+}
+
+
+/* ===================================== */
+/* Labels */
+/* ===================================== */
+
+.toolbar-label {
+
+    display: block;
+
+    margin-bottom: .65rem;
+
+    color: var(--text-primary);
+
+    font-size: .8rem;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+
+    text-transform: uppercase;
+
+    letter-spacing: .06em;
+
+}
+
+
+/* ===================================== */
+/* Search */
+/* ===================================== */
+
+.toolbar-search-wrapper {
+
+    width: 100%;
+
+}
+
+.toolbar-search-field {
+
+    position: relative;
+
+    width: 100%;
+
+}
+
+.toolbar-search-icon {
+
+    position: absolute;
+
+    top: 50%;
+
+    left: 1rem;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 1.25rem;
+
+    height: 1.25rem;
+
+    transform: translateY(-50%);
+
+    color: var(--text-secondary);
+
+    font-size: 1rem;
+
+    pointer-events: none;
+
+}
+
+.toolbar-search {
+
+    width: 100%;
+
+    min-height: 46px;
+
+    padding: .75rem 1rem .75rem 2.75rem;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: var(--radius-md);
+
+    background: var(--surface-color);
+
+    color: var(--text-primary);
+
+    font: inherit;
+
+}
+
+.toolbar-search::placeholder {
+
+    color: var(--text-secondary);
+
+}
+
+.toolbar-search:focus {
+
+    outline: none;
+
+    border-color: var(--primary-color);
+
+}
+
+
+/* ===================================== */
+/* Filters */
+/* ===================================== */
+
+.toolbar-filters {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(150px, 1fr)
+        minmax(220px, 1.35fr)
+        minmax(190px, 1.1fr)
+        minmax(190px, 1.1fr);
+
+    gap: 1rem;
+
+    width: 100%;
+
+}
+
+.toolbar-field {
+
+    min-width: 0;
+
+}
+
+
+/* ===================================== */
+/* Select */
+/* ===================================== */
+
+.toolbar-select {
+
+    width: 100%;
+
+    min-height: 46px;
+
+    padding: .75rem 2.5rem .75rem 1rem;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: var(--radius-md);
+
+    background-color: var(--surface-color);
+
+    color: var(--text-primary);
+
+    font: inherit;
+
+    cursor: pointer;
+
+}
+
+.toolbar-select:focus {
+
+    outline: none;
+
+    border-color: var(--primary-color);
+
+}
+
+
+/* ===================================== */
+/* Dropdown Options */
+/* ===================================== */
+
+.toolbar-select option {
+
+    background: #ffffff;
+
+    color: #222222;
+
+}
+
+/* ===================================== */
+/* Collection Owner */
+/* ===================================== */
+
+.toolbar-owner {
+
+    width: 100%;
+
+}
+
+.toolbar-input {
+
+    width: 100%;
+
+    min-height: 46px;
+
+    padding: .75rem 1rem;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: var(--radius-md);
+
+    background-color: var(--surface-color);
+
+    color: var(--text-primary);
+
+    font: inherit;
+
+}
+
+.toolbar-input::placeholder {
+
+    color: var(--text-secondary);
+
+}
+
+.toolbar-input:focus {
+
+    outline: none;
+
+    border-color: var(--primary-color);
+
+}
+
+
+/* ===================================== */
+/* Actions */
+/* ===================================== */
+
+.toolbar-actions {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: .75rem;
+
+    flex-wrap: wrap;
+
+}
+
+.toolbar-actions .btn {
+
+    min-height: 44px;
+
+    white-space: nowrap;
+
+}
+
+
+/* ===================================== */
+/* Responsive */
+/* ===================================== */
+
+@media screen and (max-width: 1100px) {
+
+    .toolbar-filters {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+@media screen and (max-width: 700px) {
+
+    .toolbar {
+
+        padding: 1.5rem;
+
+    }
+
+    .toolbar-filters {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .toolbar-actions {
+
+        justify-content: stretch;
+
+    }
+
+    .toolbar-actions .btn {
+
+        flex: 1 1 180px;
+
+    }
+
+}

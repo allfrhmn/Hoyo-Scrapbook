@@ -1,0 +1,359 @@
+/* ===================================== */
+/* Hero Section */
+/* ===================================== */
+
+.hero-section {
+
+    padding-block:
+        var(--space-2xl);
+
+}
+
+/* ===================================== */
+/* Hero Content */
+/* ===================================== */
+
+.hero-content {
+
+    display: grid;
+
+    grid-template-columns:
+        1.2fr .8fr;
+
+    align-items: center;
+
+    gap:
+        var(--space-2xl);
+
+    min-height:
+        420px;
+
+}
+
+/* ===================================== */
+/* Hero Text */
+/* ===================================== */
+
+.hero-text {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap:
+        var(--space-lg);
+
+}
+
+/* ===================================== */
+/* Eyebrow */
+/* ===================================== */
+
+.hero-eyebrow {
+
+    font-size:
+        .9rem;
+
+    font-weight:
+        700;
+
+    text-transform:
+        uppercase;
+
+    letter-spacing:
+        .12em;
+
+    color:
+        var(--primary-color);
+
+}
+
+/* ===================================== */
+/* Title */
+/* ===================================== */
+
+.hero-title {
+
+    font-family:
+        "Cinzel",
+        serif;
+
+    font-size:
+        clamp(
+            2.5rem,
+            5vw,
+            4rem
+        );
+
+    font-weight:
+        700;
+
+    line-height:
+        1.1;
+
+    color:
+        var(--text-primary);
+
+}
+
+/* ===================================== */
+/* Description */
+/* ===================================== */
+
+.hero-description {
+
+    max-width:
+        600px;
+
+    font-size:
+        1.05rem;
+
+    line-height:
+        1.7;
+
+    color:
+        var(--text-secondary);
+
+}
+
+/* ===================================== */
+/* Actions */
+/* ===================================== */
+
+.hero-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap:
+        var(--space-md);
+
+    flex-wrap: wrap;
+
+    margin-top:
+        var(--space-sm);
+
+}
+
+/* ===================================== */
+/* Hero Media */
+/* ===================================== */
+
+.hero-media {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height:
+        320px;
+
+    border:
+        1px solid
+        var(--border-color);
+
+    border-radius:
+        var(--radius-lg);
+
+    background:
+        var(--surface-color);
+
+    overflow: hidden;
+
+}
+
+/* ===================================== */
+/* Hero Media Card */
+/* ===================================== */
+
+.hero-media-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    width: 100%;
+
+    min-height: 320px;
+
+    padding:
+        2rem;
+
+    text-align: center;
+
+}
+
+/* ===================================== */
+/* Media Label */
+/* ===================================== */
+
+.hero-media-label {
+
+    margin-bottom:
+        .75rem;
+
+    font-size:
+        .75rem;
+
+    font-weight:
+        700;
+
+    text-transform:
+        uppercase;
+
+    letter-spacing:
+        .12em;
+
+    color:
+        var(--primary-color);
+
+}
+
+/* ===================================== */
+/* Media Title */
+/* ===================================== */
+
+.hero-media-title {
+
+    font-family:
+        "Cinzel",
+        serif;
+
+    font-size:
+        1.5rem;
+
+    font-weight:
+        700;
+
+    line-height:
+        1.3;
+
+    color:
+        var(--text-primary);
+
+}
+
+/* ===================================== */
+/* Media Subtitle */
+/* ===================================== */
+
+.hero-media-subtitle {
+
+    max-width:
+        300px;
+
+    margin-top:
+        .75rem;
+
+    font-size:
+        .9rem;
+
+    line-height:
+        1.6;
+
+    color:
+        var(--text-secondary);
+
+}
+
+/* ===================================== */
+/* Responsive */
+/* ===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .hero-section {
+
+        padding-block:
+            var(--space-xl);
+
+    }
+
+    .hero-content {
+
+        grid-template-columns:
+            1fr;
+
+        min-height:
+            auto;
+
+        text-align:
+            center;
+
+    }
+
+    .hero-text {
+
+        align-items:
+            center;
+
+    }
+
+    .hero-description {
+
+        max-width:
+            560px;
+
+    }
+
+    .hero-actions {
+
+        justify-content:
+            center;
+
+    }
+
+    .hero-media {
+
+        min-height:
+            260px;
+
+    }
+
+    .hero-media-card {
+
+        min-height:
+            260px;
+
+    }
+
+}
+
+/* ===================================== */
+/* Small Mobile */
+/* ===================================== */
+
+@media screen and (max-width: 480px) {
+
+    .hero-title {
+
+        font-size:
+            2.25rem;
+
+    }
+
+    .hero-actions {
+
+        width:
+            100%;
+
+        flex-direction:
+            column;
+
+    }
+
+    .hero-actions .btn {
+
+        width:
+            100%;
+
+    }
+
+}

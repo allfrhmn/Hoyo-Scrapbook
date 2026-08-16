@@ -1,0 +1,347 @@
+/* ===================================== */
+/* Hero Section */
+/* ===================================== */
+
+.hero-section {
+
+    padding-block:
+        5rem;
+
+    background:
+        linear-gradient(
+            180deg,
+            transparent 0%,
+            rgba(255, 107, 53, 0.06) 100%
+        );
+
+}
+
+/* ===================================== */
+/* Hero Content */
+/* ===================================== */
+
+.hero-content {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    align-items: center;
+
+    gap: 3rem;
+
+    min-height:
+        460px;
+
+}
+
+/* ===================================== */
+/* Hero Text */
+/* ===================================== */
+
+.hero-text {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 1.5rem;
+
+}
+
+/* ===================================== */
+/* Eyebrow */
+/* ===================================== */
+
+.hero-eyebrow {
+
+    margin: 0;
+
+    font-size:
+        0.85rem;
+
+    font-weight:
+        700;
+
+    letter-spacing:
+        0.14em;
+
+    text-transform:
+        uppercase;
+
+    color:
+        var(--primary-color);
+
+}
+
+/* ===================================== */
+/* Title */
+/* ===================================== */
+
+.hero-title {
+
+    margin: 0;
+
+    max-width:
+        650px;
+
+    font-size:
+        clamp(
+            2.6rem,
+            5vw,
+            4.2rem
+        );
+
+    font-weight:
+        800;
+
+    line-height:
+        1.05;
+
+    letter-spacing:
+        -0.03em;
+
+    color:
+        var(--text-primary);
+
+}
+
+/* ===================================== */
+/* Description */
+/* ===================================== */
+
+.hero-description {
+
+    margin: 0;
+
+    max-width:
+        560px;
+
+    font-size:
+        1.05rem;
+
+    line-height:
+        1.7;
+
+    color:
+        var(--text-secondary);
+
+}
+
+/* ===================================== */
+/* Actions */
+/* ===================================== */
+
+.hero-actions {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        1rem;
+
+    flex-wrap:
+        wrap;
+
+}
+
+/* ===================================== */
+/* Hero Media */
+/* ===================================== */
+
+.hero-media {
+
+    display:
+        flex;
+
+    justify-content:
+        center;
+
+    align-items:
+        center;
+
+    min-height:
+        420px;
+
+}
+
+/* ===================================== */
+/* Hero Media Card */
+/* ===================================== */
+
+.hero-media-card {
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    justify-content:
+        flex-end;
+
+    width:
+        min(100%, 420px);
+
+    min-height:
+        300px;
+
+    padding:
+        2rem;
+
+    border:
+        1px solid
+        var(--border-color);
+
+    border-radius:
+        var(--radius-lg);
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 107, 53, 0.14),
+            var(--surface-color)
+        );
+
+    box-shadow:
+        0 1rem 2.5rem
+        rgba(0, 0, 0, 0.08);
+
+}
+
+/* ===================================== */
+/* Media Label */
+/* ===================================== */
+
+.hero-media-label {
+
+    margin-bottom:
+        0.5rem;
+
+    font-size:
+        0.75rem;
+
+    font-weight:
+        700;
+
+    letter-spacing:
+        0.12em;
+
+    text-transform:
+        uppercase;
+
+    color:
+        var(--primary-color);
+
+}
+
+/* ===================================== */
+/* Media Title */
+/* ===================================== */
+
+.hero-media-title {
+
+    font-size:
+        1.6rem;
+
+    font-weight:
+        800;
+
+    line-height:
+        1.2;
+
+    color:
+        var(--text-primary);
+
+}
+
+/* ===================================== */
+/* Media Subtitle */
+/* ===================================== */
+
+.hero-media-subtitle {
+
+    margin-top:
+        0.6rem;
+
+    font-size:
+        0.9rem;
+
+    line-height:
+        1.6;
+
+    color:
+        var(--text-secondary);
+
+}
+
+/* ===================================== */
+/* Responsive */
+/* ===================================== */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+
+        padding-block:
+            3.5rem;
+
+    }
+
+    .hero-content {
+
+        grid-template-columns:
+            1fr;
+
+        gap:
+            2.5rem;
+
+        min-height:
+            auto;
+
+    }
+
+    .hero-media {
+
+        min-height:
+            300px;
+
+    }
+
+    .hero-media-card {
+
+        min-height:
+            260px;
+
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .hero-title {
+
+        font-size:
+            2.5rem;
+
+    }
+
+    .hero-description {
+
+        font-size:
+            0.95rem;
+
+    }
+
+    .hero-media-card {
+
+        padding:
+            1.5rem;
+
+    }
+
+}
