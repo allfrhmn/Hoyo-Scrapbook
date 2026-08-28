@@ -1,50 +1,112 @@
 /* =====================================
+   Collection Page - Responsive
+===================================== */
+
+/* =====================================
+   Section Header
+===================================== */
+
+.section-header {
+
+    text-align: center;
+
+    margin-bottom: 3rem;
+
+}
+
+.section-eyebrow {
+
+    display: inline-block;
+
+    margin-bottom: .75rem;
+
+    padding: .35rem 1rem;
+
+    border-radius: 999px;
+
+    background: var(--color-primary-light);
+
+    color: var(--color-primary);
+
+    font-size: .8rem;
+
+    font-weight: 700;
+
+    letter-spacing: .1em;
+
+    text-transform: uppercase;
+
+}
+
+.section-title {
+
+    font-family: var(--font-display);
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+
+    font-weight: 700;
+
+    color: var(--color-text);
+
+    margin-bottom: .75rem;
+
+}
+
+.section-description {
+
+    max-width: 640px;
+
+    margin: 0 auto;
+
+    color: var(--color-text-muted);
+
+    font-size: 1.05rem;
+
+    line-height: 1.8;
+
+}
+
+/* =====================================
    Responsive
 ===================================== */
 
-@media screen and (max-width:1024px){
+@media screen and (max-width: 1024px) {
 
-    .hero-content{
+    .dashboard-grid {
 
-        grid-template-columns:1fr;
-
-    }
-
-    .dashboard-grid{
-
-        grid-template-columns:repeat(2,1fr);
+        grid-template-columns: repeat(2, 1fr);
 
     }
 
 }
 
-@media screen and (max-width:768px){
+@media screen and (max-width: 768px) {
 
-    .dashboard-grid{
+    .section-header {
 
-        grid-template-columns:1fr;
-
-    }
-
-    .toolbar-container{
-
-        flex-direction:column;
-
-        align-items:stretch;
+        margin-bottom: 2rem;
 
     }
 
-    .toolbar-filter,
+    .section-title {
 
-    .toolbar-sort{
-
-        width:100%;
+        font-size: 1.8rem;
 
     }
 
-    .hero-title{
+}
 
-        font-size:2.2rem;
+@media screen and (max-width: 480px) {
+
+    .dashboard-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .dashboard-card {
+
+        min-height: 140px;
 
     }
 

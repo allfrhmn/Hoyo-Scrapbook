@@ -1,494 +1,310 @@
-/* ===================================== */
-/* Toolbar Section */
-/* ===================================== */
+/* =====================================
+   Toolbar Section - Genshin
+===================================== */
 
 .toolbar-section {
-
     padding-block: 4rem;
-
 }
 
-
-/* ===================================== */
-/* Header */
-/* ===================================== */
+/* =====================================
+   Header
+===================================== */
 
 .toolbar-header {
-
     max-width: 680px;
-
     margin-bottom: 2rem;
-
 }
-
-
-/* ===================================== */
-/* Eyebrow */
-/* ===================================== */
 
 .toolbar-eyebrow {
-
     margin: 0 0 0.5rem;
-
     font-size: 0.78rem;
-
     font-weight: 700;
-
     letter-spacing: 0.14em;
-
     text-transform: uppercase;
-
-    color:
-        var(--primary-color);
-
+    color: var(--genshin-primary);
 }
-
-
-/* ===================================== */
-/* Title */
-/* ===================================== */
 
 .toolbar-title {
-
     margin: 0;
-
-    font-size:
-        clamp(1.8rem, 4vw, 2.5rem);
-
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
     font-weight: 800;
-
     line-height: 1.1;
-
     letter-spacing: -0.025em;
-
-    color:
-        var(--text-primary);
-
+    font-family: var(--font-display);
+    color: var(--color-text);
 }
-
-
-/* ===================================== */
-/* Description */
-/* ===================================== */
 
 .toolbar-description {
-
     margin: 0.75rem 0 0;
-
     max-width: 620px;
-
     font-size: 0.95rem;
-
     line-height: 1.7;
-
-    color:
-        var(--text-secondary);
-
+    color: var(--color-text-muted);
 }
 
-
-/* ===================================== */
-/* Toolbar Card */
-/* ===================================== */
+/* =====================================
+   Toolbar Card
+===================================== */
 
 .toolbar-card {
-
     display: flex;
-
     flex-direction: column;
-
     gap: 1.75rem;
-
     padding: 1.75rem;
-
-    border: 1px solid
-        var(--border-color);
-
-    border-radius:
-        var(--radius-lg);
-
-    background:
-        var(--surface-color);
-
-    box-shadow:
-        0 10px 30px
-        color-mix(
-            in srgb,
-            var(--text-primary) 5%,
-            transparent
-        );
-
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    background: var(--glass-background);
+    backdrop-filter: var(--glass-backdrop);
+    -webkit-backdrop-filter: var(--glass-backdrop);
+    box-shadow: var(--shadow-card);
+    transition: all var(--transition-normal) ease;
 }
 
+.toolbar-card:hover {
+    box-shadow: var(--shadow-card-hover);
+}
 
-/* ===================================== */
-/* Search */
-/* ===================================== */
+/* =====================================
+   Search
+===================================== */
 
 .toolbar-search {
-
     width: 100%;
-
 }
 
-
-/* ===================================== */
-/* Field Label */
-/* ===================================== */
+/* =====================================
+   Field Label
+===================================== */
 
 .toolbar-label {
-
     display: block;
-
     margin-bottom: 0.5rem;
-
     font-size: 0.72rem;
-
     font-weight: 700;
-
     letter-spacing: 0.08em;
-
     text-transform: uppercase;
-
-    color:
-        var(--text-secondary);
-
+    color: var(--color-text-muted);
 }
 
-
-/* ===================================== */
-/* Search Field */
-/* ===================================== */
+/* =====================================
+   Search Field
+===================================== */
 
 .toolbar-search-field {
-
     position: relative;
-
     display: flex;
-
     align-items: center;
-
 }
-
-
-/* ===================================== */
-/* Search Icon */
-/* ===================================== */
 
 .toolbar-search-icon {
-
     position: absolute;
-
     left: 1rem;
-
     z-index: 1;
-
     font-size: 1.25rem;
-
     line-height: 1;
-
-    color:
-        var(--text-secondary);
-
+    color: var(--color-text-muted);
     pointer-events: none;
-
 }
-
-
-/* ===================================== */
-/* Input */
-/* ===================================== */
 
 .toolbar-input {
-
     width: 100%;
-
     min-height: 50px;
-
-    padding:
-        0.85rem 1rem 0.85rem 2.75rem;
-
-    border: 1px solid
-        var(--border-color);
-
-    border-radius:
-        var(--radius-md);
-
+    padding: 0.85rem 1rem 0.85rem 2.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
     outline: none;
-
-    background:
-        var(--surface-color);
-
-    color:
-        var(--text-primary);
-
+    background: var(--color-surface);
+    color: var(--color-text);
     font: inherit;
-
-    transition:
-        border-color 0.2s ease,
-        box-shadow 0.2s ease;
-
+    transition: all var(--transition-fast) ease;
 }
-
 
 .toolbar-input::placeholder {
-
-    color:
-        var(--text-secondary);
-
+    color: var(--color-text-muted);
     opacity: 0.7;
-
 }
-
 
 .toolbar-input:focus {
-
-    border-color:
-        var(--primary-color);
-
-    box-shadow:
-        0 0 0 3px
-        color-mix(
-            in srgb,
-            var(--primary-color) 15%,
-            transparent
-        );
-
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(106, 168, 255, 0.12);
 }
 
+/* =====================================
+   Search History
+===================================== */
 
-/* ===================================== */
-/* Controls */
-/* ===================================== */
+#searchHistory {
+    display: block;
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+/* =====================================
+   Controls
+===================================== */
 
 .toolbar-controls {
-
     display: flex;
-
     justify-content: space-between;
-
     align-items: flex-end;
-
     gap: 1.5rem;
-
 }
 
-
-/* ===================================== */
-/* Filters */
-/* ===================================== */
+/* =====================================
+   Filters
+===================================== */
 
 .toolbar-filters {
-
     display: grid;
-
-    grid-template-columns:
-        repeat(3, minmax(150px, 1fr));
-
+    grid-template-columns: repeat(3, minmax(150px, 1fr));
     gap: 0.75rem;
-
     flex: 1;
-
+    width: 100%;
 }
 
+.toolbar-filters .toolbar-field {
+    min-width: 0;
+}
 
-/* ===================================== */
-/* Field */
-/* ===================================== */
+/* =====================================
+   Sort + Presets Row
+===================================== */
+
+.sort-presets-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+    width: 100%;
+}
+
+/* =====================================
+   Presets Container
+===================================== */
+
+.presets-container {
+    display: block;
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+}
+
+#presetsList {
+    display: block;
+    width: 100%;
+    min-height: 30px;
+}
+
+/* =====================================
+   Field
+===================================== */
 
 .toolbar-field {
-
+    display: flex;
+    flex-direction: column;
     min-width: 0;
-
+    flex: 1;
 }
 
-
-/* ===================================== */
-/* Select */
-/* ===================================== */
+/* =====================================
+   Select
+===================================== */
 
 .toolbar-select {
-
     width: 100%;
-
     min-height: 46px;
-
-    padding:
-        0.75rem 0.9rem;
-
-    border: 1px solid
-        var(--border-color);
-
-    border-radius:
-        var(--radius-md);
-
+    padding: 0.75rem 2.5rem 0.75rem 0.9rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
     outline: none;
-
-    background:
-        var(--surface-color);
-
-    color:
-        var(--text-primary);
-
+    background: var(--color-surface);
+    color: var(--color-text);
     font: inherit;
-
     cursor: pointer;
-
-    transition:
-        border-color 0.2s ease,
-        box-shadow 0.2s ease;
-
+    transition: all var(--transition-fast) ease;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23666' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
 }
-
-
-/* ===================================== */
-/* Dropdown Options */
-/* ===================================== */
-
-.toolbar-select option {
-
-    background: #ffffff;
-
-    color: #222222;
-
-}
-
-
-/* ===================================== */
-/* Focus */
-/* ===================================== */
 
 .toolbar-select:focus {
-
-    border-color:
-        var(--primary-color);
-
-    box-shadow:
-        0 0 0 3px
-        color-mix(
-            in srgb,
-            var(--primary-color) 15%,
-            transparent
-        );
-
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(106, 168, 255, 0.12);
 }
 
-/* ===================================== */
-/* Actions */
-/* ===================================== */
+.toolbar-select option {
+    background: var(--color-surface);
+    color: var(--color-text);
+}
+
+/* =====================================
+   Actions
+===================================== */
 
 .toolbar-actions {
-
     display: flex;
-
     align-items: flex-end;
-
     gap: 0.75rem;
-
+    flex-wrap: wrap;
+    margin-top: 0.75rem;
+    width: 100%;
 }
-
-
-/* ===================================== */
-/* Sort */
-/* ===================================== */
-
-.toolbar-actions .toolbar-field {
-
-    width: 210px;
-
-}
-
-
-/* ===================================== */
-/* Reset */
-/* ===================================== */
 
 .toolbar-reset {
-
     min-height: 46px;
-
     white-space: nowrap;
-
 }
 
+/* =====================================
+   Responsive
+===================================== */
 
-/* ===================================== */
-/* Responsive */
-/* ===================================== */
-
-@media (max-width: 900px) {
-
+@media screen and (max-width: 1024px) {
     .toolbar-controls {
-
         flex-direction: column;
-
         align-items: stretch;
-
     }
 
     .toolbar-filters {
-
         width: 100%;
-
     }
 
-    .toolbar-actions {
-
-        width: 100%;
-
-        align-items: flex-end;
-
+    .sort-presets-row {
+        grid-template-columns: 1fr;
     }
-
-    .toolbar-actions .toolbar-field {
-
-        flex: 1;
-
-        width: auto;
-
-    }
-
 }
 
-
-@media (max-width: 650px) {
-
+@media screen and (max-width: 768px) {
     .toolbar-section {
-
         padding-block: 3rem;
-
     }
 
     .toolbar-card {
-
         padding: 1.25rem;
-
     }
 
     .toolbar-filters {
-
         grid-template-columns: 1fr;
-
     }
 
     .toolbar-actions {
-
         flex-direction: column;
-
         align-items: stretch;
-
     }
 
     .toolbar-actions .toolbar-field {
-
         width: 100%;
-
     }
 
     .toolbar-reset {
-
         width: 100%;
-
     }
+}
 
+@media screen and (max-width: 480px) {
+    .toolbar-card {
+        padding: 1rem;
+        border-radius: var(--radius-md);
+    }
 }

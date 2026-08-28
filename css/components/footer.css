@@ -1,6 +1,6 @@
-/* ===================================== */
-/* Footer */
-/* ===================================== */
+/* =====================================
+   Footer
+===================================== */
 
 .site-footer {
 
@@ -10,16 +10,17 @@
 
     border-top: 1px solid var(--border-color);
 
-    background: var(--surface-color);
+    background: var(--color-surface);
 
-    color: var(--text-primary);
+    color: var(--color-text);
+
+    transition: all var(--transition-normal) ease;
 
 }
 
-
-/* ===================================== */
-/* Container */
-/* ===================================== */
+/* =====================================
+   Container
+===================================== */
 
 .footer-container {
 
@@ -33,12 +34,13 @@
 
     gap: 3rem;
 
+    padding: 0 var(--space-md);
+
 }
 
-
-/* ===================================== */
-/* Brand */
-/* ===================================== */
+/* =====================================
+   Brand
+===================================== */
 
 .footer-brand {
 
@@ -52,7 +54,7 @@
 
     margin-bottom: 1rem;
 
-    color: var(--text-primary);
+    font-family: var(--font-display);
 
     font-size: 1.35rem;
 
@@ -60,13 +62,28 @@
 
     text-decoration: none;
 
-    transition: color .25s ease;
+    transition: all var(--transition-fast) ease;
+
+    background: linear-gradient(
+        135deg,
+        var(--color-text) 30%,
+        var(--color-primary) 60%,
+        var(--color-secondary) 100%
+    );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
 
 }
 
 .footer-logo:hover {
 
-    color: var(--primary-color);
+    opacity: 0.8;
+
+    transform: translateX(4px);
 
 }
 
@@ -76,7 +93,7 @@
 
     margin: 0;
 
-    color: var(--text-secondary);
+    color: var(--color-text-muted);
 
     font-size: .95rem;
 
@@ -84,10 +101,9 @@
 
 }
 
-
-/* ===================================== */
-/* Navigation */
-/* ===================================== */
+/* =====================================
+   Navigation
+===================================== */
 
 .footer-navigation {
 
@@ -111,16 +127,15 @@
 
 }
 
-
-/* ===================================== */
-/* Title */
-/* ===================================== */
+/* =====================================
+   Title
+===================================== */
 
 .footer-title {
 
     margin: 0 0 .5rem;
 
-    color: var(--text-primary);
+    color: var(--color-text);
 
     font-size: .85rem;
 
@@ -130,16 +145,17 @@
 
     letter-spacing: .08em;
 
+    font-family: var(--font-primary);
+
 }
 
-
-/* ===================================== */
-/* Links */
-/* ===================================== */
+/* =====================================
+   Links
+===================================== */
 
 .footer-link {
 
-    color: var(--text-secondary);
+    color: var(--color-text-muted);
 
     font-size: .9rem;
 
@@ -147,26 +163,49 @@
 
     text-decoration: none;
 
-    transition:
+    transition: all var(--transition-fast) ease;
 
-        color .25s ease,
+    position: relative;
 
-        transform .25s ease;
+}
+
+.footer-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: -2px;
+
+    left: 0;
+
+    width: 0;
+
+    height: 1px;
+
+    background: var(--color-primary);
+
+    transition: width var(--transition-fast) ease;
 
 }
 
 .footer-link:hover {
 
-    color: var(--primary-color);
+    color: var(--color-primary);
 
-    transform: translateX(3px);
+    transform: translateX(4px);
 
 }
 
+.footer-link:hover::after {
 
-/* ===================================== */
-/* Bottom */
-/* ===================================== */
+    width: 100%;
+
+}
+
+/* =====================================
+   Bottom
+===================================== */
 
 .footer-bottom {
 
@@ -193,7 +232,7 @@
 
     margin: 0;
 
-    color: var(--text-secondary);
+    color: var(--color-text-muted);
 
     font-size: .8rem;
 
@@ -207,10 +246,9 @@
 
 }
 
-
-/* ===================================== */
-/* Responsive */
-/* ===================================== */
+/* =====================================
+   Responsive
+===================================== */
 
 @media screen and (max-width: 768px) {
 
@@ -222,7 +260,6 @@
 
     }
 
-
     .footer-container {
 
         grid-template-columns: 1fr;
@@ -231,20 +268,17 @@
 
     }
 
-
     .footer-brand {
 
         max-width: 100%;
 
     }
 
-
     .footer-navigation {
 
         grid-template-columns: repeat(2, 1fr);
 
     }
-
 
     .footer-bottom {
 
@@ -254,7 +288,6 @@
 
     }
 
-
     .footer-note {
 
         text-align: left;
@@ -263,28 +296,33 @@
 
 }
 
-
-/* ===================================== */
-/* Small Mobile */
-/* ===================================== */
-
 @media screen and (max-width: 480px) {
 
     .footer-container {
 
-        width: min(
-            100% - 1.5rem,
-            1200px
-        );
+        width: calc(100% - 1.5rem);
+
+        gap: 2rem;
 
     }
-
 
     .footer-navigation {
 
         grid-template-columns: 1fr;
 
         gap: 1.5rem;
+
+    }
+
+    .footer-logo {
+
+        font-size: 1.1rem;
+
+    }
+
+    .footer-description {
+
+        font-size: .85rem;
 
     }
 

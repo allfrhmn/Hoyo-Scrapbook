@@ -5,23 +5,12 @@
 let dashboard = {};
 
 function cacheDashboard() {
-
     dashboard = {
-
-        total:
-            document.getElementById("dashboardTotal"),
-
-        collected:
-            document.getElementById("dashboardCollected"),
-
-        missing:
-            document.getElementById("dashboardMissing"),
-
-        completion:
-            document.getElementById("dashboardCompletion")
-
+        total: document.getElementById("dashboardTotal"),
+        collected: document.getElementById("dashboardCollected"),
+        missing: document.getElementById("dashboardMissing"),
+        completion: document.getElementById("dashboardCompletion")
     };
-
 }
 
 // =====================================
@@ -31,27 +20,10 @@ function cacheDashboard() {
 let preview = {};
 
 function cachePreview() {
-
     preview = {
-
-        genshin:
-
-            document.getElementById(
-
-                "genshin-preview"
-
-            ),
-
-        zzz:
-
-            document.getElementById(
-
-                "zzz-preview"
-
-            )
-
+        genshin: document.getElementById("genshin-preview"),
+        zzz: document.getElementById("zzz-preview")
     };
-
 }
 
 // =====================================
@@ -59,13 +31,9 @@ function cachePreview() {
 // =====================================
 
 const pageState = {
-
     genshin: [],
-
     zzz: [],
-
     collection: []
-
 };
 
 // =====================================
@@ -73,19 +41,9 @@ const pageState = {
 // =====================================
 
 async function loadData() {
-
-    pageState.genshin =
-
-        await getGenshinCharacters();
-
-    pageState.zzz =
-
-        await getZZZAgents();
-
-    pageState.collection =
-
-        getCollection();
-
+    pageState.genshin = await getGenshinCharacters();
+    pageState.zzz = await getZZZAgents();
+    pageState.collection = getCollection();
 }
 
 // =====================================
@@ -93,81 +51,25 @@ async function loadData() {
 // =====================================
 
 function createPreviewCard(character) {
+    const portraitImage = character.game === "genshin"
+        ? `assets/genshin/characters/portraits/${character.slug}.webp`
+        : `assets/zzz/agents/portraits/${character.slug}.webp`;
 
-    const portraitImage =
-
-        character.game === "genshin"
-
-        ?
-
-        `assets/genshin/characters/portraits/${character.slug}.webp`
-
-        :
-
-        `assets/zzz/agents/portraits/${character.slug}.webp`;
-
-    const qualityImage =
-
-        character.game === "genshin"
-
-        ?
-
-        `assets/genshin/qualities/${character.quality}.webp`
-
-        :
-
-        `assets/zzz/ranks/${character.rank}.webp`;
+    const qualityImage = character.game === "genshin"
+        ? `assets/genshin/qualities/${character.quality}.webp`
+        : `assets/zzz/ranks/${character.rank}.webp`;
 
     return `
-
-        <article
-
-            class="preview-card"
-
-            data-game="${character.game}"
-
-            data-slug="${character.slug}"
-
-        >
-
+        <article class="preview-card" data-game="${character.game}" data-slug="${character.slug}">
             <div class="preview-card-image">
-
-                <img
-
-                    src="${portraitImage}"
-
-                    alt="${character.name}"
-
-                    loading="lazy"
-
-                >
-
+                <img src="${portraitImage}" alt="${character.name}" loading="lazy">
             </div>
-
             <div class="preview-card-body">
-
-                <h3>
-
-                    ${character.name}
-
-                </h3>
-
-                <img
-
-                    class="preview-card-quality"
-
-                    src="${qualityImage}"
-
-                    alt=""
-
-                >
-
+                <h3>${character.name}</h3>
+                <img class="preview-card-quality" src="${qualityImage}" alt="">
             </div>
-
         </article>
-
     `;
-
 }
 
 // =====================================
@@ -175,55 +77,15 @@ function createPreviewCard(character) {
 // =====================================
 
 function renderDashboard() {
+    const totalCharacters = pageState.genshin.length + pageState.zzz.length;
+    const collected = pageState.collection.length;
+    const missing = totalCharacters - collected;
+    const completion = totalCharacters === 0 ? 0 : Math.round((collected / totalCharacters) * 100);
 
-    const totalCharacters =
-
-        pageState.genshin.length +
-
-        pageState.zzz.length;
-
-    const collected =
-
-        pageState.collection.length;
-
-    const missing =
-
-        totalCharacters -
-
-        collected;
-
-    const completion =
-
-        totalCharacters === 0
-
-        ?
-
-        0
-
-        :
-
-        Math.round(
-
-            (collected / totalCharacters) * 100
-
-        );
-
-    dashboard.total.textContent =
-
-        totalCharacters;
-
-    dashboard.collected.textContent =
-
-        collected;
-
-    dashboard.missing.textContent =
-
-        missing;
-
-    dashboard.completion.textContent =
-
-        `${completion}%`;
-
+    dashboard.total.textContent = totalCharacters;
+    dashboard.collected.textContent = collected;
+    dashboard.missing.textContent = missing;
+    dashboard.completion.textContent = `${completion}%`;
 }
 
 // =====================================
@@ -231,75 +93,56 @@ function renderDashboard() {
 // =====================================
 
 function renderCollectionPreview() {
+    const genshinPreview = pageState.genshin.slice(0, 6).map(character => ({
+        ...character,
+        game: "genshin"
+    }));
 
-    const genshinPreview =
+    const zzzPreview = pageState.zzz.slice(0, 6).map(agent => ({
+        ...agent,
+        game: "zzz"
+    }));
 
-        pageState.genshin
+    if (genshinPreview.length === 0) {
+        preview.genshin.innerHTML = `
+            <div class="grid-empty" style="grid-column:1/-1;min-height:120px;">
+                <p style="color:var(--color-text-muted);font-size:0.9rem;">No characters available yet.</p>
+            </div>
+        `;
+    } else {
+        preview.genshin.innerHTML = genshinPreview.map(createPreviewCard).join("");
+    }
 
-            .slice(0, 6)
-
-            .map(character => ({
-
-                ...character,
-
-                game: "genshin"
-
-            }));
-
-    const zzzPreview =
-
-        pageState.zzz
-
-            .slice(0, 6)
-
-            .map(agent => ({
-
-                ...agent,
-
-                game: "zzz"
-
-            }));
-
-    preview.genshin.innerHTML =
-
-        genshinPreview
-
-            .map(createPreviewCard)
-
-            .join("");
-
-    preview.zzz.innerHTML =
-
-        zzzPreview
-
-            .map(createPreviewCard)
-
-            .join("");
-
+    if (zzzPreview.length === 0) {
+        preview.zzz.innerHTML = `
+            <div class="grid-empty" style="grid-column:1/-1;min-height:120px;">
+                <p style="color:var(--color-text-muted);font-size:0.9rem;">No agents available yet.</p>
+            </div>
+        `;
+    } else {
+        preview.zzz.innerHTML = zzzPreview.map(createPreviewCard).join("");
+    }
 }
 
 // =====================================
 // Initialize
 // =====================================
 
-document.addEventListener(
-
-    "DOMContentLoaded",
-
-    initializeHome
-
-);
+document.addEventListener("DOMContentLoaded", initializeHome);
 
 async function initializeHome() {
-
     cacheDashboard();
-
     cachePreview();
 
     await loadData();
 
     renderDashboard();
-
     renderCollectionPreview();
 
+    // Register card click events
+    document.querySelectorAll(".preview-card").forEach(card => {
+        card.addEventListener("click", () => {
+            window.location.href = `detail.html?game=${card.dataset.game}&slug=${card.dataset.slug}`;
+        });
+    });
 }

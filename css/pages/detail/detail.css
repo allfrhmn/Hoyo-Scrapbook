@@ -1,150 +1,156 @@
-/* ===================================== */
-/* Detail Page */
-/* ===================================== */
+/* =====================================
+   Detail Page - Wrapper & Utilities
+===================================== */
 
-
-/* ===================================== */
-/* Scroll Offset */
-/* ===================================== */
+/* =====================================
+   Scroll Offset
+===================================== */
 
 .hero-section,
 .gallery-section,
 .information-section,
 .statistics-section {
 
-    scroll-margin-top:
-        80px;
+    scroll-margin-top: 80px;
 
 }
 
-
-/* ===================================== */
-/* Section Spacing */
-/* ===================================== */
+/* =====================================
+   Section Spacing
+===================================== */
 
 .gallery-section,
 .information-section,
 .statistics-section {
 
-    border-top:
-        1px solid
-        var(--border-color);
+    border-top: 1px solid var(--border-color);
 
 }
 
+/* =====================================
+   Section Header - Detail
+===================================== */
 
-/* ===================================== */
-/* Responsive */
-/* ===================================== */
+.section-header {
+
+    text-align: center;
+
+    margin-bottom: 3rem;
+
+}
+
+.section-header .section-eyebrow {
+
+    display: inline-block;
+
+    margin-bottom: .75rem;
+
+    padding: .35rem 1.25rem;
+
+    border-radius: var(--radius-full);
+
+    background: var(--color-primary-light);
+
+    color: var(--color-primary);
+
+    font-size: .8rem;
+
+    font-weight: 700;
+
+    letter-spacing: .1em;
+
+    text-transform: uppercase;
+
+}
+
+.section-header .section-title {
+
+    font-family: var(--font-display);
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+
+    font-weight: 700;
+
+    color: var(--color-text);
+
+    margin-bottom: .75rem;
+
+}
+
+.section-header .section-description {
+
+    max-width: 640px;
+
+    margin: 0 auto;
+
+    color: var(--color-text-muted);
+
+    font-size: 1.05rem;
+
+    line-height: 1.8;
+
+}
+
+/* =====================================
+   Responsive
+===================================== */
 
 @media screen and (max-width: 768px) {
 
-    /* --------------------------------- */
-    /* Hero */
-    /* --------------------------------- */
+    .hero-section,
+    .gallery-section,
+    .information-section,
+    .statistics-section {
 
-    .hero-content {
-
-        flex-direction:
-            column;
-
-        text-align:
-            center;
-
-        gap:
-            2rem;
+        scroll-margin-top: 70px;
 
     }
 
+    .section-header {
 
-    .hero-text {
-
-        width:
-            100%;
+        margin-bottom: 2rem;
 
     }
 
+    .section-header .section-title {
 
-    .hero-description {
-
-        margin-inline:
-            auto;
+        font-size: clamp(1.6rem, 5vw, 2.2rem);
 
     }
 
+    .section-header .section-description {
 
-    .hero-actions {
-
-        justify-content:
-            center;
+        font-size: .95rem;
 
     }
 
+}
 
-    .hero-media {
+@media screen and (max-width: 480px) {
 
-        flex:
-            0 0 auto;
+    .hero-section {
 
-        width:
-            min(100%, 280px);
-
-    }
-
-
-    .hero-media img {
-
-        max-width:
-            100%;
+        padding-block: 2.5rem;
 
     }
-
-
-    /* --------------------------------- */
-    /* Section */
-    /* --------------------------------- */
 
     .gallery-section,
     .information-section,
     .statistics-section {
 
-        scroll-margin-top:
-            70px;
+        padding-block: 2rem;
 
     }
 
-}
+    .section-header .section-title {
 
-
-/* ===================================== */
-/* Small Mobile */
-/* ===================================== */
-
-@media screen and (max-width: 576px) {
-
-    .hero-section {
-
-        padding-block:
-            3rem;
+        font-size: 1.4rem;
 
     }
 
+    .section-header .section-description {
 
-    .hero-actions {
-
-        flex-direction:
-            column;
-
-        align-items:
-            stretch;
-
-    }
-
-
-    .hero-actions .btn {
-
-        width:
-            100%;
+        font-size: .9rem;
 
     }
 

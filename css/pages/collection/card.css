@@ -1,6 +1,6 @@
-/* ===================================== */
-/* Collection Card */
-/* ===================================== */
+/* =====================================
+   Collection Card
+===================================== */
 
 .collection-card {
 
@@ -18,14 +18,11 @@
 
     border-radius: var(--radius-lg);
 
-    background: var(--surface-color);
+    background: var(--color-surface);
 
-    box-shadow:
-        0 .5rem 1rem rgba(0, 0, 0, .08);
+    box-shadow: var(--shadow-card);
 
-    transition:
-        transform .25s ease,
-        box-shadow .25s ease;
+    transition: all var(--transition-normal) ease;
 
     cursor: pointer;
 
@@ -33,17 +30,17 @@
 
 .collection-card:hover {
 
-    transform: translateY(-6px);
+    transform: translateY(-8px);
 
-    box-shadow:
-        0 .75rem 2rem rgba(0, 0, 0, .12);
+    border-color: rgba(106, 168, 255, 0.25);
+
+    box-shadow: var(--shadow-card-hover);
 
 }
 
-
-/* ===================================== */
-/* Card Image */
-/* ===================================== */
+/* =====================================
+   Card Image
+===================================== */
 
 .collection-card-image {
 
@@ -59,7 +56,7 @@
 
     overflow: hidden;
 
-    background: var(--surface-color);
+    background: var(--color-surface-light);
 
 }
 
@@ -75,22 +72,19 @@
 
     object-position: center bottom;
 
-    transition:
-        transform .25s ease;
+    transition: transform var(--transition-normal) ease;
 
 }
 
-.collection-card:hover
-.collection-card-image img {
+.collection-card:hover .collection-card-image img {
 
-    transform: scale(1.03);
+    transform: scale(1.05);
 
 }
 
-
-/* ===================================== */
-/* Card Body */
-/* ===================================== */
+/* =====================================
+   Card Body
+===================================== */
 
 .collection-card-body {
 
@@ -106,10 +100,9 @@
 
 }
 
-
-/* ===================================== */
-/* Card Title */
-/* ===================================== */
+/* =====================================
+   Card Title
+===================================== */
 
 .collection-card-body h3 {
 
@@ -117,7 +110,7 @@
 
     margin: 0;
 
-    color: var(--text-primary);
+    color: var(--color-text);
 
     font-size: 1rem;
 
@@ -135,10 +128,9 @@
 
 }
 
-
-/* ===================================== */
-/* Card Meta */
-/* ===================================== */
+/* =====================================
+   Card Meta
+===================================== */
 
 .collection-card-meta {
 
@@ -164,10 +156,9 @@
 
 }
 
-
-/* ===================================== */
-/* Card Group */
-/* ===================================== */
+/* =====================================
+   Card Group
+===================================== */
 
 .collection-card-group {
 
@@ -193,24 +184,11 @@
 
 }
 
-
-/* ===================================== */
-/* Responsive */
-/* ===================================== */
+/* =====================================
+   Responsive
+===================================== */
 
 @media screen and (max-width: 768px) {
-
-    .grid-list {
-
-        grid-template-columns:
-            repeat(
-                auto-fill,
-                minmax(180px, 1fr)
-            );
-
-        gap: 1rem;
-
-    }
 
     .collection-card-image {
 
@@ -221,15 +199,6 @@
 }
 
 @media screen and (max-width: 480px) {
-
-    .grid-list {
-
-        grid-template-columns:
-            repeat(2, minmax(0, 1fr));
-
-        gap: .75rem;
-
-    }
 
     .collection-card-image {
 

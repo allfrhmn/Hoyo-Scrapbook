@@ -5,7 +5,6 @@
 This document describes the external APIs used as references or data sources for the HoYo Scrapbook project.
 
 The project focuses on:
-
 - Genshin Impact
 - Zenless Zone Zero
 
@@ -20,17 +19,15 @@ The APIs are used only to retrieve/reference game-related character data and are
 The Genshin Impact Wiki is used as a reference for character information and assets.
 
 **Website:**
-
 https://genshin-impact.fandom.com/
 
 ### Data Used
 
 The project may reference information such as:
-
 - Character name
 - Element
 - Region
-- Quality
+- Quality (4-Star / 5-Star)
 - Release version
 - Release date
 - Character artwork
@@ -52,17 +49,15 @@ The external wiki is therefore treated primarily as a reference/source for colle
 The Zenless Zone Zero Wiki is used as a reference for agent information and assets.
 
 **Website:**
-
 https://zenless-zone-zero.fandom.com/
 
 ### Data Used
 
 The project may reference information such as:
-
 - Agent name
 - Attribute
 - Faction
-- Rank
+- Rank (S-Rank / A-Rank)
 - Release version
 - Release date
 - Agent portrait
@@ -86,14 +81,10 @@ Character information is stored locally in JSON files.
 Example structure:
 
 ```
-js/
-└── data/
-    ├── genshin/
-    │   └── genshin.json
-    │
-    └── zzz/
-        └── zzz.json
-```        
+data/
+├── genshin.json
+└── zzz.json
+```
 
 The local JSON files allow the scrapbook to work without requiring an external API request every time the page is opened.
 
@@ -104,13 +95,12 @@ The local JSON files allow the scrapbook to work without requiring an external A
 The project is designed as a personal, local scrapbook rather than a production web application.
 
 Therefore:
-
 - External APIs are not required for normal page rendering.
 - Character data is stored locally.
 - Images are stored locally whenever possible.
 - The project does not continuously synchronize with external services.
 - Data can be manually updated when new characters are added.
--The project can be used without deploying a backend server.
+- The project can be used without deploying a backend server.
 
 ---
 
@@ -132,9 +122,9 @@ External Wiki / Reference
           │
           ▼
       HTML / UI
-
 ```
-For example : 
+
+For example:
 
 ```
 Genshin Wiki
@@ -150,8 +140,8 @@ genshin.html
      │
      ▼
 Character Cards
-
 ```
+
 And for Zenless Zone Zero:
 
 ```
@@ -168,8 +158,8 @@ zzz.html
      │
      ▼
 Agent Cards
-
 ```
+
 ---
 
 ## 6. Important Note
@@ -177,11 +167,8 @@ Agent Cards
 The HoYo Scrapbook is a fan-made personal project.
 
 The project is not affiliated with or officially endorsed by:
-
 - HoYoverse
 - Genshin Impact
 - Zenless Zone Zero
 
 All game-related names, characters, artwork, and trademarks belong to their respective owners.
-
----

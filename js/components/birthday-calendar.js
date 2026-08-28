@@ -467,7 +467,7 @@ function createBirthdayCalendarDays(
         ...
         Saturday = 6
 
-        Kita ubah supaya:
+        We need change :
 
         Monday = 0
         ...

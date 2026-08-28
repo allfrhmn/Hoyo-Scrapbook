@@ -27,6 +27,12 @@
     </title>
 
     <!-- ===================================== -->
+    <!-- Favicon -->
+    <!-- ===================================== -->
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236aa8ff'/><text x='50' y='68' font-family='Arial, sans-serif' font-size='48' font-weight='bold' fill='white' text-anchor='middle'>H</text><circle cx='22' cy='22' r='4' fill='white' opacity='0.4'/><circle cx='78' cy='22' r='4' fill='white' opacity='0.4'/><circle cx='22' cy='78' r='4' fill='white' opacity='0.4'/><circle cx='78' cy='78' r='4' fill='white' opacity='0.4'/></svg>">
+
+    <!-- ===================================== -->
     <!-- Bulma -->
     <!-- ===================================== -->
 
@@ -82,7 +88,7 @@
     <!-- ===================================== -->
     <!-- Components -->
     <!-- ===================================== -->
-    
+
     <link 
         rel="stylesheet" 
         href="css/components/navbar.css"
@@ -97,11 +103,31 @@
         rel="stylesheet" 
         href="css/components/footer.css"
     >
-    
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/toast.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/scroll-top.css"
+    >
+s
+    <link 
+        rel="stylesheet" 
+        href="css/components/ripple.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/modal.css"
+    >
+
     <!-- ===================================== -->
     <!-- Pages -->
     <!-- ===================================== -->
-    
+
     <link
         rel="stylesheet"
         href="css/pages/home/hero.css"
@@ -804,25 +830,25 @@
     </footer>
 
     <!-- ===================================== -->
-    <!-- Config -->
+    <!-- Config & Theme -->
     <!-- ===================================== -->
 
     <script src="js/config/config.js"></script>
+    <script src="js/storage/theme.js"></script>
 
     <!-- ===================================== -->
     <!-- Utils -->
     <!-- ===================================== -->
 
     <script src="js/utils/formatter.js"></script>
-
     <script src="js/utils/helper.js"></script>
+    <script src="js/utils/animations.js"></script>
 
     <!-- ===================================== -->
     <!-- Services -->
     <!-- ===================================== -->
 
     <script src="js/services/genshin.js"></script>
-
     <script src="js/services/zzz.js"></script>
 
     <!-- ===================================== -->
@@ -836,14 +862,30 @@
     <!-- ===================================== -->
 
     <script src="js/components/navbar.js"></script>
-
     <script src="js/components/footer.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/components/scroll-top.js"></script>
+    <script src="js/components/ripple.js"></script>
+    <script src="js/components/shortcuts.js"></script>
+    <script src="js/components/modal.js"></script>
 
     <!-- ===================================== -->
     <!-- Pages -->
     <!-- ===================================== -->
 
     <script src="js/pages/home.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Service Worker -->
+    <!-- ===================================== -->
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js')
+                .then(() => console.log('✅ Service Worker registered'))
+                .catch((err) => console.warn('⚠️ Service Worker registration failed:', err));
+        }
+    </script>
 
 </body>
 

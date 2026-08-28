@@ -11,34 +11,12 @@ The project stores character and agent information in JSON files so the frontend
 Genshin Impact character data is stored in:
 
 ```
-src/data/genshin.json
-
+data/genshin.json
 ```
 
 ### Schema
 
-```
-{
-    "id": "integer",
-    "slug": "string",
-    "name": "string",
-    "gender": "string",
-    "quality": "integer",
-    "element": "string",
-    "weapon": "string",
-    "region": "string",
-    "archon": "string",
-    "birthday": "string",
-    "version": "string",
-    "orderVersion": "integer",
-    "releaseDate": "string" 
-}
-
-```
-
-Example : 
-
-```
+```json
 {
     "id": 1088,
     "slug": "xilonen",
@@ -52,43 +30,77 @@ Example :
     "birthday": "03-13",
     "version": "5.1",
     "orderVersion": 51,
-    "releaseDate": "2024-10-09" 
+    "releaseDate": "2024-10-09"
 }
-
 ```
+
+### Field Descriptions
+
+| Field | Type | Description | Example |
+|-------|------|-------------|---------|
+| `id` | integer | Unique identifier for the character | `1088` |
+| `slug` | string | URL-friendly identifier (kebab-case) | `"xilonen"` |
+| `name` | string | Character display name | `"Xilonen"` |
+| `gender` | string | Character gender | `"female"` |
+| `quality` | integer | Rarity (4 or 5) | `5` |
+| `element` | string | Element type (see list below) | `"geo"` |
+| `weapon` | string | Weapon type (see list below) | `"sword"` |
+| `region` | string | Region of origin (see list below) | `"natlan"` |
+| `archon` | boolean | Is the character an Archon? | `false` |
+| `birthday` | string | Birthday in MM-DD format | `"03-13"` |
+| `version` | string | Release version | `"5.1"` |
+| `orderVersion` | integer | Numeric version for sorting | `51` |
+| `releaseDate` | string | Release date in YYYY-MM-DD format | `"2024-10-09"` |
+
+### Supported Elements
+
+| Element | Description |
+|---------|-------------|
+| `anemo` | Anemo (Wind) |
+| `cryo` | Cryo (Ice) |
+| `dendro` | Dendro (Nature) |
+| `electro` | Electro (Lightning) |
+| `geo` | Geo (Earth) |
+| `hydro` | Hydro (Water) |
+| `pyro` | Pyro (Fire) |
+
+### Supported Weapons
+
+| Weapon | Description |
+|--------|-------------|
+| `bow` | Bow |
+| `catalyst` | Catalyst |
+| `claymore` | Claymore |
+| `polearm` | Polearm |
+| `sword` | Sword |
+
+### Supported Regions
+
+| Region | Description |
+|--------|-------------|
+| `fontaine` | Fontaine |
+| `inazuma` | Inazuma |
+| `liyue` | Liyue |
+| `mondstadt` | Mondstadt |
+| `natlan` | Natlan |
+| `nod-krai` | Nod-Krai |
+| `snezhnaya` | Snezhnaya |
+| `sumeru` | Sumeru |
+| `none` | No region (collab characters or automative system) |
+
+---
 
 ## 2. Zenless Zone Zero
 
 Zenless Zone Zero agent data is stored in:
 
 ```
-src/data/zzz.json
-
+data/zzz.json
 ```
 
-## Schema
+### Schema
 
-```
-{
-    "id": "integer",
-    "slug": "string",
-    "name": "string",
-    "gender": "string",
-    "rank": "string",
-    "attribute": "string",
-    "specialty": "string",
-    "faction": "string",
-    "birthday": "string",
-    "version": "string",
-    "orderVersion": "integer",
-    "releaseDate": "string"
-}
-
-```
-
-Example : 
-
-```
+```json
 {
     "id": 2035,
     "slug": "yixuan",
@@ -103,22 +115,211 @@ Example :
     "orderVersion": 20,
     "releaseDate": "2025-06-06"
 }
-
 ```
 
-# Data Rules
+### Field Descriptions
+
+| Field | Type | Description | Example |
+|-------|------|-------------|---------|
+| `id` | integer | Unique identifier for the agent | `2035` |
+| `slug` | string | URL-friendly identifier (kebab-case) | `"yixuan"` |
+| `name` | string | Agent display name | `"Yixuan"` |
+| `gender` | string | Agent gender | `"female"` |
+| `rank` | string | Agent rank (s or a) | `"s"` |
+| `attribute` | string | Attribute type (see list below) | `"auric-ink"` |
+| `specialty` | string | Agent specialty | `"rupture"` |
+| `faction` | string | Agent faction (see list below) | `"yunkui-summit"` |
+| `birthday` | string | Birthday in MM-DD format | `"12-03"` |
+| `version` | string | Release version | `"2.0"` |
+| `orderVersion` | integer | Numeric version for sorting | `20` |
+| `releaseDate` | string | Release date in YYYY-MM-DD format | `"2025-06-06"` |
+
+### Supported Attributes
+
+| Attribute | Description |
+|-----------|-------------|
+| `auric-ink` | Auric Ink |
+| `electric` | Electric |
+| `ether` | Ether |
+| `fire` | Fire |
+| `frost` | Frost |
+| `honed-edge` | Honed Edge |
+| `ice` | Ice |
+| `lumiflux` | Lumiflux |
+| `physical` | Physical |
+| `wind` | Wind |
+
+### Supported Ranks
+
+| Rank | Description |
+|------|-------------|
+| `s` | S-Rank |
+| `a` | A-Rank |
+
+### Supported Factions
+
+| Faction | Description |
+|---------|-------------|
+| `airspace-patrol-department` | Airspaces Patrol Department |
+| `angels-of-delusion` | Angels of Delusion |
+| `belobog-heavy-industries` | Belobog Heavy Industries |
+| `covenant-of-dayat` | Covenant of Dayat |
+| `criminal-investigation-special-response-team` | Criminal Investigation Special Response Team |
+| `cunning-hares` | Cunning Hares |
+| `defense-force-silver-squad` | Defense Force Silver Squad |
+| `external-strategy-department` | External Strategy Department |
+| `hollow-special-operations-section-6` | Hollow Special Operations Section 6 |
+| `krampus-compliance-authority` | Krampus Compliance Authority |
+| `metropolitan-order-division` | Metropolitan Order Division |
+| `mockingbird` | Mockingbird |
+| `obol-squad` | Obol Squad |
+| `sons-of-calydon` | Sons of Calydon |
+| `spook-shack` | Spook Shack |
+| `stars-of-lyra` | Stars of Lyra |
+| `victoria-housekeeping-co.` | Victoria Housekeeping Co. |
+| `yunkui-summit` | Yunkui Summit |
+
+---
+
+## Version Mapping
+
+### Genshin Impact Version to orderVersion
+
+| Version | orderVersion |
+|---------|--------------|
+| 1.0 | 10 |
+| 1.1 | 11 |
+| 1.2 | 12 |
+| 1.3 | 13 |
+| 1.4 | 14 |
+| 1.5 | 15 |
+| 1.6 | 16 |
+| 2.0 | 20 |
+| 2.1 | 21 |
+| 2.2 | 22 |
+| 2.3 | 23 |
+| 2.4 | 24 |
+| 2.5 | 25 |
+| 2.6 | 26 |
+| 2.7 | 27 |
+| 2.8 | 28 |
+| 3.0 | 30 |
+| 3.1 | 31 |
+| 3.2 | 32 |
+| 3.3 | 33 |
+| 3.4 | 34 |
+| 3.5 | 35 |
+| 3.6 | 36 |
+| 3.7 | 37 |
+| 4.0 | 40 |
+| 4.1 | 41 |
+| 4.2 | 42 |
+| 4.3 | 43 |
+| 4.4 | 44 |
+| 4.5 | 45 |
+| 4.6 | 46 |
+| 4.7 | 47 |
+| 4.8 | 48 |
+| 5.0 | 50 |
+| 5.1 | 51 |
+| 5.2 | 52 |
+| 5.3 | 53 |
+| 5.4 | 54 |
+| 5.5 | 55 |
+| 5.6 | 56 |
+| 5.7 | 57 |
+| 5.8 | 58 |
+| Luna I | 60 |
+| Luna II | 61 |
+| Luna III | 62 |
+| Luna IV | 63 |
+| Luna V | 64 |
+| Luna VI | 65 |
+| Luna VII | 66 |
+| Luna VIII | 67 |
+| 7.0 | 70 |
+
+### Zenless Zone Zero Version to orderVersion
+
+| Version | orderVersion |
+|---------|--------------|
+| 1.0 | 10 |
+| 1.1 | 11 |
+| 1.2 | 12 |
+| 1.3 | 13 |
+| 1.4 | 14 |
+| 1.5 | 15 |
+| 1.6 | 16 |
+| 1.7 | 17 |
+| 2.0 | 20 |
+| 2.1 | 21 |
+| 2.2 | 22 |
+| 2.3 | 23 |
+| 2.4 | 24 |
+| 2.5 | 25 |
+| 2.6 | 26 |
+| 2.7 | 27 |
+| 2.8 | 28 |
+| 3.0 | 30 |
+| 3.1 | 31 |
+
+---
+
+## Data Rules
 
 The following rules should be maintained when adding new entries:
 
-1. Every character or agent must have a unique id.
-2. Every character or agent must have a unique slug.
-3. ```slug``` values should use kebab-case.
-4. ```quality``` in Genshin should use numeric values such as 4 or 5.
-5. ```rank``` in ZZZ should use the supported rank values.
-6. ```releaseDate``` should use the ```MM-DD``` format.
-7. Image filenames must match the actual files inside the asset directories.
-8. JSON property names should use camelCase.
-9. Optional boolean properties such as archon should use true or false.
-10. New data should follow the existing structure instead of introducing a different schema for individual entries.
+1. **Unique ID** - Every character or agent must have a unique `id`
+2. **Unique Slug** - Every character or agent must have a unique `slug`
+3. **Slug Format** - `slug` values should use kebab-case (lowercase with hyphens)
+4. **Quality Format** - Genshin `quality` should be numeric: `4` or `5`
+5. **Rank Format** - ZZZ `rank` should be: `"s"` or `"a"`
+6. **Birthday Format** - `birthday` should use `MM-DD` format
+7. **Release Date Format** - `releaseDate` should use `YYYY-MM-DD` format
+8. **Image Naming** - Image filenames must match the `slug` value
+9. **Property Naming** - JSON property names should use camelCase
+10. **Boolean Values** - Optional boolean properties such as `archon` should use `true` or `false`
+11. **Consistency** - New data should follow the existing structure
 
 ---
+
+## Example Data
+
+### Genshin Impact Example
+
+```json
+{
+    "id": 1088,
+    "slug": "xilonen",
+    "name": "Xilonen",
+    "gender": "female",
+    "quality": 5,
+    "element": "geo",
+    "weapon": "sword",
+    "region": "natlan",
+    "archon": false,
+    "birthday": "03-13",
+    "version": "5.1",
+    "orderVersion": 51,
+    "releaseDate": "2024-10-09"
+}
+```
+
+### Zenless Zone Zero Example
+
+```json
+{
+    "id": 2035,
+    "slug": "yixuan",
+    "name": "Yixuan",
+    "gender": "female",
+    "rank": "s",
+    "attribute": "auric-ink",
+    "specialty": "rupture",
+    "faction": "yunkui-summit",
+    "birthday": "12-03",
+    "version": "2.0",
+    "orderVersion": 20,
+    "releaseDate": "2025-06-06"
+}
+```

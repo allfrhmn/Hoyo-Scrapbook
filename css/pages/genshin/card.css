@@ -1,6 +1,6 @@
-/* ===================================== */
-/* Character Card */
-/* ===================================== */
+/* =====================================
+   Character Card - Genshin
+===================================== */
 
 .character-card {
 
@@ -12,53 +12,37 @@
 
     overflow: hidden;
 
-    border: 1px solid
-        var(--border-color);
+    border: 1px solid var(--border-color);
 
-    border-radius:
-        var(--radius-lg);
+    border-radius: var(--radius-lg);
 
-    background:
-        var(--surface-color);
+    background: var(--color-surface);
 
-    box-shadow:
-        0 8px 24px
-        rgba(0, 0, 0, 0.06);
+    box-shadow: var(--shadow-card);
 
-    transition:
-        transform 0.25s ease,
-        box-shadow 0.25s ease,
-        border-color 0.25s ease;
+    transition: all var(--transition-normal) ease;
+
+    cursor: pointer;
 
 }
 
-
-/* ===================================== */
-/* Hover */
-/* ===================================== */
+/* =====================================
+   Hover
+===================================== */
 
 .character-card:hover {
 
-    transform:
-        translateY(-6px);
+    transform: translateY(-8px);
 
-    border-color:
-        color-mix(
-            in srgb,
-            var(--primary-color) 35%,
-            var(--border-color)
-        );
+    border-color: rgba(214, 177, 109, 0.30);
 
-    box-shadow:
-        0 16px 36px
-        rgba(0, 0, 0, 0.10);
+    box-shadow: var(--shadow-card-hover);
 
 }
 
-
-/* ===================================== */
-/* Portrait */
-/* ===================================== */
+/* =====================================
+   Portrait
+===================================== */
 
 .character-card-image {
 
@@ -70,20 +54,15 @@
 
     height: 340px;
 
-    padding:
-        1rem 1rem 0;
+    padding: 1rem 1rem 0;
 
     overflow: hidden;
 
-    background:
-        var(--surface-color);
+    background: var(--color-surface-light);
+
+    position: relative;
 
 }
-
-
-/* ===================================== */
-/* Portrait Image */
-/* ===================================== */
 
 .character-card-image img {
 
@@ -95,31 +74,21 @@
 
     object-fit: contain;
 
-    object-position:
-        center bottom;
+    object-position: center bottom;
 
-    transition:
-        transform 0.3s ease;
+    transition: transform var(--transition-normal) ease;
 
 }
 
+.character-card:hover .character-card-image img {
 
-/* ===================================== */
-/* Portrait Hover */
-/* ===================================== */
-
-.character-card:hover
-.character-card-image img {
-
-    transform:
-        scale(1.035);
+    transform: scale(1.04);
 
 }
 
-
-/* ===================================== */
-/* Card Body */
-/* ===================================== */
+/* =====================================
+   Card Body
+===================================== */
 
 .character-card-body {
 
@@ -129,15 +98,13 @@
 
     gap: 0.9rem;
 
-    padding:
-        1rem 1rem 1.1rem;
+    padding: 1rem 1rem 1.1rem;
 
 }
 
-
-/* ===================================== */
-/* Title */
-/* ===================================== */
+/* =====================================
+   Title
+===================================== */
 
 .character-card-title {
 
@@ -151,15 +118,17 @@
 
     line-height: 1.3;
 
-    color:
-        var(--text-primary);
+    font-family: var(--font-display);
+
+    color: var(--color-text);
+
+    text-align: center;
 
 }
 
-
-/* ===================================== */
-/* Meta */
-/* ===================================== */
+/* =====================================
+   Meta
+===================================== */
 
 .character-card-meta {
 
@@ -175,10 +144,9 @@
 
 }
 
-
-/* ===================================== */
-/* Element */
-/* ===================================== */
+/* =====================================
+   Element
+===================================== */
 
 .character-card-element {
 
@@ -192,10 +160,9 @@
 
 }
 
-
-/* ===================================== */
-/* Quality */
-/* ===================================== */
+/* =====================================
+   Quality
+===================================== */
 
 .character-card-quality {
 
@@ -209,10 +176,9 @@
 
 }
 
-
-/* ===================================== */
-/* Region */
-/* ===================================== */
+/* =====================================
+   Region
+===================================== */
 
 .character-card-region {
 
@@ -228,11 +194,9 @@
 
     line-height: 1.4;
 
-    color:
-        var(--text-secondary);
+    color: var(--color-text-muted);
 
 }
-
 
 .character-card-region img {
 
@@ -246,24 +210,21 @@
 
 }
 
-
-/* ===================================== */
-/* Collection Actions */
-/* ===================================== */
+/* =====================================
+   Collection Actions
+===================================== */
 
 .character-card-actions {
 
-    margin-top:
-        auto;
+    margin-top: auto;
 
-    padding-top:
-        0.75rem;
+    padding-top: 0.75rem;
 
 }
 
-/* ===================================== */
-/* Collection Button */
-/* ===================================== */
+/* =====================================
+   Collection Button
+===================================== */
 
 .collection-button {
 
@@ -271,20 +232,15 @@
 
     min-height: 42px;
 
-    padding:
-        0.65rem 1rem;
+    padding: 0.65rem 1rem;
 
-    border: 1px solid
-        var(--border-color);
+    border: 1px solid var(--border-color);
 
-    border-radius:
-        var(--radius-md);
+    border-radius: var(--radius-md);
 
-    background:
-        transparent;
+    background: transparent;
 
-    color:
-        var(--text-primary);
+    color: var(--color-text);
 
     font: inherit;
 
@@ -294,36 +250,101 @@
 
     cursor: pointer;
 
-    transition:
-        transform 0.2s ease,
-        background-color 0.2s ease,
-        color 0.2s ease,
-        border-color 0.2s ease;
+    transition: all var(--transition-fast) ease;
 
 }
-
 
 .collection-button:hover {
 
-    transform:
-        translateY(-2px);
+    transform: translateY(-2px);
+
+    border-color: var(--color-primary);
+
+    color: var(--color-primary);
+
+    background: var(--color-primary-light);
 
 }
 
+.collection-button.is-success {
 
-.collection-button:active {
+    background: var(--color-success);
 
-    transform:
-        translateY(0);
+    color: #07111f;
+
+    border-color: var(--color-success);
 
 }
 
+.collection-button.is-success:hover {
 
-/* ===================================== */
-/* Mobile */
-/* ===================================== */
+    background: #4ad89a;
 
-@media (max-width: 650px) {
+    border-color: #4ad89a;
+
+}
+
+.collection-button.is-warning {
+
+    background: var(--color-warning);
+
+    color: #1a1a2e;
+
+    border-color: var(--color-warning);
+
+}
+
+.collection-button.is-warning:hover {
+
+    background: #f0b840;
+
+    border-color: #f0b840;
+
+}
+
+/* =====================================
+   Archon Badge
+===================================== */
+
+.archon-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 4px 10px;
+    border-radius: var(--radius-full);
+    background: linear-gradient(135deg, #ffd700, #f0a030);
+    color: #1a1a2e;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    box-shadow: 0 2px 12px rgba(255, 215, 0, 0.4);
+    z-index: 2;
+    animation: archonPulse 2s ease-in-out infinite;
+}
+
+@keyframes archonPulse {
+    0%, 100% {
+        transform: scale(1);
+        box-shadow: 0 2px 12px rgba(255, 215, 0, 0.4);
+    }
+    50% {
+        transform: scale(1.05);
+        box-shadow: 0 2px 20px rgba(255, 215, 0, 0.6);
+    }
+}
+
+/* Dark mode */
+[data-theme="dark"] .archon-badge {
+    background: linear-gradient(135deg, #ffd700, #e8a020);
+    color: #050814;
+}
+
+/* =====================================
+   Responsive
+===================================== */
+
+@media screen and (max-width: 768px) {
 
     .character-card-image {
 
@@ -331,16 +352,29 @@
 
     }
 
+}
+
+@media screen and (max-width: 480px) {
+
+    .character-card-image {
+
+        height: 260px;
+
+        padding: .75rem .75rem 0;
+
+    }
+
     .character-card-body {
 
-        padding:
-            0.85rem;
+        padding: .75rem;
 
     }
 
     .character-card-title {
 
         font-size: 1rem;
+
+        min-height: 2.2rem;
 
     }
 

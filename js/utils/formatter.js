@@ -1,11 +1,9 @@
 // =====================================
-// Quality
+// Format Quality
 // =====================================
 
-function formatQuality(quality){
-
+function formatQuality(quality) {
     return "⭐".repeat(quality);
-
 }
 
 // =====================================
@@ -13,27 +11,26 @@ function formatQuality(quality){
 // =====================================
 
 function formatBirthday(date) {
-
-    if (!date) {
-
-        return "Unknown";
-
-    }
+    if (!date) return "Unknown";
 
     const birthday = new Date(date);
+    return birthday.toLocaleDateString("en-GB", {
+        day: "2-digit",
+        month: "long"
+    });
+}
 
-    return birthday.toLocaleDateString(
+// =====================================
+// Format Date (BARU)
+// =====================================
 
-        "en-GB",
+function formatDate(dateString) {
+    if (!dateString) return "Unknown";
 
-        {
-
-            day: "2-digit",
-
-            month: "long"
-
-        }
-
-    );
-
+    const date = new Date(dateString);
+    return date.toLocaleDateString("en-GB", {
+        day: "2-digit",
+        month: "long",
+        year: "numeric"
+    });
 }

@@ -1,135 +1,254 @@
 /* =====================================
-   Colors
+   Root Variables - Light Mode (Default)
 ===================================== */
 
 :root {
 
-    /* Primary */
+    /* =====================================
+       Colors - Primary
+    ===================================== */
 
     --color-primary: #6aa8ff;
     --color-primary-hover: #82b8ff;
+    --color-primary-light: rgba(106, 168, 255, 0.12);
+    --color-primary-dark: #4a8ae0;
 
     /* Secondary */
-
     --color-secondary: #9d7dff;
     --color-secondary-hover: #b296ff;
+    --color-secondary-light: rgba(157, 125, 255, 0.12);
 
     /* Accent */
-
     --color-accent: #54d8ff;
     --color-success: #65f0b2;
     --color-warning: #ffd166;
     --color-danger: #ff6b81;
 
-    /* Background */
+    /* =====================================
+       Background - Light Mode
+    ===================================== */
+
+    --color-background: #f0f2f8;
+    --color-background-gradient-start: #e8ecf5;
+    --color-background-gradient-end: #f5f7fc;
+
+    /* Surface */
+    --color-surface: #ffffff;
+    --color-surface-light: #f8f9fc;
+    --color-surface-hover: #eef0f5;
+
+    /* =====================================
+       Text - Light Mode
+    ===================================== */
+
+    --color-text: #1a1a2e;
+    --color-text-muted: #4a4a6a;
+    --color-text-inverse: #ffffff;
+
+    /* =====================================
+       Glassmorphism - Light Mode
+    ===================================== */
+
+    --glass-background: rgba(255, 255, 255, 0.55);
+    --glass-background-hover: rgba(255, 255, 255, 0.75);
+    --glass-border: rgba(0, 0, 0, 0.06);
+    --glass-backdrop: blur(18px);
+
+    /* =====================================
+       Shadows - Light Mode
+    ===================================== */
+
+    --shadow-card: 0 12px 35px rgba(0, 0, 0, 0.06);
+    --shadow-card-hover: 0 20px 50px rgba(0, 0, 0, 0.10);
+    --shadow-glow-primary: 0 0 30px rgba(106, 168, 255, 0.20);
+    --shadow-glow-secondary: 0 0 30px rgba(157, 125, 255, 0.15);
+    --shadow-elevated: 0 8px 25px rgba(0, 0, 0, 0.05);
+
+    /* =====================================
+       Border - Light Mode
+    ===================================== */
+
+    --border-color: rgba(0, 0, 0, 0.06);
+    --border-color-hover: rgba(106, 168, 255, 0.25);
+
+    /* =====================================
+       Radius
+    ===================================== */
+
+    --radius-xs: .5rem;
+    --radius-sm: .75rem;
+    --radius-md: 1rem;
+    --radius-lg: 1.5rem;
+    --radius-xl: 2rem;
+    --radius-2xl: 2.5rem;
+    --radius-full: 9999px;
+
+    /* =====================================
+       Spacing
+    ===================================== */
+
+    --space-xs: .5rem;
+    --space-sm: .75rem;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2rem;
+    --space-2xl: 3rem;
+    --space-3xl: 4rem;
+    --space-4xl: 5rem;
+
+    /* =====================================
+       Layout
+    ===================================== */
+
+    --container-width: 1200px;
+    --container-padding: 2rem;
+    --navbar-height: 80px;
+
+    /* =====================================
+       Transition
+    ===================================== */
+
+    --transition-fast: .15s ease;
+    --transition-normal: .3s ease;
+    --transition-slow: .5s ease;
+
+    /* =====================================
+       Scrollbar - Light Mode
+    ===================================== */
+
+    --scrollbar-track: #e8ecf4;
+    --scrollbar-thumb: rgba(0, 0, 0, 0.12);
+    --scrollbar-thumb-hover: rgba(0, 0, 0, 0.20);
+
+    /* =====================================
+       Font
+    ===================================== */
+
+    --font-primary: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-display: "Cinzel", serif;
+    --font-mono: "JetBrains Mono", "Courier New", monospace;
+
+    /* =====================================
+       Z-Index
+    ===================================== */
+
+    --z-dropdown: 1000;
+    --z-sticky: 1010;
+    --z-fixed: 1020;
+    --z-modal: 1030;
+    --z-popover: 1040;
+    --z-tooltip: 1050;
+
+}
+
+/* =====================================
+   Dark Mode
+===================================== */
+
+[data-theme="dark"] {
+
+    /* =====================================
+       Background - Dark Mode
+    ===================================== */
 
     --color-background: #050814;
+    --color-background-gradient-start: #0a0f1f;
+    --color-background-gradient-end: #050814;
+
+    /* Surface */
     --color-surface: #101827;
     --color-surface-light: #172033;
+    --color-surface-hover: #1f2a3d;
 
-    /* Text */
+    /* =====================================
+       Text - Dark Mode
+    ===================================== */
 
     --color-text: #f5f8ff;
     --color-text-muted: #b6c2dd;
+    --color-text-inverse: #1a1a2e;
+
+    /* =====================================
+       Glassmorphism - Dark Mode
+    ===================================== */
+
+    --glass-background: rgba(255, 255, 255, 0.05);
+    --glass-background-hover: rgba(255, 255, 255, 0.08);
+    --glass-border: rgba(255, 255, 255, 0.08);
+
+    /* =====================================
+       Shadows - Dark Mode
+    ===================================== */
+
+    --shadow-card: 0 12px 35px rgba(0, 0, 0, 0.45);
+    --shadow-card-hover: 0 20px 50px rgba(0, 0, 0, 0.55);
+    --shadow-glow-primary: 0 0 30px rgba(106, 168, 255, 0.15);
+    --shadow-glow-secondary: 0 0 30px rgba(157, 125, 255, 0.10);
+    --shadow-elevated: 0 8px 25px rgba(0, 0, 0, 0.30);
+
+    /* =====================================
+       Border - Dark Mode
+    ===================================== */
+
+    --border-color: rgba(255, 255, 255, 0.06);
+    --border-color-hover: rgba(106, 168, 255, 0.25);
+
+    /* =====================================
+       Scrollbar - Dark Mode
+    ===================================== */
+
+    --scrollbar-track: #08101f;
+    --scrollbar-thumb: rgba(255, 255, 255, 0.10);
+    --scrollbar-thumb-hover: rgba(255, 255, 255, 0.20);
 
 }
 
 /* =====================================
-   Glassmorphism
+   Smooth Theme Transition
 ===================================== */
 
-:root {
+*,
+*::before,
+*::after {
 
-    --glass-background: rgba(255,255,255,.08);
-
-    --glass-background-hover: rgba(255,255,255,.12);
-
-    --glass-border: rgba(255,255,255,.16);
-
-    --glass-backdrop: blur(18px);
+    transition:
+        background-color var(--transition-normal) ease,
+        color var(--transition-normal) ease,
+        border-color var(--transition-normal) ease,
+        box-shadow var(--transition-normal) ease,
+        backdrop-filter var(--transition-normal) ease,
+        opacity var(--transition-normal) ease;
 
 }
 
-/* =====================================
-   Glow
-===================================== */
-
-:root {
-
-    --shadow-glow-primary:
-
-        0 0 20px rgba(106,168,255,.35);
-
-    --shadow-glow-secondary:
-
-        0 0 20px rgba(157,125,255,.30);
-
-    --shadow-card:
-
-        0 12px 35px rgba(0,0,0,.35);
-
-}
-
-/* =====================================
-   Radius
-===================================== */
-
-:root {
-
-    --radius-xs: .5rem;
-
-    --radius-sm: .75rem;
-
-    --radius-md: 1rem;
-
-    --radius-lg: 1.5rem;
-
-    --radius-xl: 2rem;
-
-}
-
-/* =====================================
-   Spacing
-===================================== */
-
-:root {
-
-    --space-xs: .5rem;
-
-    --space-sm: .75rem;
-
-    --space-md: 1rem;
-
-    --space-lg: 1.5rem;
-
-    --space-xl: 2rem;
-
-    --space-2xl: 3rem;
-
-}
-
-/* =====================================
-   Layout
-===================================== */
-
-:root {
-
-    --container-width: 1200px;
-
-    --navbar-height: 80px;
-
-}
-
-/* =====================================
-   Transition
-===================================== */
-
-:root {
-
-    --transition-fast: .2s ease;
-
-    --transition-normal: .3s ease;
-
-    --transition-slow: .45s ease;
-
+/* Kecuali untuk elemen yang tidak perlu transisi */
+.navbar,
+.btn,
+.card,
+.glass,
+.hero-visual,
+.hero-media-card,
+.dashboard-card,
+.summary-card,
+.character-card,
+.agent-card,
+.collection-card,
+.gallery-card,
+.information-card,
+.statistics-card,
+.preview-card,
+.toolbar,
+.toolbar-card,
+.birthday-calendar-month,
+.birthday-calendar-day,
+.birthday-calendar-character,
+.pagination-button,
+.footer-link {
+    transition:
+        background-color var(--transition-normal) ease,
+        color var(--transition-normal) ease,
+        border-color var(--transition-normal) ease,
+        box-shadow var(--transition-normal) ease,
+        transform var(--transition-fast) ease,
+        backdrop-filter var(--transition-normal) ease;
 }

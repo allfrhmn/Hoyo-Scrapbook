@@ -1,237 +1,198 @@
-/* ===================================== */
-/* Grid Section */
-/* ===================================== */
+/* =====================================
+   Grid Section
+===================================== */
 
 .grid-section {
 
-    padding:
-        4rem 0;
+    padding-block: 4rem 5rem;
 
 }
 
-
-/* ===================================== */
-/* Grid Header */
-/* ===================================== */
+/* =====================================
+   Grid Header
+===================================== */
 
 .grid-header {
 
-    max-width:
-        680px;
+    max-width: 680px;
 
-    margin-bottom:
-        2rem;
+    margin-bottom: 2rem;
 
 }
 
-
-/* ===================================== */
-/* Eyebrow */
-/* ===================================== */
+/* =====================================
+   Eyebrow
+===================================== */
 
 .grid-eyebrow {
 
-    margin:
-        0 0 0.5rem;
+    margin: 0 0 0.5rem;
 
-    font-size:
-        0.78rem;
+    font-size: 0.78rem;
 
-    font-weight:
-        700;
+    font-weight: 700;
 
-    letter-spacing:
-        0.14em;
+    letter-spacing: 0.14em;
 
-    text-transform:
-        uppercase;
+    text-transform: uppercase;
 
-    color:
-        var(--primary-color);
+    color: var(--zzz-primary);
 
 }
 
-
-/* ===================================== */
-/* Title */
-/* ===================================== */
+/* =====================================
+   Title
+===================================== */
 
 .grid-title {
 
-    margin:
-        0;
+    margin: 0;
 
-    font-size:
-        clamp(
-            1.8rem,
-            4vw,
-            2.5rem
-        );
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
 
-    font-weight:
-        800;
+    font-weight: 800;
 
-    line-height:
-        1.1;
+    line-height: 1.1;
 
-    letter-spacing:
-        -0.025em;
+    letter-spacing: -0.025em;
 
-    color:
-        var(--text-primary);
+    font-family: var(--font-display);
+
+    color: var(--color-text);
 
 }
 
-
-/* ===================================== */
-/* Description */
-/* ===================================== */
+/* =====================================
+   Description
+===================================== */
 
 .grid-description {
 
-    margin:
-        0.75rem 0 0;
+    margin: 0.75rem 0 0;
 
-    max-width:
-        620px;
+    max-width: 620px;
 
-    font-size:
-        0.95rem;
+    font-size: 0.95rem;
 
-    line-height:
-        1.7;
+    line-height: 1.7;
 
-    color:
-        var(--text-secondary);
+    color: var(--color-text-muted);
 
 }
 
-
-/* ===================================== */
-/* Agent Grid */
-/* ===================================== */
+/* =====================================
+   Agent Grid
+===================================== */
 
 .agent-grid {
 
-    display:
-        grid;
+    display: grid;
 
-    grid-template-columns:
-        repeat(
-            auto-fit,
-            minmax(260px, 1fr)
-        );
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
 
-    gap:
-        2rem;
+    gap: 1.5rem;
 
-    align-items:
-        stretch;
+    align-items: start;
 
 }
 
-
-/* ===================================== */
-/* Empty State */
-/* ===================================== */
+/* =====================================
+   Empty State 
+===================================== */
 
 .grid-empty {
 
-    grid-column:
-        1 / -1;
+    grid-column: 1 / -1;
 
-    display:
-        flex;
+    display: flex;
 
-    flex-direction:
-        column;
+    flex-direction: column;
 
-    justify-content:
-        center;
+    justify-content: center;
 
-    align-items:
-        center;
+    align-items: center;
 
-    min-height:
-        280px;
+    min-height: 280px;
 
-    padding:
-        4rem 1rem;
+    padding: 3rem 1.5rem;
 
-    text-align:
-        center;
+    border: 1px dashed var(--border-color);
 
-    color:
-        var(--text-secondary);
+    border-radius: var(--radius-lg);
+
+    background: var(--glass-background);
+
+    text-align: center;
+
+    color: var(--color-text-muted);
 
 }
-
 
 .grid-empty-icon {
 
-    margin-bottom:
-        1rem;
+    display: block;
 
-    font-size:
-        2.5rem;
+    margin-bottom: 1rem;
+
+    font-size: 2.5rem;
+
+    opacity: 0.65;
 
 }
-
 
 .grid-empty-title {
 
-    margin:
-        0;
+    margin: 0;
 
-    font-size:
-        1.25rem;
+    font-size: 1.2rem;
 
-    font-weight:
-        700;
+    font-weight: 700;
 
-    color:
-        var(--text-primary);
+    color: var(--color-text);
 
 }
-
 
 .grid-empty-description {
 
-    max-width:
-        480px;
+    max-width: 420px;
 
-    margin:
-        0.5rem 0 0;
+    margin: 0.6rem 0 0;
 
-    font-size:
-        0.95rem;
+    font-size: 0.9rem;
 
-    line-height:
-        1.6;
+    line-height: 1.6;
 
 }
 
+/* =====================================
+   Responsive
+===================================== */
 
-/* ===================================== */
-/* Responsive */
-/* ===================================== */
-
-@media (max-width: 600px) {
+@media screen and (max-width: 768px) {
 
     .grid-section {
 
-        padding:
-            3rem 0;
+        padding-block: 3rem 4rem;
 
     }
 
     .agent-grid {
 
-        grid-template-columns:
-            1fr;
+        grid-template-columns: repeat(2, 1fr);
 
-        gap:
-            1.5rem;
+        gap: 1rem;
+
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .agent-grid {
+
+        grid-template-columns: 1fr;
+
+        gap: .75rem;
 
     }
 

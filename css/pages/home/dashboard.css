@@ -1,5 +1,5 @@
 /* =====================================
-   Dashboard Section
+   Dashboard Section - Home
 ===================================== */
 
 .dashboard-section {
@@ -18,7 +18,7 @@
 
     display: grid;
 
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(4, 1fr);
 
     gap: 2rem;
 
@@ -42,9 +42,44 @@
 
     box-shadow: var(--shadow-card);
 
-    transition: var(--transition-normal);
+    transition: all var(--transition-normal) ease;
 
     overflow: hidden;
+
+    position: relative;
+
+}
+
+/* Accent Line */
+.dashboard-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    right: 0;
+
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        var(--color-primary),
+        var(--color-secondary)
+    );
+
+    opacity: 0.5;
+
+    transition: opacity var(--transition-normal) ease;
+
+}
+
+.dashboard-card:hover::before {
+
+    opacity: 1;
 
 }
 
@@ -52,9 +87,34 @@
 
     transform: translateY(-6px);
 
-    border-color: rgba(106,168,255,.35);
+    border-color: rgba(106, 168, 255, 0.20);
 
-    box-shadow: var(--shadow-glow-primary);
+    box-shadow: var(--shadow-card-hover);
+
+}
+
+/* Individual Card Colors */
+.dashboard-card:nth-child(1)::before {
+
+    background: linear-gradient(90deg, #6aa8ff, #4a8ae0);
+
+}
+
+.dashboard-card:nth-child(2)::before {
+
+    background: linear-gradient(90deg, #65f0b2, #3ccf8a);
+
+}
+
+.dashboard-card:nth-child(3)::before {
+
+    background: linear-gradient(90deg, #ff6b81, #e0506a);
+
+}
+
+.dashboard-card:nth-child(4)::before {
+
+    background: linear-gradient(90deg, #ffd166, #f0a030);
 
 }
 
@@ -88,7 +148,7 @@
 
 .dashboard-label {
 
-    font-size: .9rem;
+    font-size: .85rem;
 
     font-weight: 600;
 
@@ -106,14 +166,33 @@
 
 .dashboard-value {
 
-    font-size: clamp(2rem, 4vw, 3rem);
+    font-family: var(--font-display);
+
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
 
     font-weight: 700;
 
-    color: var(--color-primary);
-
     line-height: 1;
 
+    color: var(--color-primary);
+
+}
+
+/* Individual Colors */
+.dashboard-card:nth-child(1) .dashboard-value {
+    color: var(--color-primary);
+}
+
+.dashboard-card:nth-child(2) .dashboard-value {
+    color: var(--color-success);
+}
+
+.dashboard-card:nth-child(3) .dashboard-value {
+    color: var(--color-danger);
+}
+
+.dashboard-card:nth-child(4) .dashboard-value {
+    color: var(--color-warning);
 }
 
 /* =====================================
@@ -124,17 +203,57 @@
 
     .dashboard-grid {
 
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(2, 1fr);
 
     }
 
 }
 
-@media screen and (max-width: 640px) {
+@media screen and (max-width: 768px) {
+
+    .dashboard-section {
+
+        padding: 4rem 0;
+
+    }
+
+    .dashboard-card .card-content {
+
+        min-height: 150px;
+
+        padding: 1.5rem;
+
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .dashboard-section {
+
+        padding: 3rem 0;
+
+    }
 
     .dashboard-grid {
 
         grid-template-columns: 1fr;
+
+        gap: 1rem;
+
+    }
+
+    .dashboard-card .card-content {
+
+        min-height: 120px;
+
+        padding: 1.25rem;
+
+    }
+
+    .dashboard-value {
+
+        font-size: 2rem;
 
     }
 

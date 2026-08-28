@@ -216,9 +216,9 @@
         "gender": "female",
         "rank": "a",
         "attribute": "ice",
-        "specialty": "stun",
+        "specialty": "support"  ,
         "faction": "hollow-special-operations-section-6",
-        "birthday": "01-01",
+        "birthday": "01-23",
         "version": "1.0",
         "orderVersion": 10,
         "releaseDate": "2024-07-04"
@@ -287,7 +287,7 @@
     {
         "id": 2020,
         "slug": "seth-lowell",
-        "name": "Seth Lowel",
+        "name": "Seth Lowell",
         "gender": "male",
         "rank": "a",
         "attribute": "electric",
@@ -341,7 +341,7 @@
         "birthday": "09-21",
         "version": "1.3",
         "orderVersion": 13,
-        "releaseDate": "2024-11-08"
+        "releaseDate": "2024-11-06"
     },
 
     {
@@ -350,7 +350,7 @@
         "name": "Lighter",
         "gender": "male",
         "rank": "s",
-        "attribute": "electric",
+        "attribute": "fire",
         "specialty": "stun",
         "faction": "sons-of-calydon",
         "birthday": "12-27",
@@ -566,7 +566,7 @@
         "birthday": "08-30",
         "version": "2.1",
         "orderVersion": 21,
-        "releaseDate": "2024-07-04"
+        "releaseDate": "2025-08-06"
     },
 
     {
@@ -587,7 +587,7 @@
     {
         "id": 2040,
         "slug": "orphie-magnusson-&-magus",
-        "name": "Orphie-Magnusson & Magus",
+        "name": "Orphie Magnusson & Magus",
         "gender": "female",
         "rank": "s",
         "attribute": "fire",
@@ -641,7 +641,7 @@
         "birthday": "03-19",
         "version": "2.3",
         "orderVersion": 23,
-        "releaseDate": "2025-11-26"
+        "releaseDate": "2025-11-05"
     },
 
     {
@@ -837,6 +837,21 @@
         "version": "3.1",
         "orderVersion": 31,
         "releaseDate": "2026-07-29"
+    },
+
+    {
+        "id": 2057,
+        "slug": "sigrid-de-lazur",
+        "name": "Sigrid de L'Azur",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "ice",
+        "specialty": "attack",
+        "faction": "airspace-patrol-department",
+        "birthday": "04-23",
+        "version": "3.1",
+        "orderVersion": 31,
+        "releaseDate": "2026-07-19"
     }
 
 ]

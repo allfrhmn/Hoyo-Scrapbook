@@ -27,6 +27,12 @@
     </title>
 
     <!-- ===================================== -->
+    <!-- Favicon -->
+    <!-- ===================================== -->
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236aa8ff'/><text x='50' y='68' font-family='Arial, sans-serif' font-size='48' font-weight='bold' fill='white' text-anchor='middle'>H</text><circle cx='22' cy='22' r='4' fill='white' opacity='0.4'/><circle cx='78' cy='22' r='4' fill='white' opacity='0.4'/><circle cx='22' cy='78' r='4' fill='white' opacity='0.4'/><circle cx='78' cy='78' r='4' fill='white' opacity='0.4'/></svg>">
+
+    <!-- ===================================== -->
     <!-- Bulma -->
     <!-- ===================================== -->
 
@@ -98,6 +104,31 @@
         href="css/components/footer.css"
     >
 
+    <link 
+        rel="stylesheet" 
+        href="css/components/toast.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/skeleton.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/scroll-top.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/ripple.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/modal.css"
+    >
+
     <!-- ===================================== -->
     <!-- Pages -->
     <!-- ===================================== -->
@@ -126,7 +157,6 @@
         rel="stylesheet"
         href="css/pages/detail/detail.css"
     >
-
 
 </head>
 
@@ -192,22 +222,11 @@
 
                         <div class="hero-actions">
 
-                            <a
-
-                                id="backButton"
-
-                                class="btn btn-outline"
-
-                            >
-
+                            <a id="backButton" class="btn btn-outline">
                                 Back
-
                             </a>
 
-                            <a
-                                href="#information"
-                                class="btn btn-primary"
-                            >
+                            <a href="#information" class="btn btn-primary">
                                 Character Info
                             </a>
 
@@ -217,13 +236,7 @@
 
                     <div class="hero-media">
 
-                        <img
-
-                            id="characterPortrait"
-
-                            alt="Character Portrait"
-
-                        >
+                        <img id="characterPortrait" alt="Character Portrait">
 
                     </div>
 
@@ -270,10 +283,7 @@
 
                 <div class="gallery-container">
 
-                    <div
-                        id="galleryList"
-                        class="gallery-grid"
-                    ></div>
+                    <div id="galleryList" class="gallery-grid"></div>
 
                 </div>
 
@@ -310,10 +320,7 @@
 
                 <div class="information-container">
 
-                    <div
-                        id="informationGrid"
-                        class="information-grid"
-                    ></div>
+                    <div id="informationGrid" class="information-grid"></div>
 
                 </div>
 
@@ -358,10 +365,7 @@
 
                 <div class="statistics-container">
 
-                    <div
-                        id="statisticsGrid"
-                        class="statistics-grid"
-                    >
+                    <div id="statisticsGrid" class="statistics-grid">
 
                     </div>
 
@@ -377,35 +381,27 @@
     <!-- Footer -->
     <!-- ===================================== -->
 
-    <footer
-        class="site-footer"
-        id="footer"
-    >
+    <footer class="site-footer" id="footer">
 
-        <div 
-            class="footer-container"
-        >
-
-        </div>
+        <div class="footer-container"></div>
 
     </footer>
 
-
     <!-- ===================================== -->
-    <!-- Config -->
+    <!-- Config & Theme -->
     <!-- ===================================== -->
 
     <script src="js/config/config.js"></script>
+    <script src="js/storage/theme.js"></script>
 
-    `<!-- ===================================== -->
+    <!-- ===================================== -->
     <!-- Utils -->
     <!-- ===================================== -->
 
     <script src="js/utils/helper.js"></script>
-
     <script src="js/utils/formatter.js"></script>
-
     <script src="js/utils/validator.js"></script>
+    <script src="js/utils/animations.js"></script>
 
     <!-- ===================================== -->
     <!-- Storage -->
@@ -418,7 +414,6 @@
     <!-- ===================================== -->
 
     <script src="js/services/genshin.js"></script>
-
     <script src="js/services/zzz.js"></script>
 
     <!-- ===================================== -->
@@ -426,14 +421,31 @@
     <!-- ===================================== -->
 
     <script src="js/components/navbar.js"></script>
-
     <script src="js/components/footer.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/components/scroll-top.js"></script>
+    <script src="js/components/ripple.js"></script>
+    <script src="js/components/shortcuts.js"></script>
+    <script src="js/components/modal.js"></script>
+    <script src="js/components/skeleton.js"></script>
 
     <!-- ===================================== -->
     <!-- Pages -->
     <!-- ===================================== -->
 
     <script src="js/pages/detail.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Service Worker -->
+    <!-- ===================================== -->
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js')
+                .then(() => console.log('✅ Service Worker registered'))
+                .catch((err) => console.warn('⚠️ Service Worker registration failed:', err));
+        }
+    </script>
 
 </body>
 

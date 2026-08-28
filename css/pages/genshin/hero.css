@@ -1,25 +1,51 @@
-/* ===================================== */
-/* Hero Section */
-/* ===================================== */
+/* =====================================
+   Hero Section - Genshin
+===================================== */
 
 .hero-section {
 
     padding-block: 5rem 4rem;
 
+    position: relative;
+
+    overflow: hidden;
+
 }
 
+/* Background dengan nuansa Genshin */
+.hero-section::before {
 
-/* ===================================== */
-/* Hero Content */
-/* ===================================== */
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(circle at 70% 20%,
+            rgba(214, 177, 109, 0.12),
+            transparent 45%),
+        radial-gradient(circle at 30% 80%,
+            rgba(140, 200, 255, 0.08),
+            transparent 40%);
+
+    pointer-events: none;
+
+}
+
+/* =====================================
+   Hero Content
+===================================== */
 
 .hero-content {
 
+    position: relative;
+
+    z-index: 1;
+
     display: grid;
 
-    grid-template-columns:
-        minmax(0, 1fr)
-        minmax(320px, 0.8fr);
+    grid-template-columns: minmax(0, 1fr) minmax(320px, 0.8fr);
 
     align-items: center;
 
@@ -29,10 +55,9 @@
 
 }
 
-
-/* ===================================== */
-/* Hero Text */
-/* ===================================== */
+/* =====================================
+   Hero Text
+===================================== */
 
 .hero-text {
 
@@ -46,10 +71,9 @@
 
 }
 
-
-/* ===================================== */
-/* Eyebrow */
-/* ===================================== */
+/* =====================================
+   Eyebrow
+===================================== */
 
 .hero-eyebrow {
 
@@ -63,14 +87,13 @@
 
     text-transform: uppercase;
 
-    color: var(--primary-color);
+    color: var(--genshin-primary);
 
 }
 
-
-/* ===================================== */
-/* Title */
-/* ===================================== */
+/* =====================================
+   Title
+===================================== */
 
 .hero-title {
 
@@ -78,8 +101,7 @@
 
     max-width: 700px;
 
-    font-size:
-        clamp(2.75rem, 6vw, 4.75rem);
+    font-size: clamp(2.75rem, 6vw, 4.75rem);
 
     font-weight: 800;
 
@@ -87,14 +109,26 @@
 
     letter-spacing: -0.035em;
 
-    color: var(--text-primary);
+    font-family: var(--font-display);
+
+    background: linear-gradient(
+        135deg,
+        var(--color-text) 30%,
+        var(--genshin-primary) 60%,
+        var(--genshin-accent) 100%
+    );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
 
 }
 
-
-/* ===================================== */
-/* Description */
-/* ===================================== */
+/* =====================================
+   Description
+===================================== */
 
 .hero-description {
 
@@ -106,14 +140,13 @@
 
     line-height: 1.7;
 
-    color: var(--text-secondary);
+    color: var(--color-text-muted);
 
 }
 
-
-/* ===================================== */
-/* Hero Actions */
-/* ===================================== */
+/* =====================================
+   Hero Actions
+===================================== */
 
 .hero-actions {
 
@@ -129,10 +162,9 @@
 
 }
 
-
-/* ===================================== */
-/* Hero Media */
-/* ===================================== */
+/* =====================================
+   Hero Media
+===================================== */
 
 .hero-media {
 
@@ -146,10 +178,9 @@
 
 }
 
-
-/* ===================================== */
-/* Hero Media Card */
-/* ===================================== */
+/* =====================================
+   Hero Media Card
+===================================== */
 
 .hero-media-card {
 
@@ -169,52 +200,43 @@
 
     overflow: hidden;
 
-    border: 1px solid
-        color-mix(
-            in srgb,
-            var(--primary-color) 35%,
-            transparent
-        );
+    border: 1px solid rgba(214, 177, 109, 0.25);
 
-    border-radius:
-        var(--radius-lg);
+    border-radius: var(--radius-lg);
 
     background:
 
         radial-gradient(
             circle at 70% 25%,
-            color-mix(
-                in srgb,
-                var(--primary-color) 18%,
-                transparent
-            ),
+            rgba(214, 177, 109, 0.15),
             transparent 35%
         ),
 
-        linear-gradient(
-            145deg,
-            color-mix(
-                in srgb,
-                var(--primary-color) 10%,
-                var(--background-color)
-            ),
-            var(--background-color)
-        );
+        var(--glass-background);
 
-    box-shadow:
-        0 20px 50px
-        color-mix(
-            in srgb,
-            var(--text-primary) 8%,
-            transparent
-        );
+    backdrop-filter: var(--glass-backdrop);
+
+    -webkit-backdrop-filter: var(--glass-backdrop);
+
+    box-shadow: var(--shadow-card);
+
+    transition: all var(--transition-normal) ease;
 
 }
 
+.hero-media-card:hover {
 
-/* ===================================== */
-/* Decorative Circle */
-/* ===================================== */
+    transform: translateY(-6px);
+
+    border-color: rgba(214, 177, 109, 0.40);
+
+    box-shadow: var(--genshin-glow);
+
+}
+
+/* =====================================
+   Decorative Circles
+===================================== */
 
 .hero-media-card::before {
 
@@ -230,21 +252,11 @@
 
     right: -50px;
 
-    border: 1px solid
-        color-mix(
-            in srgb,
-            var(--primary-color) 45%,
-            transparent
-        );
+    border: 1px solid rgba(214, 177, 109, 0.20);
 
     border-radius: 50%;
 
 }
-
-
-/* ===================================== */
-/* Decorative Circle */
-/* ===================================== */
 
 .hero-media-card::after {
 
@@ -260,21 +272,15 @@
 
     right: 15px;
 
-    border: 1px solid
-        color-mix(
-            in srgb,
-            var(--primary-color) 25%,
-            transparent
-        );
+    border: 1px solid rgba(214, 177, 109, 0.12);
 
     border-radius: 50%;
 
 }
 
-
-/* ===================================== */
-/* Media Label */
-/* ===================================== */
+/* =====================================
+   Media Label
+===================================== */
 
 .hero-media-label {
 
@@ -292,14 +298,13 @@
 
     text-transform: uppercase;
 
-    color: var(--primary-color);
+    color: var(--genshin-primary);
 
 }
 
-
-/* ===================================== */
-/* Media Title */
-/* ===================================== */
+/* =====================================
+   Media Title
+===================================== */
 
 .hero-media-title {
 
@@ -307,20 +312,21 @@
 
     z-index: 1;
 
+    font-family: var(--font-display);
+
     font-size: 1.8rem;
 
     font-weight: 800;
 
     line-height: 1.15;
 
-    color: var(--text-primary);
+    color: var(--color-text);
 
 }
 
-
-/* ===================================== */
-/* Media Subtitle */
-/* ===================================== */
+/* =====================================
+   Media Subtitle
+===================================== */
 
 .hero-media-subtitle {
 
@@ -336,16 +342,15 @@
 
     line-height: 1.6;
 
-    color: var(--text-secondary);
+    color: var(--color-text-muted);
 
 }
 
+/* =====================================
+   Responsive
+===================================== */
 
-/* ===================================== */
-/* Responsive */
-/* ===================================== */
-
-@media (max-width: 900px) {
+@media screen and (max-width: 1024px) {
 
     .hero-content {
 
@@ -354,6 +359,26 @@
         gap: 3rem;
 
         min-height: auto;
+
+    }
+
+    .hero-text {
+
+        align-items: center;
+
+        text-align: center;
+
+    }
+
+    .hero-description {
+
+        max-width: 100%;
+
+    }
+
+    .hero-actions {
+
+        justify-content: center;
 
     }
 
@@ -367,24 +392,23 @@
 
         min-height: 320px;
 
+        max-width: 340px;
+
     }
 
 }
 
-
-@media (max-width: 600px) {
+@media screen and (max-width: 768px) {
 
     .hero-section {
 
-        padding-block:
-            3.5rem 3rem;
+        padding-block: 3.5rem 3rem;
 
     }
 
     .hero-title {
 
-        font-size:
-            clamp(2.4rem, 12vw, 3.5rem);
+        font-size: clamp(2.4rem, 8vw, 3.5rem);
 
     }
 
@@ -399,6 +423,63 @@
         min-height: 280px;
 
         padding: 1.5rem;
+
+        max-width: 300px;
+
+    }
+
+    .hero-media-title {
+
+        font-size: 1.4rem;
+
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .hero-section {
+
+        padding-block: 2.5rem 2rem;
+
+    }
+
+    .hero-title {
+
+        font-size: 2rem;
+
+    }
+
+    .hero-actions {
+
+        flex-direction: column;
+
+        width: 100%;
+
+    }
+
+    .hero-actions .btn {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+    .hero-media-card {
+
+        min-height: 220px;
+
+        padding: 1.25rem;
+
+        max-width: 100%;
+
+    }
+
+    .hero-media-card::before,
+    .hero-media-card::after {
+
+        display: none;
 
     }
 

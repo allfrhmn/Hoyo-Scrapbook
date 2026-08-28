@@ -1,6 +1,6 @@
-/* ===================================== */
-/* Statistics Section */
-/* ===================================== */
+/* =====================================
+   Statistics Section
+===================================== */
 
 .statistics-section {
 
@@ -8,9 +8,9 @@
 
 }
 
-/* ===================================== */
-/* Statistics Container */
-/* ===================================== */
+/* =====================================
+   Statistics Container
+===================================== */
 
 .statistics-container {
 
@@ -18,19 +18,15 @@
 
 }
 
-/* ===================================== */
-/* Statistics Grid */
-/* ===================================== */
+/* =====================================
+   Statistics Grid
+===================================== */
 
 .statistics-grid {
 
     display: grid;
 
-    grid-template-columns:
-        repeat(
-            auto-fit,
-            minmax(180px, 1fr)
-        );
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
 
     gap: 1.25rem;
 
@@ -38,9 +34,9 @@
 
 }
 
-/* ===================================== */
-/* Statistics Card */
-/* ===================================== */
+/* =====================================
+   Statistics Card
+===================================== */
 
 .statistics-card {
 
@@ -60,40 +56,35 @@
 
     text-align: center;
 
-    background:
-        var(--surface-color);
+    background: var(--glass-background);
 
-    border:
-        1px solid
-        var(--border-color);
+    backdrop-filter: var(--glass-backdrop);
 
-    border-radius:
-        var(--radius-lg);
+    -webkit-backdrop-filter: var(--glass-backdrop);
 
-    transition:
-        transform .25s ease,
-        box-shadow .25s ease;
+    border: 1px solid var(--glass-border);
+
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-card);
+
+    transition: all var(--transition-normal) ease;
 
 }
-
-/* ===================================== */
-/* Hover */
-/* ===================================== */
 
 .statistics-card:hover {
 
-    transform:
-        translateY(-4px);
+    transform: translateY(-4px);
 
-    box-shadow:
-        0 .5rem 1.5rem
-        rgba(0, 0, 0, .08);
+    border-color: rgba(106, 168, 255, 0.15);
+
+    box-shadow: var(--shadow-card-hover);
 
 }
 
-/* ===================================== */
-/* Label */
-/* ===================================== */
+/* =====================================
+   Label
+===================================== */
 
 .statistics-label {
 
@@ -101,20 +92,17 @@
 
     font-weight: 600;
 
-    color:
-        var(--text-secondary);
+    color: var(--color-text-muted);
 
-    text-transform:
-        uppercase;
+    text-transform: uppercase;
 
-    letter-spacing:
-        .08em;
+    letter-spacing: .08em;
 
 }
 
-/* ===================================== */
-/* Value */
-/* ===================================== */
+/* =====================================
+   Value
+===================================== */
 
 .statistics-value {
 
@@ -124,14 +112,13 @@
 
     line-height: 1.3;
 
-    color:
-        var(--text-primary);
+    color: var(--color-text);
 
 }
 
-/* ===================================== */
-/* Icon / Image */
-/* ===================================== */
+/* =====================================
+   Icon / Image
+===================================== */
 
 .statistics-icon {
 
@@ -143,9 +130,9 @@
 
 }
 
-/* ===================================== */
-/* Image Group */
-/* ===================================== */
+/* =====================================
+   Image Group
+===================================== */
 
 .statistics-image-group {
 
@@ -159,16 +146,23 @@
 
 }
 
-/* ===================================== */
-/* Responsive */
-/* ===================================== */
+/* =====================================
+   Responsive
+===================================== */
 
 @media screen and (max-width: 768px) {
 
+    .statistics-section {
+
+        padding: 3rem 0;
+
+    }
+
     .statistics-grid {
 
-        grid-template-columns:
-            repeat(2, 1fr);
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 1rem;
 
     }
 
@@ -176,10 +170,25 @@
 
 @media screen and (max-width: 480px) {
 
+    .statistics-section {
+
+        padding: 2rem 0;
+
+    }
+
     .statistics-grid {
 
-        grid-template-columns:
-            1fr;
+        grid-template-columns: 1fr;
+
+        gap: .75rem;
+
+    }
+
+    .statistics-card {
+
+        min-height: 120px;
+
+        padding: 1rem;
 
     }
 

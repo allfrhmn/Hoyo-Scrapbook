@@ -10,11 +10,9 @@ async function drawPDFCover(doc) {
 
     const owner = getOwner();
 
-    const statistics =
-        await getCollectionStatistics();
+    const statistics = await getCollectionStatistics();
 
-    const today =
-        formatPDFDate();
+    const today = formatPDFDate();
 
     // =====================================
     // Background
@@ -26,13 +24,29 @@ async function drawPDFCover(doc) {
         PDF_THEME.colors.secondary[2]
     );
 
-    doc.rect(
-        0,
-        0,
-        PDF_THEME.page.width,
-        PDF_THEME.page.height,
-        "F"
-    );
+    doc.rect(0, 0, PDF_THEME.page.width, PDF_THEME.page.height, "F");
+
+    // =====================================
+    // Decorative Elements
+    // =====================================
+
+    // Circle 1 - Large di kanan atas
+    doc.setFillColor(106, 168, 255, 0.04);
+    doc.circle(190, 50, 140, "F");
+
+    // Circle 2 - Medium di kiri bawah
+    doc.setFillColor(157, 125, 255, 0.04);
+    doc.circle(30, 250, 90, "F");
+
+    // Circle 3 - Small di kanan bawah
+    doc.setFillColor(84, 216, 255, 0.03);
+    doc.circle(170, 270, 60, "F");
+
+    // Decorative dots
+    doc.setFillColor(106, 168, 255, 0.06);
+    for (let i = 0; i < 5; i++) {
+        doc.circle(20 + (i * 40), 20, 2, "F");
+    }
 
     // =====================================
     // Title
@@ -51,7 +65,7 @@ async function drawPDFCover(doc) {
         doc,
         "SCRAPBOOK",
         PDF_THEME.cover.subtitleY,
-        PDF_THEME.typography.subHeading,
+        PDF_THEME.typography.subtitle,
         "normal",
         PDF_THEME.colors.white
     );
@@ -110,15 +124,12 @@ async function drawPDFCover(doc) {
         PDF_THEME.colors.primary[2]
     );
 
-    doc.setLineWidth(
-        PDF_THEME.divider.thickness
-    );
+    doc.setLineWidth(PDF_THEME.divider.thickness);
 
     doc.line(
         PDF_THEME.page.margin,
         PDF_THEME.cover.dividerY,
-        PDF_THEME.page.width -
-            PDF_THEME.page.margin,
+        PDF_THEME.page.width - PDF_THEME.page.margin,
         PDF_THEME.cover.dividerY
     );
 
@@ -136,72 +147,41 @@ async function drawPDFCover(doc) {
     );
 
     // =====================================
-    // Statistics
+    // Statistics - Left Column
     // =====================================
 
     const statisticsRows = [
-
-        [
-            "Total Database",
-            statistics.totalDatabase
-        ],
-
-        [
-            "Collected",
-            statistics.collected
-        ],
-
-        [
-            "Missing",
-            statistics.missing
-        ],
-
-        [
-            "Completion",
-            `${statistics.completion}%`
-        ]
-
+        ["Total Database", statistics.totalDatabase],
+        ["Collected", statistics.collected],
+        ["Missing", statistics.missing],
+        ["Completion", `${statistics.completion}%`]
     ];
 
-    let statisticsY =
-        PDF_THEME.cover.statisticsStartY;
+    let statisticsY = PDF_THEME.cover.statisticsStartY;
 
-    statisticsRows.forEach(
+    statisticsRows.forEach(([label, value]) => {
 
-        ([label, value]) => {
+        drawLabelValue(
+            doc,
+            label,
+            value,
+            PDF_THEME.page.margin,
+            statisticsY,
+            {
+                labelColor: PDF_THEME.colors.primary,
+                valueColor: PDF_THEME.colors.white,
+                labelSize: PDF_THEME.typography.tiny,
+                valueSize: PDF_THEME.typography.body,
+                valueOffset: 5
+            }
+        );
 
-            drawLabelValue(
-                doc,
-                label,
-                value,
-                PDF_THEME.page.margin,
-                statisticsY,
-                {
-                    labelColor:
-                        PDF_THEME.colors.primary,
+        statisticsY += PDF_THEME.cover.statisticsRowGap;
 
-                    valueColor:
-                        PDF_THEME.colors.white,
-
-                    labelSize:
-                        PDF_THEME.typography.tiny,
-
-                    valueSize:
-                        PDF_THEME.typography.body,
-
-                    valueOffset: 5
-                }
-            );
-
-            statisticsY +=
-                PDF_THEME.cover.statisticsRowGap;
-
-        }
-
-    );
+    });
 
     // =====================================
-    // Game Statistics
+    // Statistics - Right Column (Game)
     // =====================================
 
     drawLabelValue(
@@ -211,17 +191,10 @@ async function drawPDFCover(doc) {
         110,
         PDF_THEME.cover.statisticsStartY,
         {
-            labelColor:
-                PDF_THEME.colors.primary,
-
-            valueColor:
-                PDF_THEME.colors.white,
-
-            labelSize:
-                PDF_THEME.typography.tiny,
-
-            valueSize:
-                PDF_THEME.typography.body
+            labelColor: PDF_THEME.colors.gold,
+            valueColor: PDF_THEME.colors.white,
+            labelSize: PDF_THEME.typography.tiny,
+            valueSize: PDF_THEME.typography.body
         }
     );
 
@@ -230,20 +203,12 @@ async function drawPDFCover(doc) {
         "Zenless Zone Zero",
         statistics.totalZZZ,
         110,
-        PDF_THEME.cover.statisticsStartY +
-            PDF_THEME.cover.statisticsRowGap,
+        PDF_THEME.cover.statisticsStartY + PDF_THEME.cover.statisticsRowGap,
         {
-            labelColor:
-                PDF_THEME.colors.primary,
-
-            valueColor:
-                PDF_THEME.colors.white,
-
-            labelSize:
-                PDF_THEME.typography.tiny,
-
-            valueSize:
-                PDF_THEME.typography.body
+            labelColor: PDF_THEME.colors.cyan,
+            valueColor: PDF_THEME.colors.white,
+            labelSize: PDF_THEME.typography.tiny,
+            valueSize: PDF_THEME.typography.body
         }
     );
 
@@ -253,7 +218,7 @@ async function drawPDFCover(doc) {
 
     drawCenteredText(
         doc,
-        "Personal Collection",
+        "Personal Collection • HoYoverse Scrapbook",
         266,
         PDF_THEME.typography.tiny,
         "normal",

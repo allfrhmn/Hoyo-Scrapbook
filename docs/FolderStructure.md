@@ -14,35 +14,29 @@ The project is organized into separate sections for pages, JavaScript logic, dat
 hoyo-scrapbook/
 │
 ├── assets/
-│   │
 │   ├── genshin/
 │   │   ├── characters/
+│   │   │   ├── icons/
 │   │   │   ├── portraits/
-│   │   │   ├── chibis/
 │   │   │   └── wishes/
-│   │   │
-│   │   ├── weapons/
 │   │   ├── elements/
+│   │   ├── qualities/
 │   │   ├── regions/
-│   │   └── qualities/
-│   │
-│   ├── zzz/
-│   │   ├── agents/
-│   │   │   ├── portraits/
-│   │   │   ├── chibis/
-│   │   │   └── mindscapes/
-│   │   │
-│   │   ├── attributes/
-│   │   ├── specialties/
-│   │   ├── factions/
-│   │   └── ranks/
-│   │
-│   └── shared/
-│       ├── icons/
-│       └── logos/
+│   │   └── weapons/
+│   ├── shared/
+│   │   ├── hero/
+│   │   └── logos/
+│   └── zzz/
+│       ├── agents/
+│       │   ├── icons/
+│       │   ├── mindscapes/
+│       │   └── portraits/
+│       ├── attributes/
+│       ├── factions/
+│       ├── ranks/
+│       └── specialties/
 │
 ├── css/
-│   │
 │   ├── base/
 │   │   ├── reset.css
 │   │   ├── variables.css
@@ -50,567 +44,343 @@ hoyo-scrapbook/
 │   │   ├── variables-zzz.css
 │   │   ├── typography.css
 │   │   └── global.css
-│   │
 │   ├── components/
 │   │   ├── navbar.css
 │   │   ├── footer.css
 │   │   ├── button.css
-│   │   ├── badge.css
-│   │   └── card.css
-│   │
-│   ├── pages/
-│   │   ├── home/
-│   │   ├── genshin/
-│   │   ├── zzz/
-│   │   ├── collection/
-│   │   └── detail/
-│   │
-│   └── utilities/
-│       ├── animations.css
-│       └── responsive.css
+│   │   ├── pagination.css
+│   │   ├── birthday-calendar.css
+│   │   ├── toast.css
+│   │   ├── skeleton.css
+│   │   ├── scroll-top.css
+│   │   ├── ripple.css
+│   │   ├── modal.css
+│   │   ├── search-history.css
+│   │   └── filter-presets.css
+│   └── pages/
+│       ├── home/
+│       │   ├── hero.css
+│       │   ├── about.css
+│       │   ├── features.css
+│       │   ├── game-universe.css
+│       │   ├── collection-preview.css
+│       │   └── dashboard.css
+│       ├── collection/
+│       │   ├── hero.css
+│       │   ├── dashboard.css
+│       │   ├── card.css
+│       │   ├── grid.css
+│       │   ├── toolbar.css
+│       │   └── collection.css
+│       ├── detail/
+│       │   ├── hero.css
+│       │   ├── gallery.css
+│       │   ├── information.css
+│       │   ├── statistics.css
+│       │   └── detail.css
+│       ├── genshin/
+│       │   ├── hero.css
+│       │   ├── summary.css
+│       │   ├── card.css
+│       │   ├── grid.css
+│       │   └── toolbar.css
+│       └── zzz/
+│           ├── hero.css
+│           ├── summary.css
+│           ├── card.css
+│           ├── grid.css
+│           └── toolbar.css
 │
 ├── data/
 │   ├── genshin.json
 │   └── zzz.json
 │
 ├── docs/
-│   ├── FolderSctructure.md
 │   ├── API.md
-│   └── ...
+│   ├── FolderStructure.md
+│   └── JSON Schema.md
 │
 ├── js/
-│   │
 │   ├── components/
 │   │   ├── navbar.js
 │   │   ├── footer.js
-│   │   └── pagination.js
-│   │
+│   │   ├── pagination.js
+│   │   ├── birthday-calendar.js
+│   │   ├── toast.js
+│   │   ├── skeleton.js
+│   │   ├── scroll-top.js
+│   │   ├── ripple.js
+│   │   ├── shortcuts.js
+│   │   └── modal.js
 │   ├── config/
 │   │   └── config.js
-│   │
+│   ├── filters/
+│   │   ├── filter.js
+│   │   ├── pipeline.js
+│   │   ├── search.js
+│   │   └── sort.js
 │   ├── pages/
 │   │   ├── home.js
-│   │   ├── genshin.js
-│   │   ├── zzz.js
 │   │   ├── collection.js
-│   │   └── detail.js
-│   │
-│   ├── services/
+│   │   ├── detail.js
 │   │   ├── genshin.js
 │   │   └── zzz.js
-│   │
+│   ├── pdf/
+│   │   ├── config/
+│   │   │   ├── document.js
+│   │   │   └── theme.js
+│   │   ├── sections/
+│   │   │   ├── cover.js
+│   │   │   ├── summary.js
+│   │   │   ├── cards.js
+│   │   │   └── footer.js
+│   │   └── utils/
+│   │       ├── helper.js
+│   │       ├── image.js
+│   │       ├── layout.js
+│   │       └── export.js
+│   ├── services/
+│   │   ├── collection-data.js
+│   │   ├── genshin.js
+│   │   └── zzz.js
 │   ├── storage/
 │   │   ├── collection.js
+│   │   ├── owner.js
 │   │   ├── progress.js
-│   │   └── statistics.js
-│   │
+│   │   ├── statistics.js
+│   │   ├── theme.js
+│   │   ├── search-history.js
+│   │   ├── auto-backup.js
+│   │   └── filter-presets.js
 │   └── utils/
 │       ├── formatter.js
-│       └── helper.js
+│       ├── helper.js
+│       ├── validator.js
+│       ├── animations.js
+│       ├── csv-export.js
+│       ├── confetti.js
+│       └── chart.js
 │
 ├── index.html
+├── collection.html
+├── detail.html
 ├── genshin.html
 ├── zzz.html
-├── collection.html
-└── detail.html
-
+├── README.md
+├── sw.js
+└── manifest.json
 ```
 
 ---
 
 ## Main Directories
 
-```assets/```
+### `assets/`
 
 Contains all images and other visual assets used by the scrapbook.
 
 The assets are separated by game to keep the project organized.
 
-```assets/genshin/```
+#### `assets/genshin/`
 
-Contains Genshin Impact-related assets.
+Contains Genshin Impact-related assets:
+- `characters/` - Character portraits, icons, and wish artwork
+- `elements/` - Element icons (Pyro, Hydro, Anemo, etc.)
+- `regions/` - Region icons (Mondstadt, Liyue, Inazuma, etc.)
+- `qualities/` - Quality/rarity assets (4-Star, 5-Star)
+- `weapons/` - Weapon type icons
 
-```
-assets/
-└── genshin/
-    ├── characters/
-    │   ├── portraits/
-    │   └── wishes/
-    │
-    ├── elements/
-    ├── regions/
-    └── qualities/
+#### `assets/zzz/`
 
-```
+Contains Zenless Zone Zero-related assets:
+- `agents/` - Agent portraits, icons, and mindscape artwork
+- `attributes/` - Attribute icons (Electric, Fire, Ice, etc.)
+- `factions/` - Faction icons (Victoria Housekeeping, Cunning Hares, etc.)
+- `ranks/` - Rank assets (S-Rank, A-Rank)
+- `specialties/` - Specialty icons
 
-```characters/```
+#### `assets/shared/`
 
-Contains character artwork.
-
-- ```portraits/``` — Character portrait images.
-- ```wishes/``` — Full Wish artwork and related character artwork.
-
-```elements/```
-
-Contains Genshin element icons.
-
-```regions/```
-
-Contains region icons used by character cards and detail pages.
-
-```qualities/```
-
-Contains quality/rating assets for character rarity.
-
-```assets/zzz/```
-
-Contains Zenless Zone Zero-related assets.
-
-```
-
-assets/
-└── zzz/
-    ├── agents/
-    │   ├── portraits/
-    │   └── mindscapes/
-    │
-    ├── attributes/
-    ├── factions/
-    └── ranks/
-
-```
-
-```agents/```
-
-Contains agent artwork.
-
-- ```portraits/``` — Agent portrait images.
-- ```mindscapes/``` — Mindscape-related artwork.
-
-```attributes/```
-
-Contains ZZZ attribute icons.
-
-```factions/```
-
-Contains faction icons.
-
-```ranks/```
-
-Contains agent rank assets.
+Contains shared assets:
+- `hero/` - Hero section artwork
+- `logos/` - Game logos and brand assets
 
 ---
 
-```css/```
+### `css/`
 
 Contains all styling used by the project.
 
-The CSS is separated into reusable styles and page-specific styles.
+The CSS is separated into:
+- `base/` - Foundational styles (reset, variables, typography, global)
+- `components/` - Reusable UI component styles
+- `pages/` - Page-specific styles
 
-```
-css/
-├── base/
-├── components/
-├── layout/
-└── pages/
+#### `css/base/`
 
-```
+Contains foundational styles:
+- `reset.css` - CSS reset
+- `variables.css` - CSS custom properties (colors, spacing, shadows, dark/light mode)
+- `variables-genshin.css` - Genshin Impact theme variables
+- `variables-zzz.css` - Zenless Zone Zero theme variables
+- `typography.css` - Font styles and responsive typography
+- `global.css` - Global layout, glassmorphism, animations, scrollbar
 
-```base/```
+#### `css/components/`
 
-Contains foundational styles such as:
+Contains reusable UI component styles:
+- `navbar.css` - Navigation bar with theme toggle and hamburger menu
+- `footer.css` - Footer with links and branding
+- `button.css` - Button variants (primary, secondary, outline, danger, success)
+- `pagination.css` - Pagination controls
+- `birthday-calendar.css` - Birthday calendar component
+- `toast.css` - Toast notification styles
+- `skeleton.css` - Loading skeleton styles
+- `scroll-top.css` - Scroll to top button
+- `ripple.css` - Ripple effect
+- `modal.css` - Custom confirmation modal
+- `search-history.css` - Search history UI
+- `filter-presets.css` - Filter presets UI
 
-- Reset styles
-- Typography
-- Variables
-- Global colors
+#### `css/pages/`
 
-```components/```
-
-Contains reusable UI component styles.
-
-Examples:
-
-- Buttons
-- Cards
-- Navbar
-- Footer
-- Pagination
-
-```pages/```
-
-Contains styles specific to individual pages.
-
-```
-
-pages/
-├── collection/
-├── genshin/
-├── zzz/
-└── detail/
-
-```
----
-
-```docs\```
-
-Contains project documentation.
-
-```
-
-docs/
-├── API.md
-├── CHANGELOG.md
-├── FolderStructure.md
-├── JSON Schema.md
-└── Roadmap.md
-
-```
-
-```API.md```
-
-Documents external references and APIs used by the project.
-
-```FolderStructure.md```
-
-Documents the project's directory and file organization.
-
-```JSON Schema.md```
-
-Documents the structure and attributes of the local JSON data.
+Contains page-specific styles:
+- `home/` - Home page (hero, about, features, game-universe, collection-preview, dashboard)
+- `collection/` - Collection page (hero, dashboard, card, grid, toolbar)
+- `detail/` - Detail page (hero, gallery, information, statistics)
+- `genshin/` - Genshin Impact page (hero, summary, card, grid, toolbar)
+- `zzz/` - Zenless Zone Zero page (hero, summary, card, grid, toolbar)
 
 ---
 
-```data/```
-
-Contains the local JSON datasets.
-
-```
-
-data/
-├── genshin.json
-└── zzz.json
-
-```
-
-```genshin.json```
-
-Contains Genshin Impact character data.
-
-```zzz.json```
-
-Contains Zenless Zone Zero agent data.
-
-The project uses local JSON data instead of requesting character information every time the page loads.
-
-
-```js/```
-
-Contains the JavaScript logic of the project.
-
-The JavaScript is separated by responsibility and page.
-
-```
-
-js/
-├── config/
-├── components/
-├── utils/
-├── genshin/
-├── zzz/
-├── collection/
-├── detail/
-└── pdf/
-
-```
-
-```js/components/```
-
-Contains JavaScript logic specific to the Global page.
-
-Typical responsibilities include:
-
-- Navbar
-- Footer
-- Pagination
-
-```js/genshin/```
-
-Contains JavaScript logic specific to the Genshin Impact page.
-
-Typical responsibilities include:
-
-- Loading character data
-- Rendering character cards
-- Searching characters
-- Filtering characters
-- Sorting characters
-- Managing collection state
-
-```js/zzz/```
-
-Contains JavaScript logic specific to the Zenless Zone Zero page.
-
-Typical responsibilities include:
-
-- Loading agent data
-- Rendering agent cards
-- Searching agents
-- Filtering agents
-- Sorting agents
-- Managing collection state
-
-```js/collection/```
-
-Contains JavaScript logic for the personal collection page.
-
-Typical responsibilities include:
-
-- Reading collected characters
-- Combining Genshin and ZZZ collections
-- Filtering the collection
-- Searching the collection
-- Sorting the collection
-- Managing collection ownership
-- Importing and exporting collection data
-- Exporting the collection to PDF
-
-```js/detail/```
-
-Contains JavaScript logic for the character/agent detail page.
-
-The detail page is shared between Genshin Impact and Zenless Zone Zero.
-
-Depending on the selected character, the page can display:
-
-- Character/agent name
-- Portrait
-- Artwork
-- Wish artwork
-- Mindscape artwork
-- Element/attribute
-- Region/faction
-- Quality/rank
-- Version
-- Release date
-- Collection information
-- Statistics
-
-```js/pdf/```
-
-Contains the PDF export system.
-
-```
-js/
-└── pdf/
-    ├── config/
-    ├── utils/
-    ├── sections/
-    └── export.js
-
-```
-
-The PDF system is separated into smaller modules so each part of the generated document can be maintained independently.
-
-```js/pdf/config/```
-
-Contains PDF configuration.
-
-```theme.js```
-
-Defines the visual theme used by the generated PDF.
-
-Examples include:
-
-- Colors
-- Typography
-- Spacing
-- Borders
-- Card styling
-
-```document.js```
-
-Contains document-level configuration.
-
-Examples include:
-
-- Page size
-- Margins
-- Orientation
-- Document settings
-
-```js/pdf/utils/```
-
-Contains reusable PDF helper functions.
-
-```helper.js```
-
-Contains general helper functions used by the PDF system.
-
-```image.js```
-
-Handles image-related operations for the PDF.
-
-```layout.js```
-
-Contains reusable layout calculations and positioning logic.
-
-Examples include:
-
-- Total collection
-- Genshin collection count
-- ZZZ collection count
-- Completion percentage
-- Quality breakdown
-- Rank breakdown
-
-```js/pdf/sections/```
-
-Contains individual PDF sections.
-
-```
-
-sections/
-├── cover.js
-├── summary.js
-├── cards.js
-└── footer.js
-
-```
-
-```cover.js```
-
-Generates the PDF cover section.
-
-```summary.js```
-
-Generates collection summary information.
-
-```cards.js```
-
-Generates collected character/agent cards.
-
-footer.js
-
-Generates the PDF footer and related footer content.
-
-js/pdf/export.js
-
-Acts as the main entry point for PDF generation.
-
-It connects the PDF configuration, utilities, and individual sections into one complete document.
-
-General flow:
-
-```
-
-export.js
-    │
-    ├── config
-    │
-    ├── utilities
-    │
-    ├── cover
-    │
-    ├── summary
-    │
-    ├── cards
-    │
-    └── footer
-            │
-            ▼
-       Final PDF
-
-```
+### `data/`
+
+Contains local JSON datasets:
+- `genshin.json` - Genshin Impact character data (118 characters)
+- `zzz.json` - Zenless Zone Zero agent data (56 agents)
 
 ---
 
-## HTML Pages
+### `docs/`
 
-The project currently contains several main HTML pages.
-
-```
-
-index.html
-genshin.html
-zzz.html
-detail.html
-collection.html
-
-```
-
-```index.html```
-
-The main/home page of the scrapbook.
-
-It provides navigation to the different parts of the project.
+Contains project documentation:
+- `API.md` - External references and APIs
+- `FolderStructure.md` - Project directory structure
+- `JSON Schema.md` - JSON data structure documentation
 
 ---
 
-```genshin.html```
+### `js/`
 
-Displays the Genshin Impact character archive.
+Contains all JavaScript logic.
 
-Main sections include:
+#### `js/components/`
 
-- Hero
-- Character toolbar
-- Collection summary
-- Character grid
-- Pagination
+Reusable UI components:
+- `navbar.js` - Navigation bar with hamburger menu and theme toggle
+- `footer.js` - Footer with links
+- `pagination.js` - Pagination controls
+- `birthday-calendar.js` - Birthday calendar component
+- `toast.js` - Toast notification system
+- `skeleton.js` - Loading skeleton renderer
+- `scroll-top.js` - Scroll to top button
+- `ripple.js` - Ripple effect on buttons
+- `shortcuts.js` - Keyboard shortcuts
+- `modal.js` - Custom confirmation modal
+
+#### `js/config/`
+
+Configuration:
+- `config.js` - App configuration (name, version, data paths)
+
+#### `js/filters/`
+
+Data processing:
+- `filter.js` - Filter by field
+- `pipeline.js` - Data processing pipeline
+- `search.js` - Search by keyword
+- `sort.js` - Sort by field
+
+#### `js/pages/`
+
+Page-specific logic:
+- `home.js` - Home page
+- `collection.js` - Collection page
+- `detail.js` - Character detail page
+- `genshin.js` - Genshin Impact page
+- `zzz.js` - Zenless Zone Zero page
+
+#### `js/pdf/`
+
+PDF export system:
+- `config/` - PDF configuration (theme, document)
+- `sections/` - PDF sections (cover, summary, cards, footer)
+- `utils/` - PDF utilities (helper, image, layout, export)
+
+#### `js/services/`
+
+Data services:
+- `collection-data.js` - Collection data service
+- `genshin.js` - Genshin data service
+- `zzz.js` - ZZZ data service
+
+#### `js/storage/`
+
+LocalStorage management:
+- `collection.js` - Collection CRUD operations
+- `owner.js` - Owner name storage
+- `progress.js` - Collection progress calculation
+- `statistics.js` - Collection statistics
+- `theme.js` - Theme preference storage
+- `search-history.js` - Search history storage
+- `auto-backup.js` - Auto backup
+- `filter-presets.js` - Filter presets storage
+
+#### `js/utils/`
+
+Utility functions:
+- `formatter.js` - Formatting functions (birthday, quality)
+- `helper.js` - Helper functions (capitalize)
+- `validator.js` - Validation functions (isEmpty)
+- `animations.js` - Staggered animation
+- `csv-export.js` - CSV export
+- `confetti.js` - Confetti effect
+- `chart.js` - Collection stats chart
 
 ---
 
-```zzz.html```
+### HTML Pages
 
-Displays the Zenless Zone Zero agent archive.
+The project contains five main HTML pages:
 
-Main sections include:
-
-- Hero
-- Agent toolbar
-- Collection summary
-- Agent grid
-- Pagination
-
----
-
-```detail.html```
-
-Displays detailed information about a selected character or agent.
-
-The same page is used for both Genshin Impact and Zenless Zone Zero.
+| Page | File | Description |
+|------|------|-------------|
+| Home | `index.html` | Main landing page with overview and navigation |
+| Collection | `collection.html` | Personal collection dashboard and management |
+| Detail | `detail.html` | Character/agent detail view |
+| Genshin | `genshin.html` | Genshin Impact character archive |
+| ZZZ | `zzz.html` | Zenless Zone Zero agent archive |
 
 ---
 
-```collection.html```
+### Root Files
 
-Displays the user's personal collection.
-
-It combines collected characters and agents from both games into one page.
-
-Main sections include:
-
-- Hero
-- Collection dashboard
-- Collection toolbar
-- Collection grid
-- Pagination
+| File | Description |
+|------|-------------|
+| `README.md` | Project documentation |
+| `sw.js` | Service Worker for offline support |
+| `manifest.json` | PWA manifest |
 
 ---
 
-# Design Principles
+## Design Principles
 
 The project structure follows several basic principles:
 
-1. Separate data from UI logic.
-2. Separate reusable utilities from page-specific logic.
-3. Keep Genshin and ZZZ data organized independently.
-4. Reuse shared components whenever possible.
-5. Keep PDF generation modular.
-6. Store scrapbook data locally.
-7. Keep the project suitable for personal local use.
-
-This structure allows new characters, agents, pages, components, and PDF features to be added without putting all of the project logic into a single JavaScript or CSS file.
-
----
+1. **Separate data from UI logic** - Data is stored in JSON files, separate from presentation
+2. **Separate reusable utilities from page-specific logic** - Components are reusable across pages
+3. **Keep Genshin and ZZZ data organized independently** - Each game has its own data and assets
+4. **Reuse shared components whenever possible** - Navbar, footer, pagination, etc.
+5. **Keep PDF generation modular** - Each PDF section is in its own file
+6. **Store scrapbook data locally** - No external database required
+7. **Keep the project suitable for personal local use** - No backend server needed

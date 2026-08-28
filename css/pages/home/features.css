@@ -11,32 +11,48 @@
 }
 
 /* =====================================
-   Heading
+   Section Heading
 ===================================== */
 
 .section-heading {
 
-    display: flex;
-
-    flex-direction: column;
-
-    gap: .75rem;
+    text-align: center;
 
     margin-bottom: 3rem;
-
-    max-width: 720px;
 
 }
 
 .section-heading .section-eyebrow {
 
-    width: fit-content;
+    display: inline-block;
+
+    margin-bottom: .75rem;
 
 }
 
-.section-description {
+.section-heading .section-title {
+
+    font-family: var(--font-display);
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+
+    font-weight: 700;
+
+    color: var(--color-text);
+
+    margin-bottom: .75rem;
+
+}
+
+.section-heading .section-description {
+
+    max-width: 640px;
+
+    margin: 0 auto;
 
     color: var(--color-text-muted);
+
+    font-size: 1.05rem;
 
     line-height: 1.8;
 
@@ -50,7 +66,7 @@
 
     display: grid;
 
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(2, 1fr);
 
     gap: 1.75rem;
 
@@ -76,19 +92,54 @@
 
     box-shadow: var(--shadow-card);
 
-    transition: var(--transition-normal);
+    transition: all var(--transition-normal) ease;
 
     overflow: hidden;
+
+    position: relative;
+
+}
+
+/* Accent Line */
+.features-grid .card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    right: 0;
+
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        var(--color-primary),
+        var(--color-secondary)
+    );
+
+    opacity: 0;
+
+    transition: opacity var(--transition-normal) ease;
+
+}
+
+.features-grid .card:hover::before {
+
+    opacity: 1;
 
 }
 
 .features-grid .card:hover {
 
-    transform: translateY(-6px);
+    transform: translateY(-8px);
 
-    border-color: rgba(106,168,255,.35);
+    border-color: rgba(106, 168, 255, 0.20);
 
-    box-shadow: var(--shadow-glow-primary);
+    box-shadow: var(--shadow-card-hover);
 
 }
 
@@ -104,7 +155,23 @@
 
     gap: 1rem;
 
-    padding: 2rem;
+    padding: 2.5rem 2rem;
+
+    height: 100%;
+
+}
+
+/* =====================================
+   Icon
+===================================== */
+
+.features-grid .card-icon {
+
+    font-size: 2.5rem;
+
+    line-height: 1;
+
+    margin-bottom: .5rem;
 
 }
 
@@ -113,6 +180,8 @@
 ===================================== */
 
 .card-title {
+
+    font-family: var(--font-display);
 
     font-size: 1.2rem;
 
@@ -132,6 +201,10 @@
 
     line-height: 1.8;
 
+    font-size: .95rem;
+
+    flex: 1;
+
 }
 
 /* =====================================
@@ -140,9 +213,57 @@
 
 @media screen and (max-width: 768px) {
 
+    .features-section {
+
+        padding: 4rem 0;
+
+    }
+
     .features-grid {
 
         grid-template-columns: 1fr;
+
+        gap: 1.25rem;
+
+    }
+
+    .features-grid .card-content {
+
+        padding: 2rem 1.5rem;
+
+    }
+
+    .card-title {
+
+        font-size: 1.1rem;
+
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .features-section {
+
+        padding: 3rem 0;
+
+    }
+
+    .features-grid .card-content {
+
+        padding: 1.5rem 1.25rem;
+
+    }
+
+    .card-title {
+
+        font-size: 1rem;
+
+    }
+
+    .card-description {
+
+        font-size: .9rem;
 
     }
 

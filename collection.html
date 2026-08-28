@@ -27,6 +27,12 @@
     </title>
 
     <!-- ===================================== -->
+    <!-- Favicon -->
+    <!-- ===================================== -->
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236aa8ff'/><text x='50' y='68' font-family='Arial, sans-serif' font-size='48' font-weight='bold' fill='white' text-anchor='middle'>H</text><circle cx='22' cy='22' r='4' fill='white' opacity='0.4'/><circle cx='78' cy='22' r='4' fill='white' opacity='0.4'/><circle cx='22' cy='78' r='4' fill='white' opacity='0.4'/><circle cx='78' cy='78' r='4' fill='white' opacity='0.4'/></svg>">
+
+    <!-- ===================================== -->
     <!-- Bulma -->
     <!-- ===================================== -->
 
@@ -106,6 +112,41 @@
     <link 
         rel="stylesheet" 
         href="css/components/footer.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/toast.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/skeleton.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/scroll-top.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/ripple.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/modal.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/search-history.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/filter-presets.css"
     >
 
     <!-- ===================================== -->
@@ -319,107 +360,76 @@
                     <!-- Dashboard Grid -->
                     <!-- ===================================== -->
 
-                    <div
-                        class="dashboard-grid"
-                    >
+                    <div class="dashboard-grid">
 
-                        <!-- ===================================== -->
                         <!-- Total Collection -->
-                        <!-- ===================================== -->
-
-                        <article
-                            class="dashboard-card"
-                        >
+                        <article class="dashboard-card">
 
                             <p class="dashboard-label">
-
                                 Total Collection
-
                             </p>
 
-                            <p
-                                class="dashboard-value"
-                                id="totalCollection"
-                            >
-
+                            <p class="dashboard-value" id="totalCollection">
                                 0
-
                             </p>
 
                         </article>
 
-                        <!-- ===================================== -->
                         <!-- Genshin Impact -->
-                        <!-- ===================================== -->
-
-                        <article
-                            class="dashboard-card"
-                        >
+                        <article class="dashboard-card">
 
                             <p class="dashboard-label">
-
                                 Genshin Impact
-
                             </p>
 
-                            <p
-                                class="dashboard-value"
-                                id="genshinCollection"
-                            >
-
+                            <p class="dashboard-value" id="genshinCollection">
                                 0
-
                             </p>
 
                         </article>
 
-                        <!-- ===================================== -->
                         <!-- Zenless Zone Zero -->
-                        <!-- ===================================== -->
-
-                        <article
-                            class="dashboard-card"
-                        >
+                        <article class="dashboard-card">
 
                             <p class="dashboard-label">
-
                                 Zenless Zone Zero
-
                             </p>
 
-                            <p
-                                class="dashboard-value"
-                                id="zzzCollection"
-                            >
-
+                            <p class="dashboard-value" id="zzzCollection">
                                 0
-
                             </p>
 
                         </article>
 
-                        <!-- ===================================== -->
                         <!-- Completion -->
-                        <!-- ===================================== -->
-
-                        <article
-                            class="dashboard-card"
-                        >
+                        <article class="dashboard-card">
 
                             <p class="dashboard-label">
-
                                 Completion
-
                             </p>
 
-                            <p
-                                class="dashboard-value"
-                                id="collectionCompletion"
-                            >
-
+                            <p class="dashboard-value" id="collectionCompletion">
                                 0%
-
                             </p>
+
+                            <!-- Progress Bar -->
+                            <div class="progress-wrapper">
+
+                                <div class="progress-bar">
+
+                                    <div class="progress-bar-fill" id="progressFill" style="width:0%;"></div>
+
+                                </div>
+
+                                <div class="progress-label">
+
+                                    <span>Collection Progress</span>
+
+                                    <span class="progress-percentage" id="progressPercentage">0%</span>
+
+                                </div>
+
+                            </div>
 
                         </article>
 
@@ -432,150 +442,104 @@
         </section>
 
         <!-- ===================================== -->
+        <!-- Chart Section -->
+        <!-- ===================================== -->
+
+        <section class="chart-section" style="padding:2rem 0;">
+
+            <div class="container">
+
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;">
+
+                    <div id="chartContainer" style="background:var(--glass-background);backdrop-filter:var(--glass-backdrop);border-radius:var(--radius-lg);border:1px solid var(--glass-border);padding:1.5rem;"></div>
+
+                    <div id="donutContainer" style="background:var(--glass-background);backdrop-filter:var(--glass-backdrop);border-radius:var(--radius-lg);border:1px solid var(--glass-border);padding:1.5rem;"></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
         <!-- Toolbar -->
         <!-- ===================================== -->
 
-        <section
-            class="toolbar-section"
-        >
+        <section class="toolbar-section">
 
             <div class="container">
 
                 <div class="toolbar">
 
-                    <!-- ===================================== -->
                     <!-- Search -->
-                    <!-- ===================================== -->
-
                     <div class="toolbar-search-wrapper">
 
-                        <label
-                            for="searchInput"
-                            class="toolbar-label"
-                        >
+                        <label for="searchInput" class="toolbar-label">
                             Search Character
                         </label>
 
                         <div class="toolbar-search-field">
 
-                            <span
-                                class="toolbar-search-icon"
-                                aria-hidden="true"
-                            >
+                            <span class="toolbar-search-icon" aria-hidden="true">
                                 ⌕
                             </span>
 
-                            <input
-                                id="searchInput"
-                                class="toolbar-search"
-                                type="search"
-                                placeholder="Search character..."
-                                autocomplete="off"
-                            >
+                            <input id="searchInput" class="toolbar-search" type="search" placeholder="Search character..." autocomplete="off">
 
                         </div>
+
+                        <!-- Search History -->
+                        <div id="searchHistory"></div>
 
                     </div>
 
-                    <!-- ===================================== -->
                     <!-- Filters -->
-                    <!-- ===================================== -->
-
                     <div class="toolbar-filters">
-
-                        <!-- Game -->
 
                         <div class="toolbar-field">
 
-                            <label
-                                for="gameFilter"
-                                class="toolbar-label"
-                            >
+                            <label for="gameFilter" class="toolbar-label">
                                 Game
                             </label>
 
-                            <select
-                                id="gameFilter"
-                                class="toolbar-select"
-                            ></select>
+                            <select id="gameFilter" class="toolbar-select"></select>
 
                         </div>
 
-                        <!-- Element / Attribute -->
-
                         <div class="toolbar-field">
 
-                            <label
-                                for="elementFilter"
-                                class="toolbar-label"
-                            >
+                            <label for="elementFilter" class="toolbar-label">
                                 Element / Attribute
                             </label>
 
-                            <select
-                                id="elementFilter"
-                                class="toolbar-select"
-                            ></select>
+                            <select id="elementFilter" class="toolbar-select"></select>
 
                         </div>
 
-                        <!-- Quality / Rank -->
-
                         <div class="toolbar-field">
 
-                            <label
-                                for="qualityFilter"
-                                class="toolbar-label"
-                            >
+                            <label for="qualityFilter" class="toolbar-label">
                                 Quality / Rank
                             </label>
 
-                            <select
-                                id="qualityFilter"
-                                class="toolbar-select"
-                            ></select>
+                            <select id="qualityFilter" class="toolbar-select"></select>
 
                         </div>
 
-                        <!-- Sort -->
-
                         <div class="toolbar-field">
 
-                            <label
-                                for="sortSelect"
-                                class="toolbar-label"
-                            >
+                            <label for="sortSelect" class="toolbar-label">
                                 Sort By
                             </label>
 
-                            <select
-                                id="sortSelect"
-                                class="toolbar-select"
-                            >
+                            <select id="sortSelect" class="toolbar-select">
 
-                                <option value="az">
-                                    Name (A → Z)
-                                </option>
-
-                                <option value="za">
-                                    Name (Z → A)
-                                </option>
-
-                                <option value="quality-desc">
-                                    Highest Quality / Rank
-                                </option>
-
-                                <option value="quality-asc">
-                                    Lowest Quality / Rank
-                                </option>
-
-                                <option value="release-desc">
-                                    Newest Release
-                                </option>
-
-                                <option value="release-asc">
-                                    Oldest Release
-                                </option>
+                                <option value="az">Name (A → Z)</option>
+                                <option value="za">Name (Z → A)</option>
+                                <option value="quality-desc">Highest Quality / Rank</option>
+                                <option value="quality-asc">Lowest Quality / Rank</option>
+                                <option value="release-desc">Newest Release</option>
+                                <option value="release-asc">Oldest Release</option>
 
                             </select>
 
@@ -583,80 +547,68 @@
 
                     </div>
 
-                    <!-- ===================================== -->
                     <!-- Collection Owner -->
-                    <!-- ===================================== -->
-
                     <div class="toolbar-owner">
 
-                        <label
-                            for="ownerInput"
-                            class="toolbar-label"
-                        >
+                        <label for="ownerInput" class="toolbar-label">
                             Collection Owner
                         </label>
 
-                        <input
-                            id="ownerInput"
-                            class="toolbar-input"
-                            type="text"
-                            placeholder="Collection Owner"
-                            maxlength="40"
-                            autocomplete="off"
-                        >
+                        <input id="ownerInput" class="toolbar-input" type="text" placeholder="Collection Owner" maxlength="40" autocomplete="off">
 
                     </div>
 
-                    <!-- ===================================== -->
-                    <!-- Actions -->
-                    <!-- ===================================== -->
+                    <!-- Filter Presets -->
+                    <div class="presets-container" id="presetsContainer">
 
+                        <div class="presets-header">
+
+                            <span class="presets-title">💾 Saved Presets</span>
+
+                            <div class="presets-save-area">
+
+                                <input type="text" id="presetNameInput" placeholder="Preset name..." maxlength="30">
+
+                                <button class="btn btn-secondary" id="savePresetBtn">Save</button>
+
+                            </div>
+
+                        </div>
+
+                        <div id="presetsList"></div>
+
+                    </div>
+
+                    <!-- Actions -->
                     <div class="toolbar-actions">
 
-                        <button
-                            id="resetButton"
-                            class="btn btn-secondary"
-                            type="button"
-                        >
+                        <button id="resetButton" class="btn btn-secondary" type="button">
                             Reset Filters
                         </button>
 
-                        <button
-                            id="resetCollection"
-                            class="btn btn-secondary"
-                            type="button"
-                        >
+                        <button id="resetCollection" class="btn btn-secondary" type="button">
                             Reset Collection
                         </button>
 
-                        <button
-                            id="exportCollection"
-                            class="btn btn-secondary"
-                            type="button"
-                        >
+                        <button id="exportCollection" class="btn btn-secondary" type="button">
                             Export JSON
                         </button>
 
-                        <button
-                            id="importCollection"
-                            class="btn btn-secondary"
-                            type="button"
-                        >
+                        <button id="importCollection" class="btn btn-secondary" type="button">
                             Import JSON
                         </button>
 
-                        <input
-                            id="importFile"
-                            type="file"
-                            accept=".json"
-                            hidden
-                        >
+                        <input id="importFile" type="file" accept=".json" hidden>
 
-                        <button
-                            id="exportPDF"
-                            class="btn btn-primary"
-                            type="button"
-                        >
+                        <button id="exportCSV" class="btn btn-secondary" type="button">
+                            Export CSV
+                        </button>
+
+                        <button id="restoreBackup" class="btn btn-secondary" type="button">
+                            Restore Backup
+                        </button>
+
+                        <button id="exportPDF" class="btn btn-primary" type="button">
                             Export PDF
                         </button>
 
@@ -672,25 +624,13 @@
         <!-- Grid -->
         <!-- ===================================== -->
 
-        <section
-            id="grid"
-            class="grid-section"
-        >
+        <section id="grid" class="grid-section">
 
-            <div 
-                class="container"
-            >
+            <div class="container">
 
-                <div 
-                    class="grid-container"
-                >
+                <div class="grid-container">
 
-                    <div 
-                        class="grid-list" 
-                        id="collectionGrid"
-                    >
-                    
-                    </div>
+                    <div class="grid-list" id="collectionGrid"></div>
 
                 </div>
 
@@ -702,40 +642,16 @@
             Pagination
         ===================================== -->
 
-        <section
-            class="pagination-wrapper"
-        >
+        <section class="pagination-wrapper">
 
-            <button
-
-                id="previousPage"
-
-                class="pagination-button"
-
-            >
-
+            <button id="previousPage" class="pagination-button">
                 ◀
-
             </button>
 
-            <div
+            <div id="paginationNumbers" class="pagination-numbers"></div>
 
-                id="paginationNumbers"
-
-                class="pagination-numbers"
-
-            ></div>
-
-            <button
-
-                id="nextPage"
-
-                class="pagination-button"
-
-            >
-
+            <button id="nextPage" class="pagination-button">
                 ▶
-
             </button>
 
         </section>
@@ -746,69 +662,57 @@
     <!-- Footer -->
     <!-- ===================================== -->
 
-    <footer
-        class="site-footer"
-        id="footer"
-    >
+    <footer class="site-footer" id="footer">
 
-        <div 
-            class="footer-container"
-        >
-
-        </div>
+        <div class="footer-container"></div>
 
     </footer>
 
     <!-- ===================================== -->
-    <!-- Config -->
+    <!-- Config & Theme -->
     <!-- ===================================== -->
 
     <script src="js/config/config.js"></script>
+    <script src="js/storage/theme.js"></script>
 
     <!-- ===================================== -->
-    <!-- Utilities -->
+    <!-- Utils -->
     <!-- ===================================== -->
 
     <script src="js/utils/helper.js"></script>
-    
     <script src="js/utils/formatter.js"></script>
-
     <script src="js/utils/validator.js"></script>
+    <script src="js/utils/animations.js"></script>
+    <script src="js/utils/csv-export.js"></script>
+    <script src="js/utils/confetti.js"></script>
+    <script src="js/utils/chart.js"></script>
 
     <!-- ===================================== -->
     <!-- Services -->
     <!-- ===================================== -->
 
     <script src="js/services/genshin.js"></script>
-
     <script src="js/services/zzz.js"></script>
+    <script src="js/services/collection-data.js"></script>
 
     <!-- ===================================== -->
     <!-- Storage -->
     <!-- ===================================== -->
 
     <script src="js/storage/collection.js"></script>
-    
     <script src="js/storage/owner.js"></script>
-    
     <script src="js/storage/statistics.js"></script>
-
-    <!-- ===================================== -->
-    <!-- Collection Data -->
-    <!-- ===================================== -->
-
-    <script src="js/services/collection-data.js"></script>
+    <script src="js/storage/search-history.js"></script>
+    <script src="js/storage/auto-backup.js"></script>
+    <script src="js/storage/filter-presets.js"></script>
 
     <!-- ===================================== -->
     <!-- Filters -->
     <!-- ===================================== -->
 
     <script src="js/filters/search.js"></script>
-    
     <script src="js/filters/filter.js"></script>
-
     <script src="js/filters/sort.js"></script>
-
     <script src="js/filters/pipeline.js"></script>
 
     <!-- ===================================== -->
@@ -816,60 +720,54 @@
     <!-- ===================================== -->
 
     <script src="js/components/navbar.js"></script>
-    
     <script src="js/components/footer.js"></script>
-
     <script src="js/components/pagination.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/components/scroll-top.js"></script>
+    <script src="js/components/ripple.js"></script>
+    <script src="js/components/shortcuts.js"></script>
+    <script src="js/components/modal.js"></script>
+    <script src="js/components/skeleton.js"></script>
 
     <!-- ===================================== -->
     <!-- External Libraries -->
     <!-- ===================================== -->
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-    
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
     <!-- ===================================== -->
-    <!-- PDF Config -->
+    <!-- PDF -->
     <!-- ===================================== -->
 
     <script src="js/pdf/config/theme.js"></script>
-    
     <script src="js/pdf/config/document.js"></script>
-
-    <!-- ===================================== -->
-    <!-- PDF Utils -->
-    <!-- ===================================== -->
-
     <script src="js/pdf/utils/layout.js"></script>
-    
     <script src="js/pdf/utils/helper.js"></script>
-    
     <script src="js/pdf/utils/image.js"></script>
-
-    <!-- ===================================== -->
-    <!-- PDF Sections -->
-    <!-- ===================================== -->
-
     <script src="js/pdf/sections/cover.js"></script>
-    
     <script src="js/pdf/sections/summary.js"></script>
-    
     <script src="js/pdf/sections/cards.js"></script>
-    
     <script src="js/pdf/sections/footer.js"></script>
-
-    <!-- ===================================== -->
-    <!-- PDF Export -->
-    <!-- ===================================== -->
-
     <script src="js/pdf/export.js"></script>
 
     <!-- ===================================== -->
-    <!-- Page -->
+    <!-- Pages -->
     <!-- ===================================== -->
 
     <script src="js/pages/collection.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Service Worker -->
+    <!-- ===================================== -->
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js')
+                .then(() => console.log('✅ Service Worker registered'))
+                .catch((err) => console.warn('⚠️ Service Worker registration failed:', err));
+        }
+    </script>
 
 </body>
 

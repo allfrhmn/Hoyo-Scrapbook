@@ -8,9 +8,11 @@
 
     top: 0;
 
-    z-index: 1000;
+    z-index: var(--z-sticky);
 
     padding: 1rem 0;
+
+    transition: all var(--transition-normal) ease;
 
 }
 
@@ -24,7 +26,7 @@
 
     margin: 0 auto;
 
-    padding: 1rem 1.5rem;
+    padding: 0.85rem 1.5rem;
 
     background: var(--glass-background);
 
@@ -38,7 +40,7 @@
 
     box-shadow: var(--shadow-card);
 
-    transition: var(--transition-normal);
+    transition: all var(--transition-normal) ease;
 
 }
 
@@ -88,17 +90,40 @@
 
     object-fit: contain;
 
+    filter: drop-shadow(0 2px 8px rgba(106, 168, 255, 0.20));
+
+    transition: transform var(--transition-fast) ease;
+
+}
+
+.navbar-logo:hover {
+
+    transform: scale(1.05) rotate(-5deg);
+
 }
 
 .navbar-title {
 
-    font-family: "Cinzel", serif;
+    font-family: var(--font-display);
 
     font-size: 1.2rem;
 
     font-weight: 700;
 
-    color: var(--color-text);
+    background: linear-gradient(
+        135deg,
+        var(--color-text) 30%,
+        var(--color-primary) 60%,
+        var(--color-secondary) 100%
+    );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
+
+    transition: all var(--transition-normal) ease;
 
 }
 
@@ -132,7 +157,7 @@
 
     justify-content: center;
 
-    padding: .7rem 1rem;
+    padding: .6rem 1.2rem;
 
     border-radius: var(--radius-md);
 
@@ -140,15 +165,52 @@
 
     font-weight: 600;
 
-    transition: var(--transition-fast);
+    font-size: .95rem;
+
+    transition: all var(--transition-fast) ease;
+
+    position: relative;
+
+}
+
+/* Underline animation */
+.navbar-item::after {
+
+    content: "";
+
+    position: absolute;
+
+    bottom: 4px;
+
+    left: 50%;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--color-primary);
+
+    border-radius: 2px;
+
+    transition: all var(--transition-normal) ease;
+
+    transform: translateX(-50%);
+
+}
+
+.navbar-item:hover::after {
+
+    width: 60%;
 
 }
 
 .navbar-item:hover {
 
-    background: rgba(255,255,255,.08);
+    background: var(--glass-background-hover);
 
     color: var(--color-primary);
+
+    transform: translateY(-1px);
 
 }
 
@@ -160,7 +222,13 @@
 
     color: var(--color-primary);
 
-    background: rgba(106,168,255,.10);
+    background: var(--color-primary-light);
+
+}
+
+.navbar-item-active::after {
+
+    width: 60%;
 
 }
 
@@ -181,8 +249,148 @@
 }
 
 /* =====================================
+   Hamburger Button
+===================================== */
+
+.hamburger {
+
+    display: none;
+
+    flex-direction: column;
+
+    justify-content: space-between;
+
+    width: 30px;
+
+    height: 22px;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: none;
+
+    cursor: pointer;
+
+    transition: all var(--transition-fast) ease;
+
+}
+
+.hamburger span {
+
+    display: block;
+
+    width: 100%;
+
+    height: 3px;
+
+    background: var(--color-text);
+
+    border-radius: 3px;
+
+    transition: all var(--transition-fast) ease;
+
+}
+
+.hamburger.is-active span:nth-child(1) {
+
+    transform: rotate(45deg) translate(6px, 7px);
+
+}
+
+.hamburger.is-active span:nth-child(2) {
+
+    opacity: 0;
+
+}
+
+.hamburger.is-active span:nth-child(3) {
+
+    transform: rotate(-45deg) translate(6px, -7px);
+
+}
+
+.hamburger:hover span {
+
+    background: var(--color-primary);
+
+}
+
+/* =====================================
+   Theme Toggle Button
+===================================== */
+
+.theme-toggle {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 44px;
+
+    height: 44px;
+
+    border-radius: 50%;
+
+    background: var(--glass-background);
+
+    backdrop-filter: var(--glass-backdrop);
+
+    -webkit-backdrop-filter: var(--glass-backdrop);
+
+    border: 1px solid var(--glass-border);
+
+    color: var(--color-text);
+
+    font-size: 1.3rem;
+
+    cursor: pointer;
+
+    transition: all var(--transition-normal) ease;
+
+    user-select: none;
+
+}
+
+.theme-toggle:hover {
+
+    transform: scale(1.1) rotate(20deg);
+
+    border-color: var(--color-primary);
+
+    box-shadow: var(--shadow-glow-primary);
+
+}
+
+.theme-toggle:active {
+
+    transform: scale(0.95);
+
+}
+
+/* =====================================
    Responsive
 ===================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .navbar {
+
+        padding: 0.75rem 1.25rem;
+
+    }
+
+    .navbar-item {
+
+        padding: .5rem 1rem;
+
+        font-size: .9rem;
+
+    }
+
+}
 
 @media screen and (max-width: 768px) {
 
@@ -192,6 +400,8 @@
 
         align-items: stretch;
 
+        gap: 0.75rem;
+
     }
 
     .navbar-navigation {
@@ -199,6 +409,100 @@
         justify-content: center;
 
         flex-wrap: wrap;
+
+        gap: .25rem;
+
+        order: 3;
+
+    }
+
+    .navbar-item {
+
+        padding: .4rem .8rem;
+
+        font-size: .85rem;
+
+    }
+
+    .navbar-actions {
+
+        justify-content: center;
+
+        order: 2;
+
+    }
+
+    .navbar-brand {
+
+        justify-content: center;
+
+    }
+
+    .theme-toggle {
+
+        width: 38px;
+
+        height: 38px;
+
+        font-size: 1.1rem;
+
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .navbar {
+
+        padding: .6rem .75rem;
+
+        border-radius: var(--radius-lg);
+
+    }
+
+    .navbar-title {
+
+        font-size: 1rem;
+
+    }
+
+    .navbar-logo {
+
+        width: 32px;
+
+        height: 32px;
+
+    }
+
+    .navbar-navigation {
+
+        gap: .15rem;
+
+    }
+
+    .navbar-item {
+
+        padding: .35rem .6rem;
+
+        font-size: .75rem;
+
+        border-radius: var(--radius-sm);
+
+    }
+
+    .navbar-item::after {
+
+        display: none;
+
+    }
+
+    .theme-toggle {
+
+        width: 34px;
+
+        height: 34px;
+
+        font-size: 1rem;
 
     }
 

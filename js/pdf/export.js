@@ -14,8 +14,7 @@ async function exportCollectionPDF() {
         // Create Document
         // =====================================
 
-        const doc =
-            createPDFDocument();
+        const doc = createPDFDocument();
 
         // =====================================
         // PDF Properties
@@ -27,11 +26,7 @@ async function exportCollectionPDF() {
         // Cover
         // =====================================
 
-        await drawPDFCover(
-
-            doc
-
-        );
+        await drawPDFCover(doc);
 
         // =====================================
         // Summary
@@ -39,99 +34,55 @@ async function exportCollectionPDF() {
 
         addPDFPage(doc);
 
-        await drawPDFSummary(
-
-            doc
-
-        );
+        await drawPDFSummary(doc);
 
         // =====================================
         // Collected Characters
         // =====================================
 
-        await drawPDFCards(
-
-            doc
-
-        );
+        await drawPDFCards(doc);
 
         // =====================================
         // Final Footer
         // =====================================
 
-        drawPDFFooter(
-
-            doc
-
-        );
+        drawPDFFooter(doc);
 
         // =====================================
         // Save
         // =====================================
 
-        const owner =
+        const owner = safeText(getOwner(), "Collection");
 
-            safeText(
+        const safeOwner = owner
+            .replace(/[^a-zA-Z0-9-_ ]/g, "")
+            .trim()
+            .replace(/\s+/g, "-");
 
-                getOwner(),
+        const filename = safeOwner
+            ? `hoyoverse-scrapbook-${safeOwner}.pdf`
+            : "hoyoverse-scrapbook.pdf";
 
-                "Collection"
+        doc.save(filename);
 
-            );
+        console.log("PDF exported successfully.");
 
-        const safeOwner =
+        // Toast notification
+        if (typeof toastSuccess === "function") {
 
-            owner
+            toastSuccess("PDF exported successfully! 📄");
 
-                .replace(
+        }
 
-                    /[^a-zA-Z0-9-_ ]/g,
+    } catch (error) {
 
-                    ""
+        console.error("Failed to export PDF.", error);
 
-                )
+        if (typeof toastError === "function") {
 
-                .trim()
+            toastError("Failed to export PDF. Please try again.");
 
-                .replace(
-
-                    /\s+/g,
-
-                    "-"
-
-                );
-
-        const filename =
-
-            safeOwner
-
-                ? `hoyoverse-scrapbook-${safeOwner}.pdf`
-
-                : "hoyoverse-scrapbook.pdf";
-
-        doc.save(
-
-            filename
-
-        );
-
-        console.log(
-
-            "PDF exported successfully."
-
-        );
-
-    }
-
-    catch (error) {
-
-        console.error(
-
-            "Failed to export PDF.",
-
-            error
-
-        );
+        }
 
     }
 

@@ -634,8 +634,8 @@
         "region": "inazuma",
         "archon": false,
         "birthday": "02-22",
-        "version": "2.2",
-        "orderVersion": 22,
+        "version": "2.1",
+        "orderVersion": 21,
         "releaseDate": "2021-09-21" 
     },
 
@@ -838,7 +838,7 @@
         "gender": "female",
         "quality": 4,
         "element": "electro",
-        "weapon": "polearm",
+        "weapon": "claymore",
         "region": "sumeru",
         "archon": false,
         "birthday": "12-21",
@@ -998,7 +998,7 @@
         "gender": "female",
         "quality": 5,
         "element": "pyro",
-        "weapon": "catalyst",
+        "weapon": "claymore",
         "region": "sumeru",
         "archon": false,
         "birthday": "04-07",
@@ -1292,7 +1292,7 @@
         "birthday": "09-20",
         "version": "4.7",
         "orderVersion": 47,
-        "releaseDate": "2024-05-06" 
+        "releaseDate": "2024-06-05" 
     },
 
     {

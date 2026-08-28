@@ -30,95 +30,26 @@ const PDF_THEME = {
 
     colors: {
 
-        primary: [
-
-            199,
-
-            167,
-
-            95
-
-        ],
-
-        secondary: [
-
-            27,
-
-            35,
-
-            54
-
-        ],
-
-        background: [
-
-            248,
-
-            248,
-
-            248
-
-        ],
-
-        text: [
-
-            245,
-
-            245,
-
-            245
-
-        ],
-
-        darkText: [
-
-            35,
-
-            35,
-
-            35
-
-        ],
-
-        textSecondary: [
-
-            180,
-
-            180,
-
-            180
-
-        ],
-
-        border: [
-
-            90,
-
-            95,
-
-            120
-
-        ],
-
-        white: [
-
-            255,
-
-            255,
-
-            255
-
-        ],
-
-        black: [
-
-            20,
-
-            20,
-
-            20
-
-        ]
+        primary: [106, 168, 255],
+        primaryDark: [74, 138, 224],
+        secondary: [27, 35, 54],
+        background: [248, 248, 248],
+        text: [245, 245, 245],
+        darkText: [35, 35, 35],
+        textSecondary: [180, 180, 180],
+        muted: [150, 155, 175],
+        border: [90, 95, 120],
+        white: [255, 255, 255],
+        black: [20, 20, 20],
+        success: [101, 240, 178],
+        warning: [255, 209, 102],
+        danger: [255, 107, 129],
+        gold: [214, 177, 109],
+        goldDark: [180, 150, 80],
+        cyan: [79, 216, 255],
+        cyanDark: [50, 180, 220],
+        genshinBg: [40, 50, 70],
+        zzzBg: [50, 40, 60]
 
     },
 
@@ -128,25 +59,20 @@ const PDF_THEME = {
 
     typography: {
 
-        title: 28,
-
+        title: 32,
+        subtitle: 18,
         heading: 18,
-
         subHeading: 15,
-
         body: 11,
-
         small: 9,
-
         tiny: 7,
-
         coverValue: 16,
-
         dashboardValue: 18,
-
-        cardName: 9,
-
-        cardMeta: 6.5
+        cardName: 10,
+        cardMeta: 7,
+        cardGame: 6.5,
+        cardRegion: 6,
+        footer: 7
 
     },
 
@@ -157,23 +83,14 @@ const PDF_THEME = {
     cover: {
 
         titleY: 48,
-
         subtitleY: 58,
-
         ownerLabelY: 92,
-
         ownerValueY: 101,
-
         dateLabelY: 116,
-
         dateValueY: 125,
-
         dividerY: 137,
-
         statisticsTitleY: 153,
-
         statisticsStartY: 171,
-
         statisticsRowGap: 13
 
     },
@@ -185,68 +102,49 @@ const PDF_THEME = {
     summary: {
 
         titleY: 20,
-
         startY: 35,
-
         sectionGap: 12,
-
         rowGap: 11,
-
         progressY: 91
 
     },
 
     // =====================================
-    // Character Card
+    // Character Card (DIPERBAIKI)
     // =====================================
 
     card: {
 
-        width: 52,
-
-        height: 94,
-
-        radius: 3,
-
-        gap: 6,
-
-        rowGap: 10,
-
+        width: 60, 
+        height: 115,        
+        radius: 5,
+        gap: 8,  
+        rowGap: 12, 
         columns: 3,
-
-        dividerY: 54,
-
-        badgeY: 58,
-
-        nameY: 69,
-
-        gameY: 74,
-
-        elementY: 81,
-
+        dividerY: 60,
+        badgeY: 64, 
+        nameY: 78, 
+        gameY: 85,
+        elementY: 92,
+        regionY: 99,
         portrait: {
-
-            width: 32,
-
-            height: 44,
-
-            y: 4
-
+            width: 40,
+            height: 52,
+            y: 3
         }
 
     },
 
     // =====================================
-    // Badge
+    // Badge (DIPERBESAR)
     // =====================================
 
     badge: {
 
-        width: 25,
-
-        height: 6,
-
-        radius: 2
+        width: 36,
+        height: 10,
+        radius: 4,
+        fontSize: 8
 
     },
 
@@ -257,9 +155,7 @@ const PDF_THEME = {
     cardsSection: {
 
         titleY: 20,
-
         startY: 30,
-
         bottomPadding: 25
 
     },
@@ -281,9 +177,7 @@ const PDF_THEME = {
     footer: {
 
         lineY: 282,
-
         textY: 288,
-
         fontSize: 7
 
     }

@@ -1,17 +1,12 @@
-/* ===================================== */
-/* Dashboard Section */
-/* ===================================== */
+/* =====================================
+   Dashboard Section - Collection
+===================================== */
 
 .dashboard-section {
 
-    padding-block:
-        var(--space-3xl);
+    padding: var(--space-3xl) 0;
 
 }
-
-/* ===================================== */
-/* Dashboard Container */
-/* ===================================== */
 
 .dashboard-container {
 
@@ -19,25 +14,23 @@
 
 }
 
-/* ===================================== */
-/* Dashboard Grid */
-/* ===================================== */
+/* =====================================
+   Dashboard Grid
+===================================== */
 
 .dashboard-grid {
 
     display: grid;
 
-    grid-template-columns:
-        repeat(4, 1fr);
+    grid-template-columns: repeat(4, 1fr);
 
-    gap:
-        var(--space-xl);
+    gap: var(--space-xl);
 
 }
 
-/* ===================================== */
-/* Dashboard Card */
-/* ===================================== */
+/* =====================================
+   Dashboard Card
+===================================== */
 
 .dashboard-card {
 
@@ -49,105 +42,260 @@
 
     align-items: center;
 
-    min-height:
-        160px;
+    min-height: 160px;
 
-    padding:
-        var(--space-xl);
+    padding: var(--space-xl);
 
-    text-align:
-        center;
+    text-align: center;
 
-    background:
-        var(--surface-color);
+    background: var(--glass-background);
 
-    border:
-        1px solid
-        var(--border-color);
+    backdrop-filter: var(--glass-backdrop);
 
-    border-radius:
-        var(--radius-lg);
+    -webkit-backdrop-filter: var(--glass-backdrop);
 
-    transition:
-        transform .25s ease,
-        box-shadow .25s ease;
+    border: 1px solid var(--glass-border);
+
+    border-radius: var(--radius-lg);
+
+    box-shadow: var(--shadow-card);
+
+    transition: all var(--transition-normal) ease;
+
+    position: relative;
+
+    overflow: hidden;
 
 }
 
-/* ===================================== */
-/* Card Hover */
-/* ===================================== */
+/* Accent line at top */
+.dashboard-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    right: 0;
+
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        var(--color-primary),
+        var(--color-secondary)
+    );
+
+    opacity: 0.6;
+
+    transition: opacity var(--transition-normal) ease;
+
+}
+
+.dashboard-card:hover::before {
+
+    opacity: 1;
+
+}
 
 .dashboard-card:hover {
 
-    transform:
-        translateY(-4px);
+    transform: translateY(-6px);
 
-    box-shadow:
-        0 .5rem 1.5rem
-        rgba(0, 0, 0, .08);
+    border-color: rgba(106, 168, 255, 0.20);
+
+    box-shadow: var(--shadow-card-hover);
 
 }
 
-/* ===================================== */
-/* Label */
-/* ===================================== */
+/* Different accent colors for each card */
+.dashboard-card:nth-child(1)::before {
+
+    background: linear-gradient(90deg, #6aa8ff, #4a8ae0);
+
+}
+
+.dashboard-card:nth-child(2)::before {
+
+    background: linear-gradient(90deg, #ffd166, #f0a030);
+
+}
+
+.dashboard-card:nth-child(3)::before {
+
+    background: linear-gradient(90deg, #54d8ff, #00a6ff);
+
+}
+
+.dashboard-card:nth-child(4)::before {
+
+    background: linear-gradient(90deg, #65f0b2, #3ccf8a);
+
+}
+
+/* =====================================
+   Dashboard Label
+===================================== */
 
 .dashboard-label {
 
-    margin-bottom:
-        .75rem;
+    font-size: .8rem;
 
-    font-size:
-        .8rem;
+    font-weight: 600;
 
-    font-weight:
-        600;
+    line-height: 1.4;
 
-    line-height:
-        1.4;
+    color: var(--color-text-muted);
 
-    color:
-        var(--text-secondary);
+    text-transform: uppercase;
 
-    text-transform:
-        uppercase;
+    letter-spacing: .08em;
 
-    letter-spacing:
-        .08em;
+    margin-bottom: .5rem;
 
 }
 
-/* ===================================== */
-/* Value */
-/* ===================================== */
+/* =====================================
+   Dashboard Value
+===================================== */
 
 .dashboard-value {
 
-    font-size:
-        2.25rem;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
 
-    font-weight:
-        700;
+    font-weight: 800;
 
-    line-height:
-        1;
+    line-height: 1;
 
-    color:
-        var(--primary-color);
+    color: var(--color-text);
+
+    font-family: var(--font-display);
 
 }
 
-/* ===================================== */
-/* Responsive */
-/* ===================================== */
+/* Different colors for each card */
+.dashboard-card:nth-child(1) .dashboard-value {
+    color: var(--color-primary);
+}
+
+.dashboard-card:nth-child(2) .dashboard-value {
+    color: #ffd166;
+}
+
+.dashboard-card:nth-child(3) .dashboard-value {
+    color: var(--color-accent);
+}
+
+.dashboard-card:nth-child(4) .dashboard-value {
+    color: var(--color-success);
+}
+
+/* =====================================
+   Progress Bar
+===================================== */
+
+.progress-wrapper {
+
+    width: 100%;
+
+    margin-top: 0.5rem;
+
+}
+
+.progress-bar {
+
+    width: 100%;
+
+    height: 8px;
+
+    background: var(--border-color);
+
+    border-radius: var(--radius-full);
+
+    overflow: hidden;
+
+    position: relative;
+
+}
+
+.progress-bar-fill {
+
+    height: 100%;
+
+    background: linear-gradient(
+        90deg,
+        var(--color-primary),
+        var(--color-secondary)
+    );
+
+    border-radius: var(--radius-full);
+
+    transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+    width: 0%;
+
+}
+
+.progress-label {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    font-size: 0.75rem;
+
+    color: var(--color-text-muted);
+
+    margin-top: 0.25rem;
+
+}
+
+.progress-percentage {
+
+    font-weight: 700;
+
+    color: var(--color-text);
+
+}
+
+/* =====================================
+   Responsive
+===================================== */
 
 @media screen and (max-width: 1024px) {
 
     .dashboard-grid {
 
-        grid-template-columns:
-            repeat(2, 1fr);
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: var(--space-lg);
+
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .dashboard-section {
+
+        padding: var(--space-2xl) 0;
+
+    }
+
+    .dashboard-card {
+
+        min-height: 140px;
+
+        padding: var(--space-lg);
+
+    }
+
+    .dashboard-value {
+
+        font-size: clamp(1.8rem, 5vw, 2.6rem);
 
     }
 
@@ -155,24 +303,25 @@
 
 @media screen and (max-width: 480px) {
 
-    .dashboard-section {
-
-        padding-block:
-            var(--space-2xl);
-
-    }
-
     .dashboard-grid {
 
-        grid-template-columns:
-            1fr;
+        grid-template-columns: 1fr;
+
+        gap: var(--space-md);
 
     }
 
     .dashboard-card {
 
-        min-height:
-            140px;
+        min-height: 120px;
+
+        padding: var(--space-md);
+
+    }
+
+    .dashboard-value {
+
+        font-size: 2rem;
 
     }
 
