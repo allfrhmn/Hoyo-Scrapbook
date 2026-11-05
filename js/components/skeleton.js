@@ -29,7 +29,7 @@ function renderSkeletonGrid(containerId, count = 12) {
 }
 
 // =====================================
-// Render Skeleton Cards (untuk detail page)
+// Render Skeleton Cards
 // =====================================
 
 function renderSkeletonCards(containerId, count = 2, height = 400) {

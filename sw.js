@@ -3,10 +3,10 @@
 // =====================================
 
 // =====================================
-// CACHE NAME - UBAH VERSI
+// CACHE NAME - VERSION CHANGE
 // =====================================
 
-const CACHE_NAME = 'hoyo-scrapbook-v2';  // ← Ubah dari v1 ke v2
+const CACHE_NAME = 'hoyo-scrapbook-v3';
 
 // =====================================
 // ASSETS TO CACHE
@@ -33,6 +33,7 @@ const ASSETS = [
     '/css/components/modal.css',
     '/css/components/search-history.css',
     '/css/components/filter-presets.css',
+    '/css/components/pdf-table-preview.css',
     '/css/pages/home/hero.css',
     '/css/pages/home/about.css',
     '/css/pages/home/features.css',
@@ -55,6 +56,9 @@ const ASSETS = [
     '/js/components/shortcuts.js',
     '/js/components/modal.js',
     '/js/pages/home.js',
+    '/js/pages/collection.js',
+    '/js/pdf/utils/table-helper.js',
+    '/js/pdf/sections/table-cards.js',
     '/manifest.json'
 ];
 
@@ -71,7 +75,7 @@ self.addEventListener('install', (event) => {
             })
             .then(() => {
                 console.log('✅ Service Worker installed, skipping waiting...');
-                return self.skipWaiting();  // ← LANGSUNG AKTIF TANPA TUNGGU
+                return self.skipWaiting();  // ← Direct active without waiting
             })
     );
 });
@@ -92,7 +96,7 @@ self.addEventListener('activate', (event) => {
             );
         }).then(() => {
             console.log('✅ Service Worker activated, claiming clients...');
-            return self.clients.claim();  // ← LANGSUNG AMBIL ALIH HALAMAN
+            return self.clients.claim();  // ← Direct takeover in some page
         })
     );
 });
@@ -109,7 +113,7 @@ self.addEventListener('fetch', (event) => {
 
                 return fetch(event.request)
                     .then(response => {
-                        // Cache gambar & data
+                        // Cache image & data
                         if (event.request.url.match(/\.(webp|svg|png|jpg|json)$/)) {
                             const clone = response.clone();
                             caches.open(CACHE_NAME).then(cache => {

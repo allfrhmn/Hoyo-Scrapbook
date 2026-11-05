@@ -29,7 +29,6 @@ function saveFilterPreset(name, filters, containerId = 'presetsList', onLoad = n
 
     const presets = getFilterPresets();
 
-    // Cek duplikat nama
     if (presets.some(p => p.name.toLowerCase() === name.trim().toLowerCase())) {
         toastWarning('Preset with this name already exists!');
         return false;

@@ -28,13 +28,13 @@ function addSearchHistory(query) {
     const history = getSearchHistory();
     const normalized = query.trim().toLowerCase();
 
-    // Hapus jika sudah ada
+    // Delete if available
     const filtered = history.filter(item => item.toLowerCase() !== normalized);
 
-    // Tambah di depan
+    // Add 
     filtered.unshift(query.trim());
 
-    // Batasi jumlah
+    // Max Count
     if (filtered.length > MAX_HISTORY) {
         filtered.length = MAX_HISTORY;
     }

@@ -151,7 +151,7 @@ async function renderDashboard() {
         progressPercentage.textContent = `${statistics.completion}%`;
     }
 
-    // Chart (jika fungsi tersedia)
+    // Chart (if any function available)
     if (typeof renderCollectionChart === 'function') {
         renderCollectionChart('chartContainer');
     }
@@ -159,7 +159,7 @@ async function renderDashboard() {
         renderDonutChart('donutContainer');
     }
 
-    // Confetti (jika 100%)
+    // Confetti (if 100%)
     if (statistics.completion >= 100 && typeof fireConfetti === 'function') {
         fireConfetti();
         setTimeout(() => {
@@ -168,6 +168,106 @@ async function renderDashboard() {
             }
         }, 500);
     }
+}
+
+// =====================================
+// Render PDF Table Preview
+// =====================================
+
+function renderPDFTablePreview() {
+    const container = document.getElementById('pdfTablePreview');
+    if (!container) return;
+
+    const characters = pageState.filteredCharacters || pageState.characters;
+
+    if (!characters || characters.length === 0) {
+        container.innerHTML = `
+            <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;padding:3rem 1.5rem;text-align:center;color:var(--color-text-muted);background:var(--glass-background);border:2px dashed var(--border-color);border-radius:1.5rem;">
+                <span style="font-size:2.5rem;margin-bottom:0.75rem;">📭</span>
+                <p style="font-size:1.1rem;font-weight:600;color:var(--color-text);">No characters to preview</p>
+                <p style="font-size:0.9rem;margin-top:0.25rem;">Start collecting characters to see them in the table.</p>
+            </div>
+        `;
+        return;
+    }
+
+    const genshinChars = characters.filter(c => c.game === "genshin");
+    const zzzChars = characters.filter(c => c.game === "zzz");
+
+    let html = '';
+
+    // =====================================
+    // Create Table
+    // =====================================
+
+    function buildTable(data, type) {
+        if (data.length === 0) return '';
+
+        const isGenshin = type === 'genshin';
+        const title = isGenshin ? '🎴 Genshin Impact' : '🎴 Zenless Zone Zero';
+        const badge = isGenshin ? 'characters' : 'agents';
+
+        // HEADER
+        const headers = isGenshin
+            ? ['No', 'Icon', 'Name', 'Rank', 'Element', 'Weapon', 'Region', 'Version', 'Release Date']
+            : ['No', 'Icon', 'Name', 'Rank', 'Attribute', 'Specialty', 'Faction', 'Version', 'Release Date'];
+
+        let rows = '';
+        data.forEach((item, index) => {
+            const rowNumber = index + 1; // ← AUTO-INCREMENT
+            const stars = isGenshin ? '⭐'.repeat(item.quality || 0) : item.rank.toUpperCase();
+            const fullDate = formatFullDate(item.releaseDate);
+            const element = isGenshin ? capitalize(item.element) : capitalize(item.attribute);
+            const weaponOrSpecialty = isGenshin ? capitalize(item.weapon) : capitalize(item.specialty);
+            const regionOrFaction = isGenshin ? capitalize(item.region) : capitalize(item.faction);
+            const iconPath = isGenshin
+                ? `assets/genshin/characters/icons/${item.slug}.webp`
+                : `assets/zzz/agents/icons/${item.slug}.webp`;
+
+            rows += `
+                <tr>
+                    <td style="padding:0.4rem 0.5rem;border:1px solid #ddd;text-align:center;background:var(--color-surface);font-weight:600;color:var(--color-text-muted);">${rowNumber}</td>
+                    <td style="padding:0.4rem 0.5rem;border:1px solid #ddd;text-align:center;background:var(--color-surface);">
+                        <img src="${iconPath}" alt="${item.name}" style="width:40px;height:40px;object-fit:contain;display:block;margin:0 auto;border-radius:4px;" loading="lazy" onerror="this.style.display='none'">
+                    </td>
+                    <td style="padding:0.4rem 0.5rem;border:1px solid #ddd;color:var(--color-text);font-weight:600;background:var(--color-surface);">${item.name}</td>
+                    <td style="padding:0.4rem 0.5rem;border:1px solid #ddd;text-align:center;color:#f0a030;font-weight:700;background:var(--color-surface);">${stars}</td>
+                    <td style="padding:0.4rem 0.5rem;border:1px solid #ddd;color:var(--color-text);background:var(--color-surface);">${element}</td>
+                    <td style="padding:0.4rem 0.5rem;border:1px solid #ddd;color:var(--color-text);background:var(--color-surface);">${weaponOrSpecialty}</td>
+                    <td style="padding:0.4rem 0.5rem;border:1px solid #ddd;color:var(--color-text);background:var(--color-surface);">${regionOrFaction}</td>
+                    <td style="padding:0.4rem 0.5rem;border:1px solid #ddd;text-align:center;color:var(--color-text);background:var(--color-surface);">${item.version}</td>
+                    <td style="padding:0.4rem 0.5rem;border:1px solid #ddd;color:var(--color-text);font-weight:600;font-size:0.75rem;background:var(--color-surface);">${fullDate}</td>
+                </tr>
+            `;
+        });
+
+        return `
+            <div style="background:var(--glass-background);padding:1.5rem;border-radius:1rem;margin-bottom:1.5rem;border:1px solid var(--glass-border);overflow-x:auto;">
+                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;flex-wrap:wrap;gap:0.5rem;">
+                    <span style="font-family:'Cinzel',serif;font-size:1.1rem;font-weight:700;color:var(--color-text);">${title}</span>
+                    <span style="padding:0.25rem 0.75rem;border-radius:9999px;font-size:0.75rem;font-weight:600;color:#ffffff;background:var(--color-primary);">${data.length} ${badge}</span>
+                </div>
+                <table style="width:100%;border-collapse:collapse;font-size:0.8rem;background:var(--color-surface);border:2px solid var(--color-primary);border-radius:0.5rem;overflow:hidden;min-width:800px;">
+                    <thead>
+                        <tr>
+                            ${headers.map(h => `
+                                <th style="padding:0.6rem 0.6rem;text-align:${h === 'No' || h === 'Icon' || h === 'Rank' || h === 'Version' ? 'center' : 'left'};font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.05em;color:#ffffff;background:var(--color-primary);border-right:1px solid rgba(255,255,255,0.15);border-bottom:3px solid var(--color-primary-dark);white-space:nowrap;">${h}</th>
+                            `).join('')}
+                        </tr>
+                    </thead>
+                    <tbody>
+                        ${rows}
+                    </tbody>
+                </table>
+                <div style="text-align:center;font-size:0.7rem;color:var(--color-text-muted);padding-top:0.5rem;opacity:0.6;">↔ Scroll for more columns</div>
+            </div>
+        `;
+    }
+
+    html += buildTable(genshinChars, 'genshin');
+    html += buildTable(zzzChars, 'zzz');
+
+    container.innerHTML = html;
 }
 
 // =====================================
@@ -251,6 +351,7 @@ async function renderPage() {
     await renderDashboard();
     renderGrid();
     renderPagination(pageState.filteredCharacters.length, renderPage);
+    renderPDFTablePreview();
 }
 
 // =====================================
@@ -435,12 +536,12 @@ function registerToolbarEvents() {
         saveOwner(toolbar.ownerInput.value);
     });
 
-    // CSV Export (jika ada)
+    // CSV Export
     if (toolbar.exportCSV && typeof exportCollectionCSV === 'function') {
         toolbar.exportCSV.addEventListener("click", exportCollectionCSV);
     }
 
-    // Restore Backup (jika ada)
+    // Restore Backup
     if (toolbar.restoreBackup && typeof restoreFromBackup === 'function') {
         toolbar.restoreBackup.addEventListener("click", () => {
             showConfirm({
@@ -525,7 +626,7 @@ async function initializePage() {
     registerToolbarEvents();
 
     // =====================================
-    // FILTER PRESETS UNTUK COLLECTION
+    // FILTER PRESETS
     // =====================================
 
     if (typeof renderFilterPresets === 'function') {
@@ -562,7 +663,7 @@ async function initializePage() {
     }
 
     // =====================================
-    // Search Historyf
+    // Search History
     // =====================================
 
     if (typeof renderSearchHistory === 'function') {

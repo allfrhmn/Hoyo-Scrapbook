@@ -29,7 +29,7 @@ async function getCollectionData() {
 }
 
 // =====================================
-// Get Collected Characters (DENGAN DEBUG)
+// Get Collected Characters
 // =====================================
 
 async function getCollectedCharacters() {

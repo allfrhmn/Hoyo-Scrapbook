@@ -37,10 +37,34 @@ async function exportCollectionPDF() {
         await drawPDFSummary(doc);
 
         // =====================================
-        // Collected Characters
+        // Collected Characters (TABLE)
         // =====================================
 
-        await drawPDFCards(doc);
+        // Check what if drawPDFTables available
+        if (typeof drawPDFTables === 'function') {
+            await drawPDFTables(doc);
+        } else {
+            console.error("❌ drawPDFTables not found!");
+            // Show error messages
+            addPDFPage(doc);
+            drawSectionTitle(doc, "Collected Characters", 18);
+            drawCenteredText(
+                doc,
+                "Error: PDF table module not loaded properly.",
+                120,
+                PDF_THEME.typography.body,
+                "normal",
+                PDF_THEME.colors.textSecondary
+            );
+            drawCenteredText(
+                doc,
+                "Please check that table-cards.js is loaded in the HTML.",
+                135,
+                PDF_THEME.typography.small,
+                "normal",
+                PDF_THEME.colors.textSecondary
+            );
+        }
 
         // =====================================
         // Final Footer

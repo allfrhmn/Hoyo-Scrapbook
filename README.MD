@@ -28,7 +28,7 @@ The Genshin Impact archive provides information such as:
 - Character name
 - Element
 - Region
-- Quality (4-Star / 5-Star)
+- Quality (4 Stars / 5 Stars)
 - Release version
 - Release date
 - Portrait
@@ -41,7 +41,7 @@ The Zenless Zone Zero archive provides information such as:
 - Agent name
 - Attribute
 - Faction
-- Rank (S-Rank / A-Rank)
+- Rank (S Rank / A Rank)
 - Release version
 - Release date
 - Portrait
@@ -195,6 +195,25 @@ The project uses shared UI patterns between pages, including:
 - Scroll to top button
 
 Game-specific pages reuse the same overall UI structure while displaying their own metadata.
+
+---
+### 📏 Rules for Truncated Text in PDFs
+
+When exporting a collection to PDF, you may notice that some text—particularly like Name, Faction or Region names—appears truncated, indicated by an ellipsis (`...`).
+
+**Why does this happen?**
+PDFs use standard paper sizes (such as A4) with a fixed width. To ensure that tables remain neat and that columns do not overlap or collide, the system automatically truncates text that exceeds the column width, adding an ellipsis (`...`) at the end.
+
+**Example:**
+- **Original Name (on the web):** `Criminal Investigation Special Response Team`
+- **As Displayed in the PDF:** `Criminal Investigation Spec...`
+
+**Is this a bug?**
+No. This is an intentional design feature, implemented to ensure the PDF layout remains professional and easy to read—much like a formal table or official report.
+
+**How ​​to view the full names:**
+- View the character details directly on the webpage.
+- The original JSON backup file retains the full, untruncated names.
 
 ---
 

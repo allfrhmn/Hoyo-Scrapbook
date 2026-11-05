@@ -27,7 +27,7 @@ function initShortcuts() {
             if (target) {
                 event.preventDefault();
 
-                // Jika sudah di halaman tersebut, refresh
+                // If stand at those page, refresh
                 const currentPage = window.location.pathname.split('/').pop().toLowerCase() || 'index.html';
                 if (target === currentPage) {
                     window.location.reload();
@@ -37,9 +37,9 @@ function initShortcuts() {
             }
         }
 
-        // Escape - Close modal/popup jika ada
+        // Escape - Close modal/popup for whatif
         if (event.key === 'Escape') {
-            // Close mobile menu jika terbuka
+            // Close mobile menu whatif opening
             const navMenu = document.getElementById('navbarNavigation');
             const hamburger = document.getElementById('hamburgerToggle');
             if (navMenu && navMenu.classList.contains('is-open')) {
@@ -64,7 +64,7 @@ function initShortcuts() {
 }
 
 // =====================================
-// Show Shortcuts Info (Opsional)
+// Show Shortcuts Info
 // =====================================
 
 function showShortcutsHelp() {
@@ -84,7 +84,7 @@ function showShortcutsHelp() {
 document.addEventListener('DOMContentLoaded', () => {
     initShortcuts();
 
-    // Tampilkan help di console
+    // Showing help in console
     console.log('%c🎮 Keyboard Shortcuts Active!', 'font-size:14px;font-weight:bold;');
     console.log('  Ctrl+1 → Home');
     console.log('  Ctrl+2 → Genshin Impact');

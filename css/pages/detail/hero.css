@@ -12,7 +12,6 @@
 
 }
 
-/* Background dengan gradasi halus */
 .hero-section::before {
 
     content: "";

@@ -27,7 +27,7 @@ The project may reference information such as:
 - Character name
 - Element
 - Region
-- Quality (4-Star / 5-Star)
+- Quality (4 Stars / 5 Stars)
 - Release version
 - Release date
 - Character artwork
@@ -57,7 +57,7 @@ The project may reference information such as:
 - Agent name
 - Attribute
 - Faction
-- Rank (S-Rank / A-Rank)
+- Rank (S Rank / A Rank)
 - Release version
 - Release date
 - Agent portrait

@@ -62,11 +62,11 @@ async function checkCompletionAndConfetti() {
     const statistics = await getCollectionStatistics();
     if (statistics.completion >= 100) {
         fireConfetti();
-        // Tampilkan toast special
+        // Showing toast special
         setTimeout(() => {
             toastSuccess('🎊 Collection 100% Complete! You\'re a true collector!');
         }, 500);
-        // Tambahan confetti lagi
+        // Showing confetti again
         setTimeout(fireConfetti, 1500);
     }
 }

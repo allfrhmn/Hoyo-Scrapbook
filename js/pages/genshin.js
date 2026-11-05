@@ -89,7 +89,7 @@ function populateRegionFilter(characters) {
 
 function populateQualityFilter(characters) {
     const qualities = [...new Set(characters.map(character => character.quality))].sort((a, b) => b - a);
-    populateSelect(toolbar.qualityFilter, qualities, "All Qualities", quality => `${quality}-Star`);
+    populateSelect(toolbar.qualityFilter, qualities, "All Qualities", quality => `${quality} Star`);
 }
 
 function populateToolbar() {
@@ -366,7 +366,7 @@ async function initializePage() {
     // Register Events
     registerToolbarEvents();
 
-    // Filter Presets (jika ada)
+    // Filter Presets
     if (typeof renderFilterPresets === 'function') {
         const presetsList = document.getElementById('presetsList');
         if (presetsList) {
@@ -401,7 +401,7 @@ async function initializePage() {
         }
     }
 
-    // Search History (jika ada)
+    // Search History
     if (typeof renderSearchHistory === 'function') {
         const searchContainer = document.getElementById('searchHistory');
         if (searchContainer) {

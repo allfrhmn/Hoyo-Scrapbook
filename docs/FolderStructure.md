@@ -187,7 +187,7 @@ Contains Genshin Impact-related assets:
 - `characters/` - Character portraits, icons, and wish artwork
 - `elements/` - Element icons (Pyro, Hydro, Anemo, etc.)
 - `regions/` - Region icons (Mondstadt, Liyue, Inazuma, etc.)
-- `qualities/` - Quality/rarity assets (4-Star, 5-Star)
+- `qualities/` - Quality/rarity assets (4 Stars, 5 Stars)
 - `weapons/` - Weapon type icons
 
 #### `assets/zzz/`
@@ -196,7 +196,7 @@ Contains Zenless Zone Zero-related assets:
 - `agents/` - Agent portraits, icons, and mindscape artwork
 - `attributes/` - Attribute icons (Electric, Fire, Ice, etc.)
 - `factions/` - Faction icons (Victoria Housekeeping, Cunning Hares, etc.)
-- `ranks/` - Rank assets (S-Rank, A-Rank)
+- `ranks/` - Rank assets (S Rank, A Rank)
 - `specialties/` - Specialty icons
 
 #### `assets/shared/`

@@ -20,7 +20,7 @@ async function exportCollectionCSV() {
     // Data rows
     const rows = characters.map(char => {
         const element = char.game === 'genshin' ? char.element : char.attribute;
-        const quality = char.game === 'genshin' ? `${char.quality}-Star` : `${char.rank.toUpperCase()}-Rank`;
+        const quality = char.game === 'genshin' ? `${char.quality} Star` : `${char.rank.toUpperCase()} Rank`;
         const group = char.game === 'genshin' ? char.region : char.faction;
 
         return [

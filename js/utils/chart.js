@@ -1,5 +1,5 @@
 // =====================================
-// Collection Stats Chart (Tanpa Library)
+// Collection Stats Chart (Without Library)
 // =====================================
 
 // =====================================
@@ -10,7 +10,7 @@ function renderCollectionChart(containerId) {
     const container = document.getElementById(containerId);
     if (!container) return;
 
-    // Ambil data
+    // Take data
     getCollectionStatistics().then(stats => {
         const data = [
             { label: 'Collected', value: stats.collected, color: '#65f0b2' },

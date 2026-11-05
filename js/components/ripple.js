@@ -8,13 +8,13 @@
 
 function initRipple() {
     document.querySelectorAll('.btn, .collection-button, .pagination-button').forEach(button => {
-        // Hapus jika sudah ada
+        // Delete if available
         button.classList.remove('ripple');
 
-        // Tambahkan class
+        // Add class
         button.classList.add('ripple');
 
-        // Hapus event listener lama (untuk menghindari duplikasi)
+        // Delete old event listener (to avoid duplication)
         button.removeEventListener('click', createRipple);
         button.addEventListener('click', createRipple);
     });
@@ -27,7 +27,7 @@ function initRipple() {
 function createRipple(event) {
     const button = event.currentTarget;
 
-    // Hapus ripple sebelumnya
+    // Delete previous ripple
     const oldRipple = button.querySelector('.ripple-effect');
     if (oldRipple) {
         oldRipple.remove();
@@ -46,7 +46,7 @@ function createRipple(event) {
 
     button.appendChild(ripple);
 
-    // Hapus setelah animasi selesai
+    // Delete next finished animation
     setTimeout(() => {
         ripple.remove();
     }, 600);
@@ -59,7 +59,7 @@ function createRipple(event) {
 document.addEventListener('DOMContentLoaded', () => {
     initRipple();
 
-    // Re-initialize setelah render ulang (untuk pagination, dll)
+    // Re-initialize after loop render ulang (for pagination, etc)
     const observer = new MutationObserver(() => {
         initRipple();
     });

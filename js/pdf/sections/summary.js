@@ -225,7 +225,7 @@ async function drawPDFSummary(doc) {
 
     drawLabelValue(
         doc,
-        "5-Star",
+        "5 Stars",
         statistics.fiveStars,
         PDF_THEME.page.margin,
         qualityY + 10,
@@ -246,7 +246,7 @@ async function drawPDFSummary(doc) {
 
     drawLabelValue(
         doc,
-        "4-Star",
+        "4 Stars",
         statistics.fourStars,
         110,
         qualityY + 10,

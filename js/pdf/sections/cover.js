@@ -30,15 +30,15 @@ async function drawPDFCover(doc) {
     // Decorative Elements
     // =====================================
 
-    // Circle 1 - Large di kanan atas
+    // Circle 1
     doc.setFillColor(106, 168, 255, 0.04);
     doc.circle(190, 50, 140, "F");
 
-    // Circle 2 - Medium di kiri bawah
+    // Circle 2
     doc.setFillColor(157, 125, 255, 0.04);
     doc.circle(30, 250, 90, "F");
 
-    // Circle 3 - Small di kanan bawah
+    // Circle 3
     doc.setFillColor(84, 216, 255, 0.03);
     doc.circle(170, 270, 60, "F");
 

@@ -852,6 +852,51 @@
         "version": "3.1",
         "orderVersion": 31,
         "releaseDate": "2026-07-19"
+    },
+
+    {
+        "id": 2058,
+        "slug": "claret-flint",
+        "name": "Claret Flint",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "electric",
+        "specialty": "armorer",
+        "faction": "flint-workshop",
+        "birthday": "07-23",
+        "version": "3.2",
+        "orderVersion": 32,
+        "releaseDate": "2026-09-09"
+    },
+
+    {
+        "id": 2059,
+        "slug": "roxy-ifrita-pryce",
+        "name": "Roxy Ifrita Pryce",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "wind",
+        "specialty": "stun",
+        "faction": "flint-workshop",
+        "birthday": "12-29",
+        "version": "3.2",
+        "orderVersion": 32,
+        "releaseDate": "2026-09-30"
+    },
+
+    {
+        "id": 2060,
+        "slug": "phoenix-reffaella",
+        "name": "Phoenix Reffaella",
+        "gender": "female",
+        "rank": "s",
+        "attribute": "fire",
+        "specialty": "anomaly",
+        "faction": "krampus-compliance-authority",
+        "birthday": "10-31",
+        "version": "3.3",
+        "orderVersion": 33,
+        "releaseDate": "2026-10-21"
     }
 
 ]

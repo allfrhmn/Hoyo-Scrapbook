@@ -130,7 +130,7 @@ function drawSectionTitle(doc, title, y) {
 }
 
 // =====================================
-// Draw Rounded Card dengan Shadow
+// Draw Rounded Card
 // =====================================
 
 function drawRoundedCard(doc, x, y, width, height) {
@@ -342,7 +342,7 @@ function drawProgressBar(doc, percentage, x, y, width = PDF_THEME.page.contentWi
 
     doc.roundedRect(x, y, progressWidth, height, 2, 2, "F");
 
-    // Jika completion 100%, tambah glow
+    // If completion 100%, add glow
     if (value >= 100) {
 
         doc.setFillColor(

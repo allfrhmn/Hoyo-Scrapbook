@@ -86,7 +86,7 @@ function renderBirthdayCalendar(
     if (!calendar) {
 
         console.warn(
-            "Birthday Calendar: #birthdayCalendar tidak ditemukan."
+            "Birthday Calendar: #birthdayCalendar not found."
         );
 
         return;

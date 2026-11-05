@@ -153,14 +153,14 @@ data/zzz.json
 
 | Rank | Description |
 |------|-------------|
-| `s` | S-Rank |
-| `a` | A-Rank |
+| `s` | S Rank |
+| `a` | A Rank |
 
 ### Supported Factions
 
 | Faction | Description |
 |---------|-------------|
-| `airspace-patrol-department` | Airspaces Patrol Department |
+| `airspace-patrol-department` | Airspace Patrol Department |
 | `angels-of-delusion` | Angels of Delusion |
 | `belobog-heavy-industries` | Belobog Heavy Industries |
 | `covenant-of-dayat` | Covenant of Dayat |
@@ -168,6 +168,8 @@ data/zzz.json
 | `cunning-hares` | Cunning Hares |
 | `defense-force-silver-squad` | Defense Force Silver Squad |
 | `external-strategy-department` | External Strategy Department |
+| `flint-workshop` | Flint Workshop |
+| `hollow-special-operations-section-6` | Hollow Special Operations Section 6 |
 | `hollow-special-operations-section-6` | Hollow Special Operations Section 6 |
 | `krampus-compliance-authority` | Krampus Compliance Authority |
 | `metropolitan-order-division` | Metropolitan Order Division |
@@ -238,6 +240,8 @@ data/zzz.json
 | Luna VII | 66 |
 | Luna VIII | 67 |
 | 7.0 | 70 |
+| 7.1 | 71 |
+| 7.2 | 72 |
 
 ### Zenless Zone Zero Version to orderVersion
 
@@ -262,6 +266,8 @@ data/zzz.json
 | 2.8 | 28 |
 | 3.0 | 30 |
 | 3.1 | 31 |
+| 3.2 | 32 |
+| 3.3 | 33 |
 
 ---
 
@@ -280,6 +286,7 @@ The following rules should be maintained when adding new entries:
 9. **Property Naming** - JSON property names should use camelCase
 10. **Boolean Values** - Optional boolean properties such as `archon` should use `true` or `false`
 11. **Consistency** - New data should follow the existing structure
+12. **PDF Text Truncation** - Very long field names (such as `name`, `faction` or `region`) will be automatically truncated in the PDF view with an ellipsis (`...`) to prevent column overlap. The original data in the JSON remains unaffected.
 
 ---
 
@@ -289,19 +296,19 @@ The following rules should be maintained when adding new entries:
 
 ```json
 {
-    "id": 1088,
-    "slug": "xilonen",
-    "name": "Xilonen",
-    "gender": "female",
-    "quality": 5,
-    "element": "geo",
+    "id": 1099,
+    "slug": "dahlia",
+    "name": "Dahlia",
+    "gender": "male",
+    "quality": 4,
+    "element": "hydro",
     "weapon": "sword",
-    "region": "natlan",
+    "region": "mondstadt",
     "archon": false,
-    "birthday": "03-13",
-    "version": "5.1",
-    "orderVersion": 51,
-    "releaseDate": "2024-10-09"
+    "birthday": "05-25",
+    "version": "5.7",
+    "orderVersion": 57,
+    "releaseDate": "2025-06-18" 
 }
 ```
 
@@ -309,17 +316,17 @@ The following rules should be maintained when adding new entries:
 
 ```json
 {
-    "id": 2035,
-    "slug": "yixuan",
-    "name": "Yixuan",
-    "gender": "female",
-    "rank": "s",
-    "attribute": "auric-ink",
+    "id": 2041,
+    "slug": "komano-manato",
+    "name": "Komano Manato",
+    "gender": "male",
+    "rank": "a",
+    "attribute": "fire",
     "specialty": "rupture",
-    "faction": "yunkui-summit",
-    "birthday": "12-03",
-    "version": "2.0",
-    "orderVersion": 20,
-    "releaseDate": "2025-06-06"
+    "faction": "spook-shack",
+    "birthday": "01-05",
+    "version": "2.3",
+    "orderVersion": 23,
+    "releaseDate": "2025-10-15"
 }
 ```

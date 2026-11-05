@@ -1885,6 +1885,70 @@
         "version": "7.0",
         "orderVersion": 70,
         "releaseDate": "2026-08-12" 
+    },
+
+    {
+        "id": 1119,
+        "slug": "vodyanitsa",
+        "name": "Vodyanitsa",
+        "gender": "female",
+        "quality": 5,
+        "element": "hydro",
+        "weapon": "catalyst",
+        "region": "snezhnaya",
+        "archon": false,
+        "birthday": "03-29",
+        "version": "7.1",
+        "orderVersion": 71,
+        "releaseDate": "2026-09-23" 
+    },
+
+    {
+        "id": 1120,
+        "slug": "vesna",
+        "name": "Vesna",
+        "gender": "female",
+        "quality": 5,
+        "element": "anemo",
+        "weapon": "sword",
+        "region": "snezhnaya",
+        "archon": false,
+        "birthday": "02-04",
+        "version": "7.1",
+        "orderVersion": 71,
+        "releaseDate": "2026-09-23" 
+    },
+
+    {
+        "id": 1121,
+        "slug": "valeriy",
+        "name": "Valeriy",
+        "gender": "male",
+        "quality": 4,
+        "element": "electro",
+        "weapon": "sword",
+        "region": "snezhnaya",
+        "archon": false,
+        "birthday": "03-24",
+        "version": "7.2",
+        "orderVersion": 72,
+        "releaseDate": "2026-11-04" 
+    },
+
+    {
+        "id": 1122,
+        "slug": "mitya",
+        "name": "Mitya",
+        "gender": "male",
+        "quality": 5,
+        "element": "electro",
+        "weapon": "catalyst",
+        "region": "snezhnaya",
+        "archon": false,
+        "birthday": "02-08",
+        "version": "7.2",
+        "orderVersion": 72,
+        "releaseDate": "2026-11-04" 
     }
 
 ]

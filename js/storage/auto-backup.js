@@ -63,13 +63,13 @@ function restoreFromBackup() {
 // =====================================
 
 function startAutoBackup() {
-    // Backup setiap interval
+    // Backup every interval
     setInterval(autoBackup, BACKUP_INTERVAL);
 
-    // Backup saat page di-unload
+    // Backup when page were unload
     window.addEventListener('beforeunload', autoBackup);
 
-    // Backup pertama
+    // Backup first
     setTimeout(autoBackup, 5000);
 
     console.log('💾 Auto Backup enabled (every 5 minutes)');
