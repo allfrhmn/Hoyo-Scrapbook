@@ -9,193 +9,85 @@ async function getCollectionStatistics() {
     // =====================================
 
     const [
-
         characters,
-
         collectedCharacters
-
     ] = await Promise.all([
-
         getCollectionData(),
-
         getCollectedCharacters()
-
     ]);
 
     // =====================================
     // Database
     // =====================================
 
-    const totalDatabase =
+    const totalDatabase = characters.length;
 
-        characters.length;
-
-    const totalGenshin =
-
-        characters.filter(
-
-            character =>
-
-                character.game === "genshin"
-
-        ).length;
-
-    const totalZZZ =
-
-        characters.filter(
-
-            character =>
-
-                character.game === "zzz"
-
-        ).length;
+    const totalGenshin = characters.filter(c => c.game === "genshin").length;
+    const totalHSR = characters.filter(c => c.game === "hsr").length;
+    const totalZZZ = characters.filter(c => c.game === "zzz").length;
 
     // =====================================
     // Collection
     // =====================================
 
-    const collected =
+    const collected = collectedCharacters.length;
 
-        collectedCharacters.length;
-
-    const collectedGenshin =
-
-        collectedCharacters.filter(
-
-            character =>
-
-                character.game === "genshin"
-
-        ).length;
-
-    const collectedZZZ =
-
-        collectedCharacters.filter(
-
-            character =>
-
-                character.game === "zzz"
-
-        ).length;
+    const collectedGenshin = collectedCharacters.filter(c => c.game === "genshin").length;
+    const collectedHSR = collectedCharacters.filter(c => c.game === "hsr").length;
+    const collectedZZZ = collectedCharacters.filter(c => c.game === "zzz").length;
 
     // =====================================
     // Missing
     // =====================================
 
-    const missing =
-
-        totalDatabase -
-
-        collected;
+    const missing = totalDatabase - collected;
 
     // =====================================
     // Completion
     // =====================================
 
-    const completion =
-
-        totalDatabase === 0
-
-            ?
-
-            0
-
-            :
-
-            Math.round(
-
-                (collected / totalDatabase) * 100
-
-            );
+    const completion = totalDatabase === 0
+        ? 0
+        : Math.round((collected / totalDatabase) * 100);
 
     // =====================================
-    // Quality
+    // Quality / Rarity
     // =====================================
 
-    const fiveStars =
-
-        collectedCharacters.filter(
-
-            character =>
-
-                character.quality === 5
-
-        ).length;
-
-    const fourStars =
-
-        collectedCharacters.filter(
-
-            character =>
-
-                character.quality === 4
-
-        ).length;
+    const fiveStars = collectedCharacters.filter(c => c.quality === 5 || c.rarity === 5).length;
+    const fourStars = collectedCharacters.filter(c => c.quality === 4 || c.rarity === 4).length;
 
     // =====================================
-    // Rank
+    // Rank (ZZZ)
     // =====================================
 
-    const rankS =
-
-        collectedCharacters.filter(
-
-            character =>
-
-                character.rank === "s"
-
-        ).length;
-
-    const rankA =
-
-        collectedCharacters.filter(
-
-            character =>
-
-                character.rank === "a"
-
-        ).length;
+    const rankS = collectedCharacters.filter(c => c.rank === "s").length;
+    const rankA = collectedCharacters.filter(c => c.rank === "a").length;
 
     // =====================================
     // Return
     // =====================================
 
     return {
-
         // Database
-
         totalDatabase,
-
         totalGenshin,
-
+        totalHSR,
         totalZZZ,
-
         // Collection
-
         collected,
-
         collectedGenshin,
-
+        collectedHSR,
         collectedZZZ,
-
         // Progress
-
         missing,
-
         completion,
-
-        // Quality
-
+        // Quality / Rarity
         fiveStars,
-
         fourStars,
-
         // Rank
-
         rankS,
-
         rankA
-
     };
 
 }

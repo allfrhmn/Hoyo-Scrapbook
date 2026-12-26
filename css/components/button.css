@@ -221,6 +221,86 @@
 }
 
 /* =====================================
+   Collection Button
+===================================== */
+
+.collection-button {
+
+    width: 100%;
+
+    min-height: 42px;
+
+    padding: 0.65rem 1rem;
+
+    border: 1px solid var(--border-color);
+
+    border-radius: var(--radius-md);
+
+    background: transparent;
+
+    color: var(--color-text);
+
+    font: inherit;
+
+    font-size: 0.85rem;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all var(--transition-fast) ease;
+
+}
+
+.collection-button:hover {
+
+    transform: translateY(-2px);
+
+    border-color: var(--color-primary);
+
+    color: var(--color-primary);
+
+    background: var(--color-primary-light);
+
+}
+
+.collection-button.is-success {
+
+    background: var(--color-success);
+
+    color: #07111f;
+
+    border-color: var(--color-success);
+
+}
+
+.collection-button.is-success:hover {
+
+    background: #4ad89a;
+
+    border-color: #4ad89a;
+
+}
+
+.collection-button.is-warning {
+
+    background: var(--color-warning);
+
+    color: #1a1a2e;
+
+    border-color: var(--color-warning);
+
+}
+
+.collection-button.is-warning:hover {
+
+    background: #f0b840;
+
+    border-color: #f0b840;
+
+}
+
+/* =====================================
    Responsive
 ===================================== */
 

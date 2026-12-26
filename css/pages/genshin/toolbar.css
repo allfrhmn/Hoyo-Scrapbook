@@ -156,7 +156,7 @@
 
 .toolbar-filters {
     display: grid;
-    grid-template-columns: repeat(3, minmax(150px, 1fr));
+    grid-template-columns: repeat(4, minmax(140px, 1fr));
     gap: 0.75rem;
     flex: 1;
     width: 100%;
@@ -176,6 +176,12 @@
     gap: 1.5rem;
     margin-top: 0.5rem;
     width: 100%;
+    align-items: start;
+}
+
+.sort-presets-row > * {
+    min-width: 0;
+    width: 100%;
 }
 
 /* =====================================
@@ -183,10 +189,47 @@
 ===================================== */
 
 .presets-container {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
     margin-top: 0;
     padding-top: 0;
     border-top: none;
+    gap: 0.5rem;
+}
+
+.presets-container .presets-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.presets-container .presets-save-area {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.presets-container .presets-save-area input {
+    min-width: 120px;
+    width: 140px;
+    padding: 0.4rem 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-size: 0.85rem;
+}
+
+.presets-container .presets-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
 }
 
 #presetsList {
@@ -257,6 +300,43 @@
 }
 
 /* =====================================
+   Toolbar Checkbox
+===================================== */
+
+.toolbar-checkbox {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 46px;
+    padding: 0 0.9rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+    color: var(--color-text);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    transition: all var(--transition-fast) ease;
+    white-space: nowrap;
+}
+
+.toolbar-checkbox:hover {
+    border-color: var(--color-primary);
+}
+
+.toolbar-checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--color-primary);
+    cursor: pointer;
+}
+
+.toolbar-checkbox span {
+    white-space: nowrap;
+}
+
+/* =====================================
    Responsive
 ===================================== */
 
@@ -267,6 +347,7 @@
     }
 
     .toolbar-filters {
+        grid-template-columns: repeat(2, minmax(140px, 1fr));
         width: 100%;
     }
 
@@ -299,6 +380,11 @@
 
     .toolbar-reset {
         width: 100%;
+    }
+
+    .toolbar-checkbox {
+        width: 100%;
+        justify-content: center;
     }
 }
 

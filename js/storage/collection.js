@@ -226,17 +226,11 @@ function getCollectionCountByGame(game) {
 
 async function getCollectedCharactersData() {
 
-    const collection =
+    const collection = getCollection();
 
-        getCollection();
-
-    const genshinCharacters =
-
-        await getGenshinCharacters();
-
-    const zzzAgents =
-
-        await getZZZAgents();
+    const genshinCharacters = await getGenshinCharacters();
+    const hsrCharacters = await getHSRCharacters();
+    const zzzAgents = await getZZZAgents();
 
     const merged = [];
 
@@ -244,76 +238,54 @@ async function getCollectedCharactersData() {
 
         if (item.game === "genshin") {
 
-            const character =
-
-                genshinCharacters.find(
-
-                    character =>
-
-                        character.slug === item.slug
-
-                );
+            const character = genshinCharacters.find(
+                character => character.slug === item.slug
+            );
 
             if (character) {
-
                 merged.push({
-
                     ...character,
-
                     game: "genshin",
-
-                    filterElement:
-
-                        character.element,
-
-                    filterQuality:
-
-                        character.quality,
-
-                    group:
-
-                        character.region
-
+                    filterElement: character.element,
+                    filterQuality: character.quality,
+                    group: character.region
                 });
+            }
 
+        }
+
+        else if (item.game === "hsr") {
+
+            const character = hsrCharacters.find(
+                character => character.slug === item.slug
+            );
+
+            if (character) {
+                merged.push({
+                    ...character,
+                    game: "hsr",
+                    filterElement: character.combatType,
+                    filterQuality: character.rarity,
+                    group: character.world
+                });
             }
 
         }
 
         else if (item.game === "zzz") {
 
-            const agent =
-
-                zzzAgents.find(
-
-                    agent =>
-
-                        agent.slug === item.slug
-
-                );
+            const agent = zzzAgents.find(
+                agent => agent.slug === item.slug
+            );
 
             if (agent) {
-
                 merged.push({
-
                     ...agent,
-
                     game: "zzz",
-
-                    filterElement:
-
-                        agent.attribute,
-
-                    filterQuality:
-
-                        agent.rank,
-
-                    group:
-
-                        agent.faction
-
+                    filterElement: agent.attribute,
+                    filterQuality: agent.rank,
+                    group: agent.faction
                 });
-
             }
 
         }

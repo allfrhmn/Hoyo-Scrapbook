@@ -7,6 +7,7 @@ const toolbarState = {
     attribute: "",
     faction: "",
     rank: "",
+    gender: "",
     sort: "asc"
 };
 
@@ -22,6 +23,7 @@ function cacheToolbar() {
         attributeFilter: document.getElementById("attributeFilter"),
         factionFilter: document.getElementById("factionFilter"),
         rankFilter: document.getElementById("rankFilter"),
+        genderFilter: document.getElementById("genderFilter"),
         sortSelect: document.getElementById("sortSelect"),
         resetButton: document.getElementById("resetButton")
     };
@@ -200,6 +202,7 @@ function updateToolbarState() {
     toolbarState.attribute = toolbar.attributeFilter.value;
     toolbarState.faction = toolbar.factionFilter.value;
     toolbarState.rank = toolbar.rankFilter.value;
+    toolbarState.gender = toolbar.genderFilter?.value || "";
     toolbarState.sort = toolbar.sortSelect.value;
 }
 
@@ -230,7 +233,8 @@ function processAgents() {
         filters: {
             attribute: toolbarState.attribute,
             faction: toolbarState.faction,
-            rank: toolbarState.rank
+            rank: toolbarState.rank,
+            gender: toolbarState.gender
         },
         sort: createSortConfig()
     });
@@ -263,6 +267,7 @@ function resetToolbar() {
     toolbar.attributeFilter.value = "";
     toolbar.factionFilter.value = "";
     toolbar.rankFilter.value = "";
+    if (toolbar.genderFilter) toolbar.genderFilter.value = "";
     toolbar.sortSelect.value = "az";
 
     updateToolbarState();
@@ -326,6 +331,7 @@ function registerToolbarEvents() {
     toolbar.attributeFilter.addEventListener("change", applyToolbar);
     toolbar.factionFilter.addEventListener("change", applyToolbar);
     toolbar.rankFilter.addEventListener("change", applyToolbar);
+    if (toolbar.genderFilter) toolbar.genderFilter.addEventListener("change", applyToolbar);
     toolbar.sortSelect.addEventListener("change", applyToolbar);
     toolbar.resetButton.addEventListener("click", resetToolbar);
 }

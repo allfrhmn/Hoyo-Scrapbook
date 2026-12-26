@@ -164,60 +164,6 @@ section {
 
 }
 
-.section-header .section-eyebrow {
-
-    display: inline-block;
-
-    margin-bottom: var(--space-sm);
-
-    padding: .35rem 1.25rem;
-
-    border-radius: var(--radius-full);
-
-    background: var(--color-primary-light);
-
-    color: var(--color-primary);
-
-    font-size: .8rem;
-
-    font-weight: 700;
-
-    letter-spacing: .1em;
-
-    text-transform: uppercase;
-
-}
-
-.section-header .section-title {
-
-    font-family: var(--font-display);
-
-    font-size: clamp(2rem, 4vw, 2.8rem);
-
-    font-weight: 700;
-
-    color: var(--color-text);
-
-    margin-bottom: var(--space-md);
-
-    line-height: 1.2;
-
-}
-
-.section-header .section-description {
-
-    max-width: 640px;
-
-    margin: 0 auto;
-
-    color: var(--color-text-muted);
-
-    font-size: 1.05rem;
-
-    line-height: 1.8;
-
-}
-
 /* =====================================
    Scrollbar
 ===================================== */
@@ -395,12 +341,6 @@ section {
 
     }
 
-    .section-header .section-title {
-
-        font-size: clamp(1.8rem, 3.5vw, 2.4rem);
-
-    }
-
 }
 
 /* Mobile Large */
@@ -426,18 +366,6 @@ section {
 
     }
 
-    .section-header .section-title {
-
-        font-size: clamp(1.5rem, 5vw, 2rem);
-
-    }
-
-    .section-header .section-description {
-
-        font-size: .95rem;
-
-    }
-
     .glass {
 
         border-radius: var(--radius-md);
@@ -460,18 +388,6 @@ section {
         --container-padding: .75rem;
 
         padding: 0 var(--space-xs);
-
-    }
-
-    .section-header .section-title {
-
-        font-size: 1.4rem;
-
-    }
-
-    .section-header .section-description {
-
-        font-size: .9rem;
 
     }
 

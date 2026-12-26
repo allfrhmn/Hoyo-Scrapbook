@@ -18,7 +18,7 @@ data/genshin.json
 
 ```json
 {
-    "id": 1088,
+    "id": 2088,
     "slug": "xilonen",
     "name": "Xilonen",
     "gender": "female",
@@ -38,7 +38,7 @@ data/genshin.json
 
 | Field | Type | Description | Example |
 |-------|------|-------------|---------|
-| `id` | integer | Unique identifier for the character | `1088` |
+| `id` | integer | Unique identifier for the character | `2088` |
 | `slug` | string | URL-friendly identifier (kebab-case) | `"xilonen"` |
 | `name` | string | Character display name | `"Xilonen"` |
 | `gender` | string | Character gender | `"female"` |
@@ -89,8 +89,92 @@ data/genshin.json
 | `none` | No region (collab characters or automative system) |
 
 ---
+## 2. Honkai: Star Rail
 
-## 2. Zenless Zone Zero
+Honkai: Star Rail character data is stored in:
+
+```
+data/hsr.json
+```
+
+### Schema
+
+```json
+{
+    "id": 3044,
+    "slug": "acheron",
+    "name": "Acheron",
+    "gender": "female",
+    "rarity": 5,
+    "path": "nihility",
+    "combatType": "lightning",
+    "world": "cosmic",
+    "birthday": "",
+    "version": "2.1",
+    "orderVersion": 21,
+    "releaseDate": "2024-03-27"
+}
+```
+
+### Field Descriptions
+
+| Field | Type | Description | Example |
+|-------|------|-------------|---------|
+| `id` | integer | Unique identifier for the character | `3044` |
+| `slug` | string | URL-friendly identifier (kebab-case) | `"acheron"` |
+| `name` | string | Character display name | `"Acheron"` |
+| `gender` | string | Character gender | `"female"` |
+| `rarity` | integer | Rarity (4 or 5) | `5` |
+| `path` | string | Path type (see list below) | `"nihility"` |
+| `combatType` | string | Combat type (see list below) | `"lightning"` |
+| `world` | string | Region of origin (see list below) | `"cosmic"` |
+| `birthday` | string | Birthday in MM-DD format yet still "unknown" | `""` |
+| `version` | string | Release version | `"2.1"` |
+| `orderVersion` | integer | Numeric version for sorting | `21` |
+| `releaseDate` | string | Release date in YYYY-MM-DD format | `"2024-10-09"` |
+
+### Supported Paths
+
+| Element | Description |
+|---------|-------------|
+| `abundance` | Abundance |
+| `destruction` | Destruction |
+| `elation` | Elation |
+| `erudition` | Erudition |
+| `harmony` | Harmony |
+| `nihility` | Nihility |
+| `preservation` | Preservation |
+| `remembrance` | Remembrance |
+| `the-hunt` | The Hunt |
+
+### Supported Combat Types
+
+| Weapon | Description |
+|--------|-------------|
+| `fire` | Fire |
+| `ice` | Ice |
+| `imaginary` | Imaginary |
+| `lightning` | Lightning |
+| `physical` | Physical |
+| `quantum` | Quantum |
+| `wind` | Wind |
+
+### Supported Worlds
+
+| Region | Description |
+|--------|-------------|
+| `astral-express` | Astral Express |
+| `herta-space-station` | Herta Space Station |
+| `ipc` | IPC |
+| `jarilo-vi` | Jarilo-VI |
+| `xianzhou-alliance` | Xianzhou Alliance |
+| `penacony` | Penacony |
+| `planarcadia` | Planarcadia |
+| `another-world` | Another World (collab characters or automative system) |
+
+---
+
+## 3. Zenless Zone Zero
 
 Zenless Zone Zero agent data is stored in:
 
@@ -102,7 +186,7 @@ data/zzz.json
 
 ```json
 {
-    "id": 2035,
+    "id": 4035,
     "slug": "yixuan",
     "name": "Yixuan",
     "gender": "female",
@@ -121,7 +205,7 @@ data/zzz.json
 
 | Field | Type | Description | Example |
 |-------|------|-------------|---------|
-| `id` | integer | Unique identifier for the agent | `2035` |
+| `id` | integer | Unique identifier for the agent | `4035` |
 | `slug` | string | URL-friendly identifier (kebab-case) | `"yixuan"` |
 | `name` | string | Agent display name | `"Yixuan"` |
 | `gender` | string | Agent gender | `"female"` |
@@ -143,6 +227,7 @@ data/zzz.json
 | `ether` | Ether |
 | `fire` | Fire |
 | `frost` | Frost |
+| `genesis-flare` | Genesis Flare |
 | `honed-edge` | Honed Edge |
 | `ice` | Ice |
 | `lumiflux` | Lumiflux |
@@ -170,11 +255,11 @@ data/zzz.json
 | `external-strategy-department` | External Strategy Department |
 | `flint-workshop` | Flint Workshop |
 | `hollow-special-operations-section-6` | Hollow Special Operations Section 6 |
-| `hollow-special-operations-section-6` | Hollow Special Operations Section 6 |
 | `krampus-compliance-authority` | Krampus Compliance Authority |
 | `metropolitan-order-division` | Metropolitan Order Division |
 | `mockingbird` | Mockingbird |
 | `obol-squad` | Obol Squad |
+| `roscaelifer` | Roscaelifer |
 | `sons-of-calydon` | Sons of Calydon |
 | `spook-shack` | Spook Shack |
 | `stars-of-lyra` | Stars of Lyra |
@@ -242,6 +327,45 @@ data/zzz.json
 | 7.0 | 70 |
 | 7.1 | 71 |
 | 7.2 | 72 |
+| 7.3 | 73 |
+
+### Honkai: Star Rail Version to orderVersion
+
+| Version | orderVersion |
+|---------|--------------|
+| 1.0 | 10 |
+| 1.1 | 11 |
+| 1.2 | 12 |
+| 1.3 | 13 |
+| 1.4 | 14 |
+| 1.5 | 15 |
+| 1.6 | 16 |
+| 2.0 | 20 |
+| 2.1 | 21 |
+| 2.2 | 22 |
+| 2.3 | 23 |
+| 2.4 | 24 |
+| 2.5 | 25 |
+| 2.6 | 26 |
+| 2.7 | 27 |
+| 3.0 | 30 |
+| 3.1 | 31 |
+| 3.2 | 32 |
+| 3.3 | 33 |
+| 3.4 | 34 |
+| 3.5 | 35 |
+| 3.6 | 36 |
+| 3.7 | 37 |
+| 3.8 | 38 |
+| 4.0 | 40 |
+| 4.1 | 41 |
+| 4.2 | 42 |
+| 4.3 | 43 |
+| 4.4 | 44 |
+| 4.5 | 45 |
+| 4.6 | 46 |
+| 4.7 | 47 |
+| 4.8 | 48 |
 
 ### Zenless Zone Zero Version to orderVersion
 
@@ -268,6 +392,7 @@ data/zzz.json
 | 3.1 | 31 |
 | 3.2 | 32 |
 | 3.3 | 33 |
+| 3.4 | 33 |
 
 ---
 
@@ -296,7 +421,7 @@ The following rules should be maintained when adding new entries:
 
 ```json
 {
-    "id": 1099,
+    "id": 2099,
     "slug": "dahlia",
     "name": "Dahlia",
     "gender": "male",
@@ -311,12 +436,30 @@ The following rules should be maintained when adding new entries:
     "releaseDate": "2025-06-18" 
 }
 ```
+### Honkai: Star Rail Example
+
+```json
+{
+    "id": 3055,
+    "slug": "moze",
+    "name": "Moze",
+    "gender": "male",
+    "rarity": 4,
+    "path": "the-hunt",
+    "combatType": "lightning",
+    "world": "xianzhou-alliance",
+    "birthday": "",
+    "version": "2.5",
+    "orderVersion": 25,
+    "releaseDate": "2024-09-10"
+}
+```
 
 ### Zenless Zone Zero Example
 
 ```json
 {
-    "id": 2041,
+    "id": 3041,
     "slug": "komano-manato",
     "name": "Komano Manato",
     "gender": "male",

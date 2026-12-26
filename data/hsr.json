@@ -1,0 +1,1362 @@
+[
+    
+    {
+        "id": 3001,
+        "slug": "arlan",
+        "name": "Arlan",
+        "gender": "male",
+        "rarity": 4,
+        "path": "destruction",
+        "combatType": "lightning",
+        "world": "herta-space-station",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3002,
+        "slug": "asta",
+        "name": "Asta",
+        "gender": "female",
+        "rarity": 4,
+        "path": "harmony",
+        "combatType": "fire",
+        "world": "herta-space-station",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3003,
+        "slug": "bailu",
+        "name": "Bailu",
+        "gender": "female",
+        "rarity": 5,
+        "path": "abundance",
+        "combatType": "lightning",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3004,
+        "slug": "bronya",
+        "name": "Bronya",
+        "gender": "female",
+        "rarity": 5,
+        "path": "harmony",
+        "combatType": "wind",
+        "world": "jarilo-vi",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3005,
+        "slug": "clara",
+        "name": "Clara",
+        "gender": "female",
+        "rarity": 5,
+        "path": "destruction",
+        "combatType": "physical",
+        "world": "jarilo-vi",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3006,
+        "slug": "dan-heng",
+        "name": "Dan Heng",
+        "gender": "male",
+        "rarity": 4,
+        "path": "the-hunt",
+        "combatType": "wind",
+        "world": "astral-express",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3007,
+        "slug": "gepard",
+        "name": "Gepard",
+        "gender": "male",
+        "rarity": 5,
+        "path": "preservation",
+        "combatType": "ice",
+        "world": "jarilo-vi",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3008,
+        "slug": "herta",
+        "name": "Herta",
+        "gender": "female",
+        "rarity": 4,
+        "path": "erudition",
+        "combatType": "ice",
+        "world": "herta-space-station",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3009,
+        "slug": "himeko",
+        "name": "Himeko",
+        "gender": "female",
+        "rarity": 5,
+        "path": "erudition",
+        "combatType": "fire",
+        "world": "astral-express",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3010,
+        "slug": "hook",
+        "name": "Hook",
+        "gender": "female",
+        "rarity": 4,
+        "path": "destruction",
+        "combatType": "fire",
+        "world": "jarilo-vi",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3011,
+        "slug": "march-7th",
+        "name": "March 7th",
+        "gender": "female",
+        "rarity": 4,
+        "path": "preservation",
+        "combatType": "ice",
+        "world": "astral-express",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3012,
+        "slug": "natasha",
+        "name": "Natasha",
+        "gender": "female",
+        "rarity": 4,
+        "path": "abundance",
+        "combatType": "physical",
+        "world": "jarilo-vi",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3013,
+        "slug": "pela",
+        "name": "Pela",
+        "gender": "female",
+        "rarity": 4,
+        "path": "nihility",
+        "combatType": "ice",
+        "world": "jarilo-vi",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3014,
+        "slug": "qingque",
+        "name": "Qingque",
+        "gender": "female",
+        "rarity": 4,
+        "path": "erudition",
+        "combatType": "quantum",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3015,
+        "slug": "sampo",
+        "name": "Sampo",
+        "gender": "male",
+        "rarity": 4,
+        "path": "nihility",
+        "combatType": "wind",
+        "world": "jarilo-vi",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3016,
+        "slug": "seele",
+        "name": "Seele",
+        "gender": "female",
+        "rarity": 5,
+        "path": "the-hunt",
+        "combatType": "quantum",
+        "world": "jarilo-vi",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3017,
+        "slug": "serval",
+        "name": "Serval",
+        "gender": "female",
+        "rarity": 4,
+        "path": "erudition",
+        "combatType": "lightning",
+        "world": "jarilo-vi",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3018,
+        "slug": "sushang",
+        "name": "Sushang",
+        "gender": "female",
+        "rarity": 4,
+        "path": "the-hunt",
+        "combatType": "physical",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3019,
+        "slug": "tingyun",
+        "name": "Tingyun",
+        "gender": "female",
+        "rarity": 4,
+        "path": "harmony",
+        "combatType": "lightning",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3020,
+        "slug": "welt",
+        "name": "Welt",
+        "gender": "male",
+        "rarity": 5,
+        "path": "nihility",
+        "combatType": "imaginary",
+        "world": "astral-express",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3021,
+        "slug": "yanqing",
+        "name": "Yanqing",
+        "gender": "male",
+        "rarity": 5,
+        "path": "the-hunt",
+        "combatType": "ice",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-04-26"
+    },
+
+    {
+        "id": 3022,
+        "slug": "jing-yuan",
+        "name": "Jing Yuan",
+        "gender": "male",
+        "rarity": 5,
+        "path": "erudition",
+        "combatType": "lightning",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.0",
+        "orderVersion": 10,
+        "releaseDate": "2023-05-17"
+    },
+
+    {
+        "id": 3023,
+        "slug": "silver-wolf",
+        "name": "Silver Wolf",
+        "gender": "female",
+        "rarity": 5,
+        "path": "nihility",
+        "combatType": "quantum",
+        "world": "stellaron-hunters",
+        "birthday": "",
+        "version": "1.1",
+        "orderVersion": 11,
+        "releaseDate": "2023-06-07"
+    },
+
+    {
+        "id": 3024,
+        "slug": "luocha",
+        "name": "Luocha",
+        "gender": "male",
+        "rarity": 5,
+        "path": "abundance",
+        "combatType": "imaginary",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.1",
+        "orderVersion": 11,
+        "releaseDate": "2023-06-28"
+    },
+
+    {
+        "id": 3025,
+        "slug": "yukong",
+        "name": "Yukong",
+        "gender": "female",
+        "rarity": 4,
+        "path": "harmony",
+        "combatType": "imaginary",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.1",
+        "orderVersion": 11,
+        "releaseDate": "2023-06-28"
+    },
+
+    {
+        "id": 3026,
+        "slug": "blade",
+        "name": "Blade",
+        "gender": "male",
+        "rarity": 5,
+        "path": "destruction",
+        "combatType": "wind",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.2",
+        "orderVersion": 12,
+        "releaseDate": "2023-07-19"
+    },
+
+    {
+        "id": 3027,
+        "slug": "kafka",
+        "name": "Kafka",
+        "gender": "female",
+        "rarity": 5,
+        "path": "nihility",
+        "combatType": "lightning",
+        "world": "stellaron-hunters",
+        "birthday": "",
+        "version": "1.2",
+        "orderVersion": 12,
+        "releaseDate": "2023-08-09"
+    },
+
+    {
+        "id": 3028,
+        "slug": "luka",
+        "name": "Luka",
+        "gender": "male",
+        "rarity": 4,
+        "path": "nihility",
+        "combatType": "physical",
+        "world": "jarilo-vi",
+        "birthday": "",
+        "version": "1.2",
+        "orderVersion": 12,
+        "releaseDate": "2023-08-09"
+    },
+
+    {
+        "id": 3029,
+        "slug": "dan-heng-imbibitor-lunae",
+        "name": "Dan Heng Imbibitor Lunae",
+        "gender": "male",
+        "rarity": 5,
+        "path": "destruction",
+        "combatType": "imaginary",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.3",
+        "orderVersion": 13,
+        "releaseDate": "2023-08-30"
+    },
+
+    {
+        "id": 3030,
+        "slug": "fuxuan",
+        "name": "Fu Xuan",
+        "gender": "female",
+        "rarity": 5,
+        "path": "preservation",
+        "combatType": "quantum",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.3",
+        "orderVersion": 13,
+        "releaseDate": "2023-09-20"
+    },
+
+    {
+        "id": 3031,
+        "slug": "lynx",
+        "name": "Lynx",
+        "gender": "female",
+        "rarity": 4,
+        "path": "abundance",
+        "combatType": "quantum",
+        "world": "jarilo-vi",
+        "birthday": "",
+        "version": "1.3",
+        "orderVersion": 13,
+        "releaseDate": "2023-09-20"
+    },
+
+    {
+        "id": 3032,
+        "slug": "jingliu",
+        "name": "Jingliu",
+        "gender": "female",
+        "rarity": 5,
+        "path": "destruction",
+        "combatType": "ice",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.4",
+        "orderVersion": 14,
+        "releaseDate": "2023-10-11"
+    },
+
+    {
+        "id": 3033,
+        "slug": "guinaifen",
+        "name": "Guinaifen",
+        "gender": "female",
+        "rarity": 4,
+        "path": "nihility",
+        "combatType": "fire",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.4",
+        "orderVersion": 14,
+        "releaseDate": "2023-10-27"
+    },
+
+    {
+        "id": 3034,
+        "slug": "topaz-and-numby",
+        "name": "Topaz & Numby",
+        "gender": "female",
+        "rarity": 5,
+        "path": "the-hunt",
+        "combatType": "fire",
+        "world": "ipc",
+        "birthday": "",
+        "version": "1.4",
+        "orderVersion": 14,
+        "releaseDate": "2023-10-27"
+    },
+
+    {
+        "id": 3035,
+        "slug": "huohuo",
+        "name": "Huohuo",
+        "gender": "female",
+        "rarity": 5,
+        "path": "abundance",
+        "combatType": "wind",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.5",
+        "orderVersion": 15,
+        "releaseDate": "2023-11-15"
+    },
+
+    {
+        "id": 3036,
+        "slug": "argenti",
+        "name": "Argenti",
+        "gender": "male",
+        "rarity": 5,
+        "path": "erudition",
+        "combatType": "physical",
+        "world": "cosmic",
+        "birthday": "",
+        "version": "1.5",
+        "orderVersion": 15,
+        "releaseDate": "2023-12-06"
+    },
+
+    {
+        "id": 3037,
+        "slug": "hanya",
+        "name": "Hanya",
+        "gender": "female",
+        "rarity": 4,
+        "path": "harmony",
+        "combatType": "physical",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.5",
+        "orderVersion": 15,
+        "releaseDate": "2023-12-06"
+    },
+
+    {
+        "id": 3038,
+        "slug": "ruan-mei",
+        "name": "Ruan Mei",
+        "gender": "female",
+        "rarity": 5,
+        "path": "harmony",
+        "combatType": "ice",
+        "world": "herta-space-station",
+        "birthday": "",
+        "version": "1.6",
+        "orderVersion": 16,
+        "releaseDate": "2023-12-27"
+    },
+
+    {
+        "id": 3039,
+        "slug": "xueyi",
+        "name": "Xueyi",
+        "gender": "female",
+        "rarity": 4,
+        "path": "destruction",
+        "combatType": "quantum",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "1.6",
+        "orderVersion": 16,
+        "releaseDate": "2023-12-27"
+    },
+
+    {
+        "id": 3040,
+        "slug": "dr-ratio",
+        "name": "Dr. Ratio",
+        "gender": "male",
+        "rarity": 5,
+        "path": "the-hunt",
+        "combatType": "imaginary",
+        "world": "cosmic",
+        "birthday": "",
+        "version": "1.6",
+        "orderVersion": 16,
+        "releaseDate": "2024-01-17"
+    },
+
+    {
+        "id": 3041,
+        "slug": "black-swan",
+        "name": "Black Swan",
+        "gender": "female",
+        "rarity": 5,
+        "path": "nihility",
+        "combatType": "wind",
+        "world": "cosmic",
+        "birthday": "",
+        "version": "2.0",
+        "orderVersion": 20,
+        "releaseDate": "2024-02-06"
+    },
+
+    {
+        "id": 3042,
+        "slug": "misha",
+        "name": "Misha",
+        "gender": "male",
+        "rarity": 4,
+        "path": "destruction",
+        "combatType": "ice",
+        "world": "penacony",
+        "birthday": "",
+        "version": "2.0",
+        "orderVersion": 20,
+        "releaseDate": "2024-02-06"
+    },
+
+    {
+        "id": 3043,
+        "slug": "sparkle",
+        "name": "Sparkle",
+        "gender": "female",
+        "rarity": 5,
+        "path": "harmony",
+        "combatType": "quantum",
+        "world": "cosmic",
+        "birthday": "",
+        "version": "2.0",
+        "orderVersion": 20,
+        "releaseDate": "2024-02-29"
+    },
+
+    {
+        "id": 3044,
+        "slug": "acheron",
+        "name": "Acheron",
+        "gender": "female",
+        "rarity": 5,
+        "path": "nihility",
+        "combatType": "lightning",
+        "world": "cosmic",
+        "birthday": "",
+        "version": "2.1",
+        "orderVersion": 21,
+        "releaseDate": "2024-03-27"
+    },
+
+    {
+        "id": 3045,
+        "slug": "gallagher",
+        "name": "Gallagher",
+        "gender": "male",
+        "rarity": 4,
+        "path": "abundance",
+        "combatType": "fire",
+        "world": "penacony",
+        "birthday": "",
+        "version": "2.1",
+        "orderVersion": 21,
+        "releaseDate": "2024-03-27"
+    },
+
+    {
+        "id": 3046,
+        "slug": "aventurine",
+        "name": "Aventurine",
+        "gender": "male",
+        "rarity": 5,
+        "path": "preservation",
+        "combatType": "imaginary",
+        "world": "ipc",
+        "birthday": "",
+        "version": "2.1",
+        "orderVersion": 21,
+        "releaseDate": "2024-04-17"
+    },
+
+    {
+        "id": 3047,
+        "slug": "robin",
+        "name": "Robin",
+        "gender": "female",
+        "rarity": 5,
+        "path": "harmony",
+        "combatType": "physical",
+        "world": "penacony",
+        "birthday": "",
+        "version": "2.2",
+        "orderVersion": 22,
+        "releaseDate": "2024-05-08"
+    },
+
+    {
+        "id": 3048,
+        "slug": "boothill",
+        "name": "Boothill",
+        "gender": "male",
+        "rarity": 5,
+        "path": "the-hunt",
+        "combatType": "physical",
+        "world": "cosmic",
+        "birthday": "",
+        "version": "2.2",
+        "orderVersion": 22,
+        "releaseDate": "2024-05-29"
+    },
+
+    {
+        "id": 3049,
+        "slug": "firefly",
+        "name": "Firefly",
+        "gender": "female",
+        "rarity": 5,
+        "path": "destruction",
+        "combatType": "fire",
+        "world": "stellaron-hunters",
+        "birthday": "",
+        "version": "2.3",
+        "orderVersion": 23,
+        "releaseDate": "2024-06-19"
+    },
+
+    {
+        "id": 3050,
+        "slug": "jade",
+        "name": "Jade",
+        "gender": "female",
+        "rarity": 5,
+        "path": "erudition",
+        "combatType": "quantum",
+        "world": "ipc",
+        "birthday": "",
+        "version": "2.3",
+        "orderVersion": 23,
+        "releaseDate": "2024-07-10"
+    },
+
+    {
+        "id": 3051,
+        "slug": "march-7th-the-hunt",
+        "name": "March 7th (The Hunt)",
+        "gender": "female",
+        "rarity": 4,
+        "path": "the-hunt",
+        "combatType": "imaginary",
+        "world": "astral-express",
+        "birthday": "",
+        "version": "2.4",
+        "orderVersion": 24,
+        "releaseDate": "2024-07-31"
+    },
+
+    {
+        "id": 3052,
+        "slug": "yunli",
+        "name": "Yunli",
+        "gender": "female",
+        "rarity": 5,
+        "path": "destruction",
+        "combatType": "physical",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "2.4",
+        "orderVersion": 24,
+        "releaseDate": "2024-07-31"
+    },
+
+    {
+        "id": 3053,
+        "slug": "jiaoqiu",
+        "name": "Jiaoqiu",
+        "gender": "male",
+        "rarity": 5,
+        "path": "nihility",
+        "combatType": "fire",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "2.4",
+        "orderVersion": 24,
+        "releaseDate": "2024-08-21"
+    },
+
+    {
+        "id": 3054,
+        "slug": "feixiao",
+        "name": "Feixiao",
+        "gender": "female",
+        "rarity": 5,
+        "path": "the-hunt",
+        "combatType": "wind",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "2.5",
+        "orderVersion": 25,
+        "releaseDate": "2024-09-10"
+    },
+
+    {
+        "id": 3055,
+        "slug": "moze",
+        "name": "Moze",
+        "gender": "male",
+        "rarity": 4,
+        "path": "the-hunt",
+        "combatType": "lightning",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "2.5",
+        "orderVersion": 25,
+        "releaseDate": "2024-09-10"
+    },
+
+    {
+        "id": 3056,
+        "slug": "lingsha",
+        "name": "Lingsha",
+        "gender": "female",
+        "rarity": 5,
+        "path": "abundance",
+        "combatType": "fire",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "2.5",
+        "orderVersion": 25,
+        "releaseDate": "2024-10-02"
+    },
+
+    {
+        "id": 3057,
+        "slug": "rappa",
+        "name": "Rappa",
+        "gender": "female",
+        "rarity": 5,
+        "path": "erudition",
+        "combatType": "imaginary",
+        "world": "cosmic",
+        "birthday": "",
+        "version": "2.6",
+        "orderVersion": 26,
+        "releaseDate": "2024-10-23"
+    },
+
+    {
+        "id": 3058,
+        "slug": "sunday",
+        "name": "Sunday",
+        "gender": "male",
+        "rarity": 5,
+        "path": "harmony",
+        "combatType": "imaginary",
+        "world": "astral-express",
+        "birthday": "",
+        "version": "2.7",
+        "orderVersion": 27,
+        "releaseDate": "2024-12-04"
+    },
+
+    {
+        "id": 3059,
+        "slug": "fugue",
+        "name": "Fugue",
+        "gender": "female",
+        "rarity": 5,
+        "path": "nihility",
+        "combatType": "fire",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "2.7",
+        "orderVersion": 27,
+        "releaseDate": "2024-12-25"
+    },
+
+    {
+        "id": 3060,
+        "slug": "the-herta",
+        "name": "The Herta",
+        "gender": "female",
+        "rarity": 5,
+        "path": "erudition",
+        "combatType": "ice",
+        "world": "herta-space-station",
+        "birthday": "",
+        "version": "3.0",
+        "orderVersion": 30,
+        "releaseDate": "2025-01-15"
+    },
+
+    {
+        "id": 3061,
+        "slug": "aglaea",
+        "name": "Aglaea",
+        "gender": "female",
+        "rarity": 5,
+        "path": "remembrance",
+        "combatType": "lightning",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.0",
+        "orderVersion": 30,
+        "releaseDate": "2025-02-05"
+    },
+
+    {
+        "id": 3062,
+        "slug": "tribbie",
+        "name": "Tribbie",
+        "gender": "female",
+        "rarity": 5,
+        "path": "harmony",
+        "combatType": "quantum",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.1",
+        "orderVersion": 31,
+        "releaseDate": "2025-02-26"
+    },
+
+    {
+        "id": 3063,
+        "slug": "mydei",
+        "name": "Mydei",
+        "gender": "male",
+        "rarity": 5,
+        "path": "destruction",
+        "combatType": "imaginary",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.1",
+        "orderVersion": 31,
+        "releaseDate": "2025-03-19"
+    },
+
+    {
+        "id": 3064,
+        "slug": "castorice",
+        "name": "Castorice",
+        "gender": "female",
+        "rarity": 5,
+        "path": "remembrance",
+        "combatType": "quantum",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.2",
+        "orderVersion": 32,
+        "releaseDate": "2025-04-09"
+    },
+
+    {
+        "id": 3065,
+        "slug": "anaxa",
+        "name": "Anaxa",
+        "gender": "male",
+        "rarity": 5,
+        "path": "erudition",
+        "combatType": "wind",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.2",
+        "orderVersion": 32,
+        "releaseDate": "2025-04-30"
+    },
+
+    {
+        "id": 3066,
+        "slug": "hyacine",
+        "name": "Hyacine",
+        "gender": "female",
+        "rarity": 5,
+        "path": "remembrance",
+        "combatType": "wind",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.3",
+        "orderVersion": 33,
+        "releaseDate": "2025-05-21"
+    },
+    {
+        "id": 3067,
+        "slug": "cipher",
+        "name": "Cipher",
+        "gender": "female",
+        "rarity": 5,
+        "path": "nihility",
+        "combatType": "quantum",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.3",
+        "orderVersion": 33,
+        "releaseDate": "2025-06-11"
+    },
+    {
+        "id": 3068,
+        "slug": "phainon",
+        "name": "Phainon",
+        "gender": "male",
+        "rarity": 5,
+        "path": "destruction",
+        "combatType": "physical",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.4",
+        "orderVersion": 34,
+        "releaseDate": "2025-07-02"
+    },
+    {
+        "id": 3069,
+        "slug": "archer",
+        "name": "Archer",
+        "gender": "male",
+        "rarity": 5,
+        "path": "the-hunt",
+        "combatType": "quantum",
+        "world": "another-world",
+        "birthday": "",
+        "version": "3.4",
+        "orderVersion": 34,
+        "releaseDate": "2025-07-11"
+    },
+    {
+        "id": 3070,
+        "slug": "saber",
+        "name": "Saber",
+        "gender": "female",
+        "rarity": 5,
+        "path": "destruction",
+        "combatType": "wind",
+        "world": "another-world",
+        "birthday": "",
+        "version": "3.4",
+        "orderVersion": 34,
+        "releaseDate": "2025-07-11"
+    },
+    {
+        "id": 3071,
+        "slug": "hysilens",
+        "name": "Hysilens",
+        "gender": "female",
+        "rarity": 5,
+        "path": "nihility",
+        "combatType": "physical",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.5",
+        "orderVersion": 35,
+        "releaseDate": "2025-08-13"
+    },
+
+    {
+        "id": 3072,
+        "slug": "cerydra",
+        "name": "Cerydra",
+        "gender": "female",
+        "rarity": 5,
+        "path": "harmony",
+        "combatType": "wind",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.5",
+        "orderVersion": 35,
+        "releaseDate": "2025-09-02"
+    },
+
+    {
+        "id": 3073,
+        "slug": "evernight",
+        "name": "Evernight",
+        "gender": "female",
+        "rarity": 5,
+        "path": "remembrance",
+        "combatType": "ice",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.6",
+        "orderVersion": 36,
+        "releaseDate": "2025-09-24"
+    },
+
+    {
+        "id": 3074,
+        "slug": "dan-heng-permansor-terrae",
+        "name": "Dan Heng Permansor Terrae",
+        "gender": "male",
+        "rarity": 5,
+        "path": "preservation",
+        "combatType": "physical",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.6",
+        "orderVersion": 36,
+        "releaseDate": "2025-10-15"
+    },
+
+    {
+        "id": 3075,
+        "slug": "cyrene",
+        "name": "Cyrene",
+        "gender": "female",
+        "rarity": 5,
+        "path": "remembrance",
+        "combatType": "ice",
+        "world": "amphoreus",
+        "birthday": "",
+        "version": "3.7",
+        "orderVersion": 37,
+        "releaseDate": "2025-11-05"
+    },
+
+    {
+        "id": 3076,
+        "slug": "the-dahlia",
+        "name": "The Dahlia",
+        "gender": "female",
+        "rarity": 5,
+        "path": "nihility",
+        "combatType": "fire",
+        "world": "cosmic",
+        "birthday": "",
+        "version": "3.8",
+        "orderVersion": 38,
+        "releaseDate": "2025-12-17"
+    },
+
+    {
+        "id": 3077,
+        "slug": "yao-guang",
+        "name": "Yao Guang",
+        "gender": "female",
+        "rarity": 5,
+        "path": "elation",
+        "combatType": "physical",
+        "world": "xianzhou-alliance",
+        "birthday": "",
+        "version": "4.0",
+        "orderVersion": 40,
+        "releaseDate": "2026-02-13"
+    },
+
+    {
+        "id": 3078,
+        "slug": "sparxie",
+        "name": "Sparxie",
+        "gender": "female",
+        "rarity": 5,
+        "path": "elation",
+        "combatType": "fire",
+        "world": "planarcadia",
+        "birthday": "",
+        "version": "4.0",
+        "orderVersion": 40,
+        "releaseDate": "2026-03-03"
+    },
+
+    {
+        "id": 3079,
+        "slug": "ashveil",
+        "name": "Ashveil",
+        "gender": "male",
+        "rarity": 5,
+        "path": "the-hunt",
+        "combatType": "lightning",
+        "world": "planarcadia",
+        "birthday": "",
+        "version": "4.1",
+        "orderVersion": 41,
+        "releaseDate": "2026-03-25"
+    },
+
+    {
+        "id": 3080,
+        "slug": "silver-wolf-lv-999",
+        "name": "Silver Wolf LV.999",
+        "gender": "female",
+        "rarity": 5,
+        "path": "elation",
+        "combatType": "imaginary",
+        "world": "stellaron-hunters",
+        "birthday": "",
+        "version": "4.2",
+        "orderVersion": 42,
+        "releaseDate": "2026-04-22"
+    },
+
+    {
+        "id": 3081,
+        "slug": "evanescia",
+        "name": "Evanescia",
+        "gender": "female",
+        "rarity": 5,
+        "path": "elation",
+        "combatType": "physical",
+        "world": "planarcadia",
+        "birthday": "",
+        "version": "4.2",
+        "orderVersion": 42,
+        "releaseDate": "2026-05-13"
+    },
+
+    {
+        "id": 3082,
+        "slug": "mortenax-blade",
+        "name": "Mortenax Blade",
+        "gender": "male",
+        "rarity": 5,
+        "path": "nihility",
+        "combatType": "fire",
+        "world": "stellaron-hunters",
+        "birthday": "",
+        "version": "4.3",
+        "orderVersion": 43,
+        "releaseDate": "2026-06-01"
+    },
+
+    {
+        "id": 3083,
+        "slug": "himeko-nova",
+        "name": "Himeko • Nova",
+        "gender": "female",
+        "rarity": 5,
+        "path": "erudition",
+        "combatType": "fire",
+        "world": "astral-express",
+        "birthday": "",
+        "version": "4.4",
+        "orderVersion": 44,
+        "releaseDate": "2026-07-15"
+    },
+
+    {
+        "id": 3084,
+        "slug": "gilgamesh",
+        "name": "Gilgamesh",
+        "gender": "male",
+        "rarity": 5,
+        "path": "destruction",
+        "combatType": "lightning",
+        "world": "another-world",
+        "birthday": "",
+        "version": "4.4",
+        "orderVersion": 44,
+        "releaseDate": "2026-07-24"
+    },
+
+    {
+        "id": 3085,
+        "slug": "rin-tohsaka",
+        "name": "Rin Tohsaka",
+        "gender": "female",
+        "rarity": 5,
+        "path": "erudition",
+        "combatType": "quantum",
+        "world": "another-world",
+        "birthday": "",
+        "version": "4.4",
+        "orderVersion": 44,
+        "releaseDate": "2026-07-24"
+    },
+
+    {
+        "id": 3086,
+        "slug": "robin-summeretto",
+        "name": "Robin • Summeretto",
+        "gender": "female",
+        "rarity": 5,
+        "path": "remembrance",
+        "combatType": "wind",
+        "world": "penacony",
+        "birthday": "",
+        "version": "4.5",
+        "orderVersion": 45,
+        "releaseDate": "2026-08-26"
+    },
+
+    {
+        "id": 3087,
+        "slug": "aventurine-waveflair",
+        "name": "Aventurine • Waveflair",
+        "gender": "male",
+        "rarity": 5,
+        "path": "elation",
+        "combatType": "quantum",
+        "world": "ipc",
+        "birthday": "",
+        "version": "4.5",
+        "orderVersion": 45,
+        "releaseDate": "2026-09-12"
+    },
+
+    {
+        "id": 3088,
+        "slug": "pearl",
+        "name": "Pearl",
+        "gender": "female",
+        "rarity": 5,
+        "path": "elation",
+        "combatType": "ice",
+        "world": "ipc",
+        "birthday": "",
+        "version": "4.6",
+        "orderVersion": 46,
+        "releaseDate": "2026-09-28"
+    },
+
+    {
+        "id": 3089,
+        "slug": "aeon-aha",
+        "name": "Aeon Aha",
+        "gender": "female",
+        "rarity": 5,
+        "path": "elation",
+        "combatType": "quantum",
+        "world": "cosmic",
+        "birthday": "",
+        "version": "4.7",
+        "orderVersion": 47,
+        "releaseDate": "2026-11-11"
+    },
+
+    {
+        "id": 3090,
+        "slug": "astra-yao",
+        "name": "Astra Yao",
+        "gender": "female",
+        "rarity": 5,
+        "path": "harmony",
+        "combatType": "quantum",
+        "world": "another-world",
+        "birthday": "01-31",
+        "version": "4.8",
+        "orderVersion": 48,
+        "releaseDate": "2026-12-23"
+    },
+
+    {
+        "id": 3091,
+        "slug": "ellen",
+        "name": "Ellen",
+        "gender": "female",
+        "rarity": 5,
+        "path": "destruction",
+        "combatType": "ice",
+        "world": "another-world",
+        "birthday": "01-04",
+        "version": "4.8",
+        "orderVersion": 48,
+        "releaseDate": "2026-12-23"
+    }
+]

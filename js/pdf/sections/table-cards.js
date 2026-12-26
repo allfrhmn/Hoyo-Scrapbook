@@ -125,6 +125,34 @@ async function drawGenshinTable(doc, characters, startY) {
 }
 
 // =====================================
+// Draw HSR Table
+// =====================================
+
+async function drawHSRTable(doc, characters, startY) {
+    const margin = PDF_THEME.page.margin || 18;
+    const x = margin;
+
+    const colWidths = [10, 28, 18, 22, 14, 28, 12, 42];
+    const headers = ["No", "Name", "Combat", "Path", "Rarity", "World", "Version", "Released"];
+
+    const rows = characters.map((char, index) => {
+        const releaseDate = formatFullDate(char.releaseDate) || "Unknown";
+        return [
+            String(index + 1),
+            char.name || "-",
+            capitalize(char.combatType) || "-",
+            capitalize(char.path) || "-",
+            char.rarity ? `${char.rarity} Stars` : "-",
+            capitalize(char.world) || "-",
+            char.version || "-",
+            releaseDate
+        ];
+    });
+
+    return drawSimpleTable(doc, headers, rows, x, startY, colWidths, 13, "Honkai: Star Rail - Collected Characters");
+}
+
+// =====================================
 // Draw ZZZ Table
 // =====================================
 
@@ -132,12 +160,12 @@ async function drawZZZTable(doc, agents, startY) {
     const margin = PDF_THEME.page.margin || 18;
     const x = margin;
 
-    const colWidths = [10, 26, 20, 14, 44, 14, 42];
+    const colWidths = [10, 34, 16, 16, 60, 14, 32];
     const headers = ["No", "Name", "Attribute", "Rank", "Faction", "Version", "Released"];
 
     const rows = agents.map((agent, index) => {
         const releaseDate = formatFullDate(agent.releaseDate) || "Unknown";
-        
+
         return [
             String(index + 1),
             agent.name || "-",
@@ -177,12 +205,19 @@ async function drawPDFTables(doc) {
     }
 
     const genshinChars = characters.filter(c => c.game === "genshin");
+    const hsrChars = characters.filter(c => c.game === "hsr");
     const zzzAgents = characters.filter(c => c.game === "zzz");
 
     if (genshinChars.length > 0) {
         addPDFPage(doc);
         drawSectionTitle(doc, "Genshin Impact - Collected Characters", 18);
         await drawGenshinTable(doc, genshinChars, 18 + 10);
+    }
+
+    if (hsrChars.length > 0) {
+        addPDFPage(doc);
+        drawSectionTitle(doc, "Honkai: Star Rail - Collected Characters", 18);
+        await drawHSRTable(doc, hsrChars, 18 + 10);
     }
 
     if (zzzAgents.length > 0) {

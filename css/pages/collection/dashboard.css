@@ -22,7 +22,7 @@
 
     display: grid;
 
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
 
     gap: var(--space-xl);
 
@@ -113,27 +113,23 @@
 
 /* Different accent colors for each card */
 .dashboard-card:nth-child(1)::before {
-
     background: linear-gradient(90deg, #6aa8ff, #4a8ae0);
-
 }
 
 .dashboard-card:nth-child(2)::before {
-
-    background: linear-gradient(90deg, #ffd166, #f0a030);
-
+    background: linear-gradient(90deg, #d6b16d, #b8943f);
 }
 
 .dashboard-card:nth-child(3)::before {
-
-    background: linear-gradient(90deg, #54d8ff, #00a6ff);
-
+    background: linear-gradient(90deg, #c084fc, #9333ea);
 }
 
 .dashboard-card:nth-child(4)::before {
+    background: linear-gradient(90deg, #4fd8ff, #00a6ff);
+}
 
+.dashboard-card:nth-child(5)::before {
     background: linear-gradient(90deg, #65f0b2, #3ccf8a);
-
 }
 
 /* =====================================
@@ -182,14 +178,18 @@
 }
 
 .dashboard-card:nth-child(2) .dashboard-value {
-    color: #ffd166;
+    color: #d6b16d;
 }
 
 .dashboard-card:nth-child(3) .dashboard-value {
-    color: var(--color-accent);
+    color: #c084fc;
 }
 
 .dashboard-card:nth-child(4) .dashboard-value {
+    color: var(--color-accent);
+}
+
+.dashboard-card:nth-child(5) .dashboard-value {
     color: var(--color-success);
 }
 

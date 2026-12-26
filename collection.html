@@ -237,8 +237,8 @@
                         <p class="hero-description">
 
                             View every collected character from
-                            Genshin Impact and Zenless Zone Zero
-                            in one place.
+                            Genshin Impact, Honkai: Star Rail,
+                            and Zenless Zone Zero in one place.
 
                         </p>
 
@@ -254,6 +254,15 @@
                             >
 
                                 Browse Genshin
+
+                            </a>
+
+                            <a
+                                href="hsr.html"
+                                class="btn btn-outline"
+                            >
+
+                                Browse HSR
 
                             </a>
 
@@ -293,7 +302,8 @@
                             <span class="hero-media-subtitle">
 
                                 A personal scrapbook for collected
-                                characters across Teyvat and New Eridu.
+                                characters across Teyvat, the cosmos,
+                                and New Eridu.
 
                             </span>
 
@@ -379,6 +389,19 @@
 
                         </article>
 
+                        <!-- Honkai: Star Rail -->
+                        <article class="dashboard-card">
+
+                            <p class="dashboard-label">
+                                Honkai: Star Rail
+                            </p>
+
+                            <p class="dashboard-value" id="hsrCollection">
+                                0
+                            </p>
+
+                        </article>
+
                         <!-- Zenless Zone Zero -->
                         <article class="dashboard-card">
 
@@ -453,7 +476,7 @@
         </section>
 
         <!-- ===================================== -->
-        <!-- PDF Table Preview - BARU -->
+        <!-- PDF Table Preview -->
         <!-- ===================================== -->
 
         <section class="pdf-table-preview-section" style="padding:2rem 0;">
@@ -505,52 +528,27 @@
                     <div class="toolbar-filters">
 
                         <div class="toolbar-field">
-
-                            <label for="gameFilter" class="toolbar-label">
-                                Game
-                            </label>
-
+                            <label for="gameFilter" class="toolbar-label">Game</label>
                             <select id="gameFilter" class="toolbar-select"></select>
-
                         </div>
 
                         <div class="toolbar-field">
-
-                            <label for="elementFilter" class="toolbar-label">
-                                Element / Attribute
-                            </label>
-
+                            <label for="elementFilter" class="toolbar-label">Element / Attribute</label>
                             <select id="elementFilter" class="toolbar-select"></select>
-
                         </div>
 
                         <div class="toolbar-field">
-
-                            <label for="qualityFilter" class="toolbar-label">
-                                Quality / Rank
-                            </label>
-
+                            <label for="qualityFilter" class="toolbar-label">Quality / Rank</label>
                             <select id="qualityFilter" class="toolbar-select"></select>
-
                         </div>
 
                         <div class="toolbar-field">
-
-                            <label for="sortSelect" class="toolbar-label">
-                                Sort By
-                            </label>
-
-                            <select id="sortSelect" class="toolbar-select">
-
-                                <option value="az">Name (A → Z)</option>
-                                <option value="za">Name (Z → A)</option>
-                                <option value="quality-desc">Highest Quality / Rank</option>
-                                <option value="quality-asc">Lowest Quality / Rank</option>
-                                <option value="release-desc">Newest Release</option>
-                                <option value="release-asc">Oldest Release</option>
-
+                            <label for="genderFilter" class="toolbar-label">Gender</label>
+                            <select id="genderFilter" class="toolbar-select">
+                                <option value="">All Genders</option>
+                                <option value="female">Female</option>
+                                <option value="male">Male</option>
                             </select>
-
                         </div>
 
                     </div>
@@ -558,18 +556,20 @@
                     <!-- Sort + Presets Row -->
                     <div class="sort-presets-row">
 
-                        <!-- Sort By (pindah ke sini) -->
+                        <!-- Sort By  -->
                         <div class="toolbar-field">
                             <label for="sortSelect" class="toolbar-label">
                                 Sort By
                             </label>
                             <select id="sortSelect" class="toolbar-select">
+
                                 <option value="az">Name (A → Z)</option>
                                 <option value="za">Name (Z → A)</option>
                                 <option value="quality-desc">Highest Quality / Rank</option>
                                 <option value="quality-asc">Lowest Quality / Rank</option>
                                 <option value="release-desc">Newest Release</option>
                                 <option value="release-asc">Oldest Release</option>
+
                             </select>
                         </div>
 
@@ -720,6 +720,7 @@
     <!-- ===================================== -->
 
     <script src="js/services/genshin.js"></script>
+    <script src="js/services/hsr.js"></script>
     <script src="js/services/zzz.js"></script>
     <script src="js/services/collection-data.js"></script>
 

@@ -14,18 +14,31 @@ async function exportCollectionCSV() {
         return;
     }
 
-    // Header
-    const headers = ['Name', 'Game', 'Element/Attribute', 'Quality/Rank', 'Region/Faction', 'Release Date'];
+    const headers = ['Name', 'Game', 'Element/Attribute/CombatType', 'Quality/Rank/Rarity', 'Region/Faction/World', 'Release Date'];
 
-    // Data rows
     const rows = characters.map(char => {
-        const element = char.game === 'genshin' ? char.element : char.attribute;
-        const quality = char.game === 'genshin' ? `${char.quality} Star` : `${char.rank.toUpperCase()} Rank`;
-        const group = char.game === 'genshin' ? char.region : char.faction;
+        let element, quality, group, game;
+
+        if (char.game === 'genshin') {
+            element = char.element;
+            quality = `${char.quality} Star`;
+            group = char.region;
+            game = 'Genshin Impact';
+        } else if (char.game === 'hsr') {
+            element = char.combatType;
+            quality = `${char.rarity} Star`;
+            group = char.world;
+            game = 'Honkai: Star Rail';
+        } else {
+            element = char.attribute;
+            quality = `${char.rank.toUpperCase()} Rank`;
+            group = char.faction;
+            game = 'Zenless Zone Zero';
+        }
 
         return [
             char.name,
-            char.game === 'genshin' ? 'Genshin Impact' : 'Zenless Zone Zero',
+            game,
             capitalize(element),
             quality,
             capitalize(group),
@@ -33,13 +46,11 @@ async function exportCollectionCSV() {
         ];
     });
 
-    // Build CSV
     const csvContent = [
         headers.join(','),
         ...rows.map(row => row.join(','))
     ].join('\n');
 
-    // Download
     const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');

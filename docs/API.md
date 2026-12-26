@@ -2,10 +2,11 @@
 
 ## HoYo Scrapbook
 
-This document describes the external APIs used as references or data sources for the HoYo Scrapbook project.
+This document describes the external APIs and references used as data sources for the HoYo Scrapbook project.
 
 The project focuses on:
 - Genshin Impact
+- Honkai: Star Rail
 - Zenless Zone Zero
 
 The APIs are used only to retrieve/reference game-related character data and are not required for the core local scrapbook functionality.
@@ -23,26 +24,48 @@ https://genshin-impact.fandom.com/
 
 ### Data Used
 
-The project may reference information such as:
 - Character name
 - Element
 - Region
 - Quality (4 Stars / 5 Stars)
+- Weapon
+- Archon status
+- Birthday
 - Release version
 - Release date
 - Character artwork
 - Portrait artwork
 - Wish artwork
 
+---
+
+## 2. Honkai: Star Rail
+
+### Honkai: Star Rail Wiki
+
+The Honkai: Star Rail Wiki is used as a reference for character information and assets.
+
+**Website:**
+https://honkai-star-rail.fandom.com/
+
+### Data Used
+
+- Character name
+- Combat Type
+- Path
+- Rarity (4 Stars / 5 Stars)
+- World
+- Release version
+- Release date
+- Portrait artwork
+
 ### Notes
 
-The scrapbook stores the required character information locally in JSON files.
-
-The external wiki is therefore treated primarily as a reference/source for collecting and organizing the project data.
+Most HSR characters do not have official birthdays. The `birthday` field is left empty and displayed as "Unknown" on the detail page. Collaboration characters from outside HSR (e.g. ZZZ or Fate/stay night) use `world: "another-world"` and are shown with text only.
 
 ---
 
-## 2. Zenless Zone Zero
+## 3. Zenless Zone Zero
 
 ### Zenless Zone Zero Wiki
 
@@ -53,11 +76,12 @@ https://zenless-zone-zero.fandom.com/
 
 ### Data Used
 
-The project may reference information such as:
 - Agent name
 - Attribute
 - Faction
+- Specialty
 - Rank (S Rank / A Rank)
+- Birthday
 - Release version
 - Release date
 - Agent portrait
@@ -66,31 +90,27 @@ The project may reference information such as:
 
 ### Notes
 
-Similar to the Genshin Impact data, the required information is stored locally in JSON files.
-
-The external wiki is primarily used as a reference when preparing and maintaining the scrapbook dataset.
+Collaboration characters from Honkai: Star Rail (e.g. Robin) may appear with an empty `birthday` field and are handled the same way as HSR characters.
 
 ---
 
-## 3. Local Data
+## 4. Local Data
 
-The HoYo Scrapbook does not depend on continuously fetching character data from these websites.
+The HoYo Scrapbook does not depend on continuously fetching character data from external websites.
 
 Character information is stored locally in JSON files.
 
 Example structure:
-
 ```
 data/
 ├── genshin.json
+├── hsr.json
 └── zzz.json
 ```
 
-The local JSON files allow the scrapbook to work without requiring an external API request every time the page is opened.
-
 ---
 
-## 4. API Usage Philosophy
+## 5. API Usage Philosophy
 
 The project is designed as a personal, local scrapbook rather than a production web application.
 
@@ -104,71 +124,33 @@ Therefore:
 
 ---
 
-## 5. Data Flow
-
-The general data flow is:
-
+## 6. Data Flow
 ```
 External Wiki / Reference
-          │
-          ▼
-   Manual Data Collection
-          │
-          ▼
-      Local JSON
-          │
-          ▼
-      JavaScript
-          │
-          ▼
-      HTML / UI
-```
-
-For example:
-
-```
-Genshin Wiki
-     │
-     ▼
-genshin.json
-     │
-     ▼
-Genshin JavaScript
-     │
-     ▼
-genshin.html
-     │
-     ▼
-Character Cards
-```
-
-And for Zenless Zone Zero:
-
-```
-ZZZ Wiki
-     │
-     ▼
-zzz.json
-     │
-     ▼
-ZZZ JavaScript
-     │
-     ▼
-zzz.html
-     │
-     ▼
-Agent Cards
+│
+▼
+Manual Data Collection
+│
+▼
+Local JSON
+│
+▼
+JavaScript
+│
+▼
+HTML / UI
 ```
 
 ---
 
-## 6. Important Note
+## 7. Important Note
 
 The HoYo Scrapbook is a fan-made personal project.
 
 The project is not affiliated with or officially endorsed by:
 - HoYoverse
 - Genshin Impact
+- Honkai: Star Rail
 - Zenless Zone Zero
 
 All game-related names, characters, artwork, and trademarks belong to their respective owners.

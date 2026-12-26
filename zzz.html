@@ -393,115 +393,6 @@
                     class="birthday-calendar"
                 >
 
-                    <!-- ===================================== -->
-                    <!-- Header -->
-                    <!-- ===================================== -->
-
-                    <div class="birthday-calendar-header">
-
-                        <div class="birthday-calendar-heading">
-
-                            <p class="birthday-calendar-eyebrow">
-
-                                Agent Birthdays
-
-                            </p>
-
-                            <h2 class="birthday-calendar-title">
-
-                                Birthday Calendar
-
-                            </h2>
-
-                            <p class="birthday-calendar-description">
-
-                                Browse agent birthdays throughout the year.
-
-                            </p>
-
-                        </div>
-
-                        <!-- ===================================== -->
-                        <!-- Navigation -->
-                        <!-- ===================================== -->
-
-                        <div class="birthday-calendar-navigation">
-
-                            <button
-                                type="button"
-                                id="birthdayPrevious"
-                                class="birthday-calendar-button"
-                                aria-label="Previous month"
-                            >
-
-                                ◀
-
-                            </button>
-
-                            <button
-                                type="button"
-                                id="birthdayToday"
-                                class="birthday-calendar-today"
-                            >
-
-                                Today
-
-                            </button>
-
-                            <button
-                                type="button"
-                                id="birthdayNext"
-                                class="birthday-calendar-button"
-                                aria-label="Next month"
-                            >
-
-                                ▶
-
-                            </button>
-
-                        </div>
-
-                    </div>
-
-                    <!-- ===================================== -->
-                    <!-- Calendar -->
-                    <!-- ===================================== -->
-
-                    <div class="birthday-calendar-month">
-
-                        <!-- Month Heading -->
-
-                        <div class="birthday-calendar-month-heading">
-
-                            <h3
-                                id="birthdayMonthTitle"
-                                class="birthday-calendar-month-title"
-                            >
-
-                            </h3>
-
-                        </div>
-
-                        <!-- Weekdays -->
-
-                        <div
-                            id="birthdayWeekdays"
-                            class="birthday-calendar-weekdays"
-                        >
-
-                        </div>
-
-                        <!-- Days -->
-
-                        <div
-                            id="birthdayDays"
-                            class="birthday-calendar-days"
-                        >
-
-                        </div>
-
-                    </div>
-
                 </div>
 
             </div>
@@ -586,7 +477,7 @@
                     </div>
 
                     <!-- ===================================== -->
-                    <!-- Filters (3 Kolom) -->
+                    <!-- Filters -->
                     <!-- ===================================== -->
 
                     <div class="toolbar-controls">
@@ -659,15 +550,35 @@
 
                             </div>
 
+                            <div class="toolbar-field">
+
+                                <label
+                                    for="genderFilter"
+                                    class="toolbar-label"
+                                >
+                                    Gender
+                                </label>
+
+                                <select
+                                    id="genderFilter"
+                                    class="toolbar-select"
+                                >
+                                    <option value="">All Genders</option>
+                                    <option value="female">Female</option>
+                                    <option value="male">Male</option>
+                                </select>
+
+                            </div>
+
                         </div>
 
                     </div>
 
                     <!-- ===================================== -->
-                    <!-- Sort + Presets (1 Baris) -->
+                    <!-- Sort + Presets -->
                     <!-- ===================================== -->
 
-                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:0.5rem;">
+                    <div class="sort-presets-row">
 
                         <!-- Sort -->
                         <div class="toolbar-field">

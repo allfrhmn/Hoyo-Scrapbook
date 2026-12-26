@@ -404,23 +404,47 @@
 
     }
 
+    .hamburger {
+
+        display: flex;
+
+    }
+
     .navbar-navigation {
 
-        justify-content: center;
+        display: none;
 
-        flex-wrap: wrap;
+        flex-direction: column;
 
-        gap: .25rem;
+        justify-content: flex-start;
+
+        align-items: stretch;
+
+        gap: 0.25rem;
 
         order: 3;
+
+        width: 100%;
+
+        padding-top: 0.75rem;
+
+        border-top: 1px solid var(--border-color);
+
+    }
+
+    .navbar-navigation.is-open {
+
+        display: flex;
 
     }
 
     .navbar-item {
 
-        padding: .4rem .8rem;
+        padding: .5rem .8rem;
 
         font-size: .85rem;
+
+        justify-content: flex-start;
 
     }
 
@@ -434,7 +458,7 @@
 
     .navbar-brand {
 
-        justify-content: center;
+        justify-content: space-between;
 
     }
 

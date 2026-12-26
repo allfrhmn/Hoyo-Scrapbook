@@ -9,8 +9,9 @@
 const SHORTCUTS = {
     '1': 'index.html',
     '2': 'genshin.html',
-    '3': 'zzz.html',
-    '4': 'collection.html'
+    '3': 'hsr.html',
+    '4': 'zzz.html',
+    '5': 'collection.html'
 };
 
 // =====================================
@@ -71,8 +72,9 @@ function showShortcutsHelp() {
     console.log('📖 Keyboard Shortcuts:');
     console.log('  Ctrl+1 → Home');
     console.log('  Ctrl+2 → Genshin Impact');
-    console.log('  Ctrl+3 → Zenless Zone Zero');
-    console.log('  Ctrl+4 → Collection');
+    console.log('  Ctrl+3 → Honkai: Star Rail');
+    console.log('  Ctrl+4 → Zenless Zone Zero');
+    console.log('  Ctrl+5 → Collection');
     console.log('  / → Focus Search');
     console.log('  Esc → Close menu');
 }
@@ -88,8 +90,9 @@ document.addEventListener('DOMContentLoaded', () => {
     console.log('%c🎮 Keyboard Shortcuts Active!', 'font-size:14px;font-weight:bold;');
     console.log('  Ctrl+1 → Home');
     console.log('  Ctrl+2 → Genshin Impact');
-    console.log('  Ctrl+3 → Zenless Zone Zero');
-    console.log('  Ctrl+4 → Collection');
+    console.log('  Ctrl+3 → Honkai: Star Rail');
+    console.log('  Ctrl+4 → Zenless Zone Zero');
+    console.log('  Ctrl+5 → Collection');
     console.log('  / → Focus Search');
     console.log('  Esc → Close menu');
 });

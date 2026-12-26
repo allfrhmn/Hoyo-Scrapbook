@@ -18,7 +18,7 @@
 
     display: grid;
 
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(3, 1fr);
 
     gap: 2rem;
 
@@ -166,7 +166,7 @@
    Genshin Card Special
 ===================================== */
 
-.game-grid .card:first-child:hover {
+.game-grid .card:nth-child(1):hover {
 
     border-color: rgba(214, 177, 109, 0.30);
 
@@ -175,10 +175,22 @@
 }
 
 /* =====================================
+   HSR Card Special
+===================================== */
+
+.game-grid .card:nth-child(2):hover {
+
+    border-color: rgba(192, 132, 252, 0.30);
+
+    box-shadow: var(--hsr-glow);
+
+}
+
+/* =====================================
    ZZZ Card Special
 ===================================== */
 
-.game-grid .card:last-child:hover {
+.game-grid .card:nth-child(3):hover {
 
     border-color: rgba(79, 216, 255, 0.30);
 
@@ -189,6 +201,18 @@
 /* =====================================
    Responsive
 ===================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .game-grid {
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 1.75rem;
+
+    }
+
+}
 
 @media screen and (max-width: 768px) {
 

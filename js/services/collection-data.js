@@ -4,8 +4,9 @@
 
 async function getCollectionData() {
 
-    const [genshinCharacters, zzzAgents] = await Promise.all([
+    const [genshinCharacters, hsrCharacters, zzzAgents] = await Promise.all([
         getGenshinCharacters(),
+        getHSRCharacters(),
         getZZZAgents()
     ]);
 
@@ -16,6 +17,13 @@ async function getCollectionData() {
             filterElement: character.element,
             filterQuality: character.quality,
             group: character.region
+        })),
+        ...hsrCharacters.map(character => ({
+            ...character,
+            game: "hsr",
+            filterElement: character.combatType,
+            filterQuality: character.rarity,
+            group: character.world
         })),
         ...zzzAgents.map(agent => ({
             ...agent,
@@ -36,7 +44,7 @@ async function getCollectedCharacters() {
 
     const collection = getCollection();
 
-    console.log("📦 Collection dari localStorage:", collection);
+    console.log("📦 Collection from localStorage:", collection);
 
     const characters = await getCollectionData();
 
@@ -55,9 +63,9 @@ async function getCollectedCharacters() {
 
     );
 
-    console.log("✅ Karakter terkoleksi:", collected.length);
+    console.log("✅ Collected characters:", collected.length);
 
-    // Log detail karakter terkoleksi
+    // Collected character detail log
     collected.forEach((c, i) => {
         console.log(`   ${i + 1}. ${c.name} (${c.game}) - ${c.slug}`);
     });

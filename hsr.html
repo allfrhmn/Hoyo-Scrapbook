@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <!-- ===================================== -->
+    <!-- Meta -->
+    <!-- ===================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Personal HoYoverse Character Scrapbook"
+    >
+
+    <title>
+
+        Honkai: Star Rail | Hoyo Scrapbook
+
+    </title>
+
+    <!-- ===================================== -->
+    <!-- Favicon -->
+    <!-- ===================================== -->
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%236aa8ff'/><text x='50' y='68' font-family='Arial, sans-serif' font-size='48' font-weight='bold' fill='white' text-anchor='middle'>HS</text><circle cx='22' cy='22' r='4' fill='white' opacity='0.4'/><circle cx='78' cy='22' r='4' fill='white' opacity='0.4'/><circle cx='22' cy='78' r='4' fill='white' opacity='0.4'/><circle cx='78' cy='78' r='4' fill='white' opacity='0.4'/></svg>">
+
+    <!-- ===================================== -->
+    <!-- Google Fonts -->
+    <!-- ===================================== -->
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- ===================================== -->
+    <!-- Base -->
+    <!-- ===================================== -->
+
+    <link 
+        rel="stylesheet" 
+        href="css/base/reset.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/base/variables.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/base/variables-hsr.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/base/typography.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/base/global.css"
+    >
+
+    <!-- ===================================== -->
+    <!-- Components -->
+    <!-- ===================================== -->
+    
+    <link 
+        rel="stylesheet" 
+        href="css/components/navbar.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/button.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/pagination.css"
+    >
+    
+    <link 
+        rel="stylesheet" 
+        href="css/components/footer.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/toast.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/skeleton.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/scroll-top.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/ripple.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/modal.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/search-history.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/components/filter-presets.css"
+    >
+    
+    <!-- ===================================== -->
+    <!-- Pages -->
+    <!-- ===================================== -->
+    
+    <link
+        rel="stylesheet"
+        href="css/pages/hsr/hero.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/pages/hsr/summary.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/pages/hsr/toolbar.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/pages/hsr/card.css"
+    >
+
+    <link 
+        rel="stylesheet" 
+        href="css/pages/hsr/grid.css"
+    >
+
+</head>
+
+<body>
+
+    <!-- ===================================== -->
+    <!-- Header -->
+    <!-- ===================================== -->
+
+    <header
+        class="site-header"
+    >
+
+        <nav
+            class="navbar"
+            id="navbar"
+        >
+
+        </nav>
+
+    </header>
+
+    <!-- ===================================== -->
+    <!-- Main -->
+    <!-- ===================================== -->
+
+    <main
+        class="site-main"
+    >
+
+        <!-- ===================================== -->
+        <!-- Hero -->
+        <!-- ===================================== -->
+
+        <section
+            id="hero"
+            class="hero-section"
+        >
+
+            <div class="container">
+
+                <div class="hero-content">
+
+                    <!-- ===================================== -->
+                    <!-- Hero Text -->
+                    <!-- ===================================== -->
+
+                    <div class="hero-text">
+
+                        <p class="hero-eyebrow">
+                            Characters Archive
+                        </p>
+
+                        <h1 class="hero-title">
+                            Honkai: Star Rail
+                        </h1>
+
+                        <p class="hero-description">
+                            Browse every collected character from the Astral Express and beyond.
+                        </p>
+
+                        <div class="hero-actions">
+
+                            <a
+                                href="#toolbar"
+                                class="btn btn-primary"
+                            >
+                                Browse Characters
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                    <!-- ===================================== -->
+                    <!-- Hero Media -->
+                    <!-- ===================================== -->
+
+                    <div class="hero-media">
+
+                        <div class="hero-media-card">
+
+                            <span class="hero-media-label">
+                                Astral Archive
+                            </span>
+
+                            <span class="hero-media-title">
+                                Character Collection
+                            </span>
+
+                            <span class="hero-media-subtitle">
+                                An ongoing scrapbook of collected characters across the cosmos.
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- Summary -->
+        <!-- ===================================== -->
+
+        <section
+            id="summary"
+            class="summary-section"
+        >
+
+            <div class="container">
+
+                <!-- ===================================== -->
+                <!-- Summary Header -->
+                <!-- ===================================== -->
+
+                <div class="summary-header">
+
+                    <p class="summary-eyebrow">
+                        Collection Overview
+                    </p>
+
+                    <h2 class="summary-title">
+                        Honkai: Star Rail Collection
+                    </h2>
+
+                    <p class="summary-description">
+                        A quick overview of the characters currently available in the archive.
+                    </p>
+
+                </div>
+
+                <!-- ===================================== -->
+                <!-- Summary Grid -->
+                <!-- ===================================== -->
+
+                <div class="summary-grid">
+
+                    <article class="summary-card">
+                        
+                        <span class="summary-icon">
+                            ◈
+                        </span>
+
+                        <h3 id="totalCharacters" class="summary-value">
+                            0
+                        </h3>
+
+                        <p class="summary-label">
+                            Total Characters
+                        </p>
+
+                    </article>
+
+                    <article class="summary-card">
+
+                        <span class="summary-icon">
+                            5★
+                        </span>
+
+                        <h3 id="fiveStarCharacters" class="summary-value">
+                            0
+                        </h3>
+
+                        <p class="summary-label">
+                            5 Star Characters
+                        </p>
+
+                    </article>
+
+                    <article class="summary-card">
+                        
+                        <span class="summary-icon">
+                            4★
+                        </span>
+
+                        <h3 id="fourStarCharacters" class="summary-value">
+                            0
+                        </h3>
+
+                        <p class="summary-label">
+                            4 Star Characters
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- Toolbar -->
+        <!-- ===================================== -->
+
+        <section
+            id="toolbar"
+            class="toolbar-section"
+        >
+
+            <div class="container">
+
+                <!-- ===================================== -->
+                <!-- Toolbar Header -->
+                <!-- ===================================== -->
+
+                <div class="toolbar-header">
+
+                    <p class="toolbar-eyebrow">
+                        Character Explorer
+                    </p>
+
+                    <h2 class="toolbar-title">
+                        Browse Characters
+                    </h2>
+
+                    <p class="toolbar-description">
+                        Search, filter, and sort every playable character from Honkai: Star Rail.
+                    </p>
+
+                </div>
+
+                <!-- ===================================== -->
+                <!-- Toolbar Card -->
+                <!-- ===================================== -->
+
+                <div class="toolbar-card">
+
+                    <!-- ===================================== -->
+                    <!-- Search -->
+                    <!-- ===================================== -->
+
+                    <div class="toolbar-search">
+
+                        <label for="searchInput" class="toolbar-label">
+                            Search Character
+                        </label>
+
+                        <div class="toolbar-search-field">
+
+                            <span class="toolbar-search-icon" aria-hidden="true">
+                                ⌕
+                            </span>
+
+                            <input id="searchInput" class="toolbar-input" type="search" placeholder="Search character..." autocomplete="off">
+
+                        </div>
+
+                        <!-- Search History -->
+                        <div id="searchHistory"></div>
+
+                    </div>
+
+                    <!-- ===================================== -->
+                    <!-- Filters -->
+                    <!-- ===================================== -->
+
+                    <div class="toolbar-controls">
+
+                        <div class="toolbar-filters">
+
+                            <div class="toolbar-field">
+
+                                <label for="combatTypeFilter" class="toolbar-label">
+                                    Combat Type
+                                </label>
+
+                                <select id="combatTypeFilter" class="toolbar-select">
+                                    <option value="">All Combat Types</option>
+                                </select>
+
+                            </div>
+
+                            <div class="toolbar-field">
+
+                                <label for="pathFilter" class="toolbar-label">
+                                    Path
+                                </label>
+
+                                <select id="pathFilter" class="toolbar-select">
+                                    <option value="">All Paths</option>
+                                </select>
+
+                            </div>
+
+                            <div class="toolbar-field">
+
+                                <label for="rarityFilter" class="toolbar-label">
+                                    Rarity
+                                </label>
+
+                                <select id="rarityFilter" class="toolbar-select">
+                                    <option value="">All Rarities</option>
+                                </select>
+
+                            </div>
+
+                            <div class="toolbar-field">
+
+                                <label for="genderFilter" class="toolbar-label">
+                                    Gender
+                                </label>
+
+                                <select id="genderFilter" class="toolbar-select">
+                                    <option value="">All Genders</option>
+                                    <option value="female">Female</option>
+                                    <option value="male">Male</option>
+                                </select>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- ===================================== -->
+                    <!-- Sort + Presets -->
+                    <!-- ===================================== -->
+
+                    <div class="sort-presets-row">
+
+                        <!-- Sort -->
+                        <div class="toolbar-field">
+
+                            <label for="sortSelect" class="toolbar-label">
+                                Sort By
+                            </label>
+
+                            <select id="sortSelect" class="toolbar-select">
+
+                                <option value="az">Name (A → Z)</option>
+                                <option value="za">Name (Z → A)</option>
+                                <option value="rarity-desc">Highest Rarity</option>
+                                <option value="rarity-asc">Lowest Rarity</option>
+                                <option value="release-desc">Newest Release</option>
+                                <option value="release-asc">Oldest Release</option>
+
+                            </select>
+
+                        </div>
+
+                        <!-- Presets -->
+                        <div class="presets-container" id="presetsContainer">
+
+                            <div class="presets-header">
+
+                                <span class="presets-title">💾 Saved Presets</span>
+
+                                <div class="presets-save-area">
+
+                                    <input type="text" id="presetNameInput" placeholder="Preset name..." maxlength="30">
+
+                                    <button class="btn btn-secondary" id="savePresetBtn">Save</button>
+
+                                </div>
+
+                            </div>
+
+                            <div id="presetsList"></div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- ===================================== -->
+                    <!-- Actions -->
+                    <!-- ===================================== -->
+
+                    <div class="toolbar-actions" style="margin-top:0.75rem;">
+
+                        <button id="resetButton" class="btn btn-secondary toolbar-reset" type="button">
+                            Reset Filters
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ===================================== -->
+        <!-- Grid -->
+        <!-- ===================================== -->
+
+        <section
+            id="grid"
+            class="grid-section"
+        >
+
+            <div class="container">
+
+                <!-- ===================================== -->
+                <!-- Grid Header -->
+                <!-- ===================================== -->
+
+                <div class="grid-header">
+
+                    <p class="grid-eyebrow">
+                        Character Archive
+                    </p>
+
+                    <h2 class="grid-title">
+                        Collected Characters
+                    </h2>
+
+                    <p class="grid-description">
+                        Browse the complete collection of playable characters from Honkai: Star Rail.
+                    </p>
+
+                </div>
+
+                <!-- ===================================== -->
+                <!-- Character Grid -->
+                <!-- ===================================== -->
+
+                <div id="characterGrid" class="character-grid">
+
+                    <!-- Empty State -->
+                    <div class="grid-empty">
+
+                        <span class="grid-empty-icon" aria-hidden="true">
+                            🎴
+                        </span>
+
+                        <h3 class="grid-empty-title">
+                            Character Grid
+                        </h3>
+
+                        <p class="grid-empty-description">
+                            Character cards will appear here once the collection is loaded.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =====================================
+            Pagination
+        ===================================== -->
+
+        <section class="pagination-wrapper">
+
+            <button id="previousPage" class="pagination-button">
+                ◀
+            </button>
+
+            <div id="paginationNumbers" class="pagination-numbers"></div>
+
+            <button id="nextPage" class="pagination-button">
+                ▶
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- ===================================== -->
+    <!-- Footer -->
+    <!-- ===================================== -->
+
+    <footer class="site-footer" id="footer">
+
+        <div class="footer-container"></div>
+
+    </footer>
+
+    <!-- ===================================== -->
+    <!-- Config & Theme -->
+    <!-- ===================================== -->
+
+    <script src="js/config/config.js"></script>
+    <script src="js/storage/theme.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Utils -->
+    <!-- ===================================== -->
+
+    <script src="js/utils/helper.js"></script>
+    <script src="js/utils/formatter.js"></script>
+    <script src="js/utils/validator.js"></script>
+    <script src="js/utils/animations.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Services -->
+    <!-- ===================================== -->
+
+    <script src="js/services/hsr.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Storage -->
+    <!-- ===================================== -->
+
+    <script src="js/storage/collection.js"></script>
+    <script src="js/storage/progress.js"></script>
+    <script src="js/storage/statistics.js"></script>
+    <script src="js/storage/search-history.js"></script>
+    <script src="js/storage/filter-presets.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Filters -->
+    <!-- ===================================== -->
+
+    <script src="js/filters/search.js"></script>
+    <script src="js/filters/filter.js"></script>
+    <script src="js/filters/sort.js"></script>
+    <script src="js/filters/pipeline.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Components -->
+    <!-- ===================================== -->
+
+    <script src="js/components/navbar.js"></script>
+    <script src="js/components/pagination.js"></script>
+    <script src="js/components/footer.js"></script>
+    <script src="js/components/toast.js"></script>
+    <script src="js/components/scroll-top.js"></script>
+    <script src="js/components/ripple.js"></script>
+    <script src="js/components/shortcuts.js"></script>
+    <script src="js/components/modal.js"></script>
+    <script src="js/components/skeleton.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Pages -->
+    <!-- ===================================== -->
+
+    <script src="js/pages/hsr.js"></script>
+
+    <!-- ===================================== -->
+    <!-- Service Worker -->
+    <!-- ===================================== -->
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js')
+                .then(() => console.log('✅ Service Worker registered'))
+                .catch((err) => console.warn('⚠️ Service Worker registration failed:', err));
+        }
+    </script>
+
+</body>
+
+</html>

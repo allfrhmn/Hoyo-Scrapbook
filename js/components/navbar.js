@@ -27,6 +27,11 @@
         },
 
         {
+            name: "HSR",
+            href: "hsr.html"
+        },
+
+        {
             name: "ZZZ",
             href: "zzz.html"
         },

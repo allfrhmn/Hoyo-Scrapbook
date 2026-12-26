@@ -190,6 +190,8 @@
         var(--color-secondary) 100%
     );
 
+    background-size: 200% 200%;
+
     -webkit-background-clip: text;
 
     -webkit-text-fill-color: transparent;

@@ -92,6 +92,19 @@ async function loadCharacter() {
                 ...character,
                 game: "genshin"
             };
+        
+        } else if (pageState.game === "hsr") {
+            const characters = await getHSRCharacters();
+            const character = characters.find(c => c.slug === pageState.slug);
+
+            if (!character) {
+                throw new Error("Character not found");
+            }
+
+            pageState.character = {
+                ...character,
+                game: "hsr"
+            };
 
         } else if (pageState.game === "zzz") {
             const agents = await getZZZAgents();
@@ -190,12 +203,18 @@ function renderHero() {
         return;
     }
 
-    hero.eyebrow.textContent = pageState.game === "genshin" ? "Genshin Impact" : "Zenless Zone Zero";
+    hero.eyebrow.textContent = pageState.game === "genshin"
+        ? "Genshin Impact"
+        : pageState.game === "hsr"
+            ? "Honkai: Star Rail"
+            : "Zenless Zone Zero";
     hero.title.textContent = character.name;
     hero.description.textContent = `Version ${character.version}`;
 
     if (character.game === "genshin") {
         hero.portrait.src = `assets/genshin/characters/portraits/${character.slug}.webp`;
+    } else if (character.game === "hsr") {
+        hero.portrait.src = `assets/hsr/characters/portraits/${character.slug}.webp`;
     } else {
         hero.portrait.src = `assets/zzz/agents/portraits/${character.slug}.webp`;
     }
@@ -204,7 +223,11 @@ function renderHero() {
 
     document.title = `${character.name} | Hoyo Scrapbook`;
 
-    hero.backButton.href = character.game === "genshin" ? "genshin.html" : "zzz.html";
+    hero.backButton.href = character.game === "genshin"
+        ? "genshin.html"
+        : character.game === "hsr"
+            ? "hsr.html"
+            : "zzz.html";
 }
 
 // =====================================
@@ -227,6 +250,17 @@ function renderGallery() {
             {
                 title: "Full Wish",
                 path: `assets/genshin/characters/wishes/${character.slug}.webp`
+            }
+        ];
+    } else if (character.game === "hsr") {
+        images = [
+            {
+                title: "Portrait",
+                path: `assets/hsr/characters/portraits/${character.slug}.webp`
+            },
+            {
+                title: "Splash",
+                path: `assets/hsr/characters/splashes/${character.slug}.webp`
             }
         ];
     } else {
@@ -300,6 +334,45 @@ function renderInformation() {
                 label: "Release Date",
                 type: "text",
                 value: formatDate(character.releaseDate)
+            }
+        ];
+    } else if (character.game === "hsr") {
+        informationItems = [
+            { 
+                label: "Birthday", 
+                type: "text", 
+                value: formatBirthday(character.birthday) 
+            },
+            { 
+                label: "Gender", 
+                type: "text", 
+                value: capitalize(character.gender) 
+            },
+            { 
+                label: "Combat Type", 
+                type: "icon", 
+                icon: `assets/hsr/combat-types/${character.combatType}.webp`, 
+                value: capitalize(character.combatType) 
+            },
+            { 
+                label: "Path", 
+                type: "text",
+                value: capitalize(character.path) 
+            },
+            { 
+                label: "Rarity", 
+                type: "image", 
+                image: `assets/hsr/rarities/${character.rarity}.webp` 
+            },
+            { 
+                label: "World", 
+                type: "text", 
+                value: capitalize(character.world) 
+            },
+            { 
+                label: "Release Date", 
+                type: "text", 
+                value: formatDate(character.releaseDate) 
             }
         ];
     } else {
@@ -395,6 +468,40 @@ function renderStatistics() {
                 value: formatDate(character.releaseDate)
             }
         ];
+    } else if (character.game === "hsr") {
+        statisticsItems = [
+            { 
+                label: "Rarity", 
+                type: "image", 
+                image: `assets/hsr/rarities/${character.rarity}.webp` 
+            },
+            { 
+                label: "Combat Type", 
+                type: "icon", 
+                icon: `assets/hsr/combat-types/${character.combatType}.webp`, 
+                value: capitalize(character.combatType) 
+            },
+            { 
+                label: "Path", 
+                type: "text",
+                value: capitalize(character.path) 
+            },
+            { 
+                label: "World", 
+                type: "text", 
+                value: capitalize(character.world) 
+            },
+            { 
+                label: "Version", 
+                type: "text", 
+                value: character.version 
+            },
+            { 
+                label: "Released", 
+                type: "text", 
+                value: formatDate(character.releaseDate) 
+            }
+        ];
     } else {
         statisticsItems = [
             {
@@ -462,7 +569,7 @@ async function initializePage() {
     loadParameter();
 
     // =====================================
-    // Skeleton (dari components/skeleton.js)
+    // Skeleton (from components/skeleton.js)
     // =====================================
 
     if (gallery.galleryList) {

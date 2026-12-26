@@ -7,7 +7,9 @@ const toolbarState = {
     element: "",
     region: "",
     quality: "",
-    sort: "asc"
+    gender: "",
+    sort: "asc",
+    archonOnly: false
 };
 
 // =====================================
@@ -22,8 +24,10 @@ function cacheToolbar() {
         elementFilter: document.getElementById("elementFilter"),
         regionFilter: document.getElementById("regionFilter"),
         qualityFilter: document.getElementById("qualityFilter"),
+        genderFilter: document.getElementById("genderFilter"),
         sortSelect: document.getElementById("sortSelect"),
-        resetButton: document.getElementById("resetButton")
+        resetButton: document.getElementById("resetButton"),
+        archonOnly: document.getElementById("archonOnly")
     };
 }
 
@@ -52,7 +56,6 @@ function cacheGrid() {
         characterGrid: document.getElementById("characterGrid")
     };
 }
-
 
 // =====================================
 // Populate Select
@@ -203,7 +206,9 @@ function updateToolbarState() {
     toolbarState.element = toolbar.elementFilter.value;
     toolbarState.region = toolbar.regionFilter.value;
     toolbarState.quality = toolbar.qualityFilter.value;
+    toolbarState.gender = toolbar.genderFilter?.value || "";
     toolbarState.sort = toolbar.sortSelect.value;
+    toolbarState.archonOnly = toolbar.archonOnly?.checked || false;
 }
 
 // =====================================
@@ -218,6 +223,8 @@ function createSortConfig() {
         case "quality-asc": return { field: "quality", direction: "asc" };
         case "release-desc": return { field: "orderVersion", direction: "desc" };
         case "release-asc": return { field: "orderVersion", direction: "asc" };
+        case "archon-desc": return { field: "archon", direction: "desc" };
+        case "archon-asc": return { field: "archon", direction: "asc" };
         default: return { field: "name", direction: "asc" };
     }
 }
@@ -233,7 +240,9 @@ function processCharacters() {
         filters: {
             element: toolbarState.element,
             region: toolbarState.region,
-            quality: toolbarState.quality
+            quality: toolbarState.quality,
+            gender: toolbarState.gender,
+            archon: toolbarState.archonOnly ? "true" : ""
         },
         sort: createSortConfig()
     });
@@ -266,7 +275,9 @@ function resetToolbar() {
     toolbar.elementFilter.value = "";
     toolbar.regionFilter.value = "";
     toolbar.qualityFilter.value = "";
+    if (toolbar.genderFilter) toolbar.genderFilter.value = "";
     toolbar.sortSelect.value = "az";
+    if (toolbar.archonOnly) toolbar.archonOnly.checked = false;
 
     updateToolbarState();
     resetPagination();
@@ -329,8 +340,13 @@ function registerToolbarEvents() {
     toolbar.elementFilter.addEventListener("change", applyToolbar);
     toolbar.regionFilter.addEventListener("change", applyToolbar);
     toolbar.qualityFilter.addEventListener("change", applyToolbar);
+    if (toolbar.genderFilter) toolbar.genderFilter.addEventListener("change", applyToolbar);
     toolbar.sortSelect.addEventListener("change", applyToolbar);
     toolbar.resetButton.addEventListener("click", resetToolbar);
+
+    if (toolbar.archonOnly) {
+        toolbar.archonOnly.addEventListener("change", applyToolbar);
+    }
 }
 
 // =====================================

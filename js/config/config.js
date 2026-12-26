@@ -18,6 +18,8 @@ const DATA = {
 
     genshin: "data/genshin.json",
 
+    hsr: "data/hsr.json",
+
     zzz: "data/zzz.json"
 
 };

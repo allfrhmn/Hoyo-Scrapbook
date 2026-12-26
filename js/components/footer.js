@@ -39,7 +39,8 @@ function renderFooter() {
             <p class="footer-description">
 
                 A personal scrapbook for collecting
-                characters from Genshin Impact and
+                characters from Genshin Impact,
+                Honkai: Star Rail, and
                 Zenless Zone Zero.
 
             </p>
@@ -70,6 +71,13 @@ function renderFooter() {
                 </a>
 
                 <a
+                    href="hsr.html"
+                    class="footer-link"
+                >
+                    Honkai: Star Rail
+                </a>
+
+                <a
                     href="zzz.html"
                     class="footer-link"
                 >
@@ -97,6 +105,13 @@ function renderFooter() {
                     class="footer-link"
                 >
                     Genshin
+                </a>
+
+                <a
+                    href="hsr.html"
+                    class="footer-link"
+                >
+                    HSR
                 </a>
 
                 <a

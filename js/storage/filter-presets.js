@@ -44,9 +44,6 @@ function saveFilterPreset(name, filters, containerId = 'presetsList', onLoad = n
     localStorage.setItem(PRESETS_KEY, JSON.stringify(presets));
     toastSuccess(`Preset "${name}" saved! 💾`);
 
-    // =====================================
-    // Re Render Without Refresh
-    // =====================================
     if (containerId && typeof renderFilterPresets === 'function') {
         renderFilterPresets(containerId, onLoad);
     }
@@ -83,9 +80,6 @@ function deleteFilterPreset(id, containerId = 'presetsList', onLoad = null) {
     localStorage.setItem(PRESETS_KEY, JSON.stringify(presets));
     toastSuccess(`Preset "${preset.name}" deleted!`);
 
-    // =====================================
-    // Re Render Without Refresh
-    // =====================================
     if (containerId && typeof renderFilterPresets === 'function') {
         renderFilterPresets(containerId, onLoad);
     }
@@ -128,7 +122,6 @@ function renderFilterPresets(containerId, onLoad) {
         </div>
     `;
 
-    // Event listeners
     container.querySelectorAll('.preset-load').forEach(btn => {
         btn.addEventListener('click', () => {
             const id = parseInt(btn.dataset.id);
@@ -144,7 +137,7 @@ function renderFilterPresets(containerId, onLoad) {
             e.stopPropagation();
             const id = parseInt(btn.dataset.id);
             const preset = getFilterPresets().find(p => p.id === id);
-            
+
             const confirmed = await showConfirm({
                 title: `Delete Preset?`,
                 message: `Are you sure you want to delete "${preset?.name}"? This action cannot be undone.`,
@@ -172,21 +165,28 @@ function getCurrentFilters(page) {
         filters.element = document.getElementById('elementFilter')?.value || '';
         filters.region = document.getElementById('regionFilter')?.value || '';
         filters.quality = document.getElementById('qualityFilter')?.value || '';
+        filters.gender = document.getElementById('genderFilter')?.value || '';
+        filters.keyword = document.getElementById('searchInput')?.value || '';
+        filters.sort = document.getElementById('sortSelect')?.value || 'az';
+    } else if (page === 'hsr') {
+        filters.combatType = document.getElementById('combatTypeFilter')?.value || '';
+        filters.path = document.getElementById('pathFilter')?.value || '';
+        filters.rarity = document.getElementById('rarityFilter')?.value || '';
+        filters.gender = document.getElementById('genderFilter')?.value || '';
         filters.keyword = document.getElementById('searchInput')?.value || '';
         filters.sort = document.getElementById('sortSelect')?.value || 'az';
     } else if (page === 'zzz') {
         filters.attribute = document.getElementById('attributeFilter')?.value || '';
         filters.faction = document.getElementById('factionFilter')?.value || '';
         filters.rank = document.getElementById('rankFilter')?.value || '';
+        filters.gender = document.getElementById('genderFilter')?.value || '';
         filters.keyword = document.getElementById('searchInput')?.value || '';
         filters.sort = document.getElementById('sortSelect')?.value || 'az';
     } else if (page === 'collection') {
-        // =====================================
-        // Collection Filters
-        // =====================================
         filters.game = document.getElementById('gameFilter')?.value || '';
         filters.element = document.getElementById('elementFilter')?.value || '';
         filters.quality = document.getElementById('qualityFilter')?.value || '';
+        filters.gender = document.getElementById('genderFilter')?.value || '';
         filters.keyword = document.getElementById('searchInput')?.value || '';
         filters.sort = document.getElementById('sortSelect')?.value || 'az';
     }
@@ -205,12 +205,31 @@ function applyFiltersToPage(filters, page) {
         const el = document.getElementById('elementFilter');
         const region = document.getElementById('regionFilter');
         const quality = document.getElementById('qualityFilter');
+        const gender = document.getElementById('genderFilter');
         const search = document.getElementById('searchInput');
         const sort = document.getElementById('sortSelect');
 
         if (el && filters.element) el.value = filters.element;
         if (region && filters.region) region.value = filters.region;
         if (quality && filters.quality) quality.value = filters.quality;
+        if (gender && filters.gender) gender.value = filters.gender;
+        if (search && filters.keyword) search.value = filters.keyword;
+        if (sort && filters.sort) sort.value = filters.sort;
+
+        if (typeof applyToolbar === 'function') applyToolbar();
+
+    } else if (page === 'hsr') {
+        const combatType = document.getElementById('combatTypeFilter');
+        const path = document.getElementById('pathFilter');
+        const rarity = document.getElementById('rarityFilter');
+        const gender = document.getElementById('genderFilter');
+        const search = document.getElementById('searchInput');
+        const sort = document.getElementById('sortSelect');
+
+        if (combatType && filters.combatType) combatType.value = filters.combatType;
+        if (path && filters.path) path.value = filters.path;
+        if (rarity && filters.rarity) rarity.value = filters.rarity;
+        if (gender && filters.gender) gender.value = filters.gender;
         if (search && filters.keyword) search.value = filters.keyword;
         if (sort && filters.sort) sort.value = filters.sort;
 
@@ -220,30 +239,31 @@ function applyFiltersToPage(filters, page) {
         const attr = document.getElementById('attributeFilter');
         const faction = document.getElementById('factionFilter');
         const rank = document.getElementById('rankFilter');
+        const gender = document.getElementById('genderFilter');
         const search = document.getElementById('searchInput');
         const sort = document.getElementById('sortSelect');
 
         if (attr && filters.attribute) attr.value = filters.attribute;
         if (faction && filters.faction) faction.value = filters.faction;
         if (rank && filters.rank) rank.value = filters.rank;
+        if (gender && filters.gender) gender.value = filters.gender;
         if (search && filters.keyword) search.value = filters.keyword;
         if (sort && filters.sort) sort.value = filters.sort;
 
         if (typeof applyToolbar === 'function') applyToolbar();
 
     } else if (page === 'collection') {
-        // =====================================
-        // Apply Collection Filters
-        // =====================================
         const game = document.getElementById('gameFilter');
         const el = document.getElementById('elementFilter');
         const quality = document.getElementById('qualityFilter');
+        const gender = document.getElementById('genderFilter');
         const search = document.getElementById('searchInput');
         const sort = document.getElementById('sortSelect');
 
         if (game && filters.game) game.value = filters.game;
         if (el && filters.element) el.value = filters.element;
         if (quality && filters.quality) quality.value = filters.quality;
+        if (gender && filters.gender) gender.value = filters.gender;
         if (search && filters.keyword) search.value = filters.keyword;
         if (sort && filters.sort) sort.value = filters.sort;
 

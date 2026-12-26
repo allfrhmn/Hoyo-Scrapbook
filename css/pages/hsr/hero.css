@@ -1,0 +1,492 @@
+/* =====================================
+   Hero Section - HSR
+===================================== */
+
+.hero-section {
+
+    padding-block: 5rem 4rem;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        180deg,
+        transparent 0%,
+        rgba(192, 132, 252, 0.05) 100%
+    );
+
+}
+
+/* Background within HSR vibes */
+.hero-section::before {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(circle at 70% 20%,
+            rgba(192, 132, 252, 0.12),
+            transparent 45%),
+        radial-gradient(circle at 30% 80%,
+            rgba(129, 140, 248, 0.08),
+            transparent 40%);
+
+    pointer-events: none;
+
+}
+
+/* =====================================
+   Hero Content
+===================================== */
+
+.hero-content {
+
+    position: relative;
+
+    z-index: 1;
+
+    display: grid;
+
+    grid-template-columns: minmax(0, 1fr) minmax(320px, 0.8fr);
+
+    align-items: center;
+
+    gap: 4rem;
+
+    min-height: 460px;
+
+}
+
+/* =====================================
+   Hero Text
+===================================== */
+
+.hero-text {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 1.25rem;
+
+}
+
+/* =====================================
+   Eyebrow
+===================================== */
+
+.hero-eyebrow {
+
+    margin: 0;
+
+    font-size: 0.8rem;
+
+    font-weight: 700;
+
+    letter-spacing: 0.14em;
+
+    text-transform: uppercase;
+
+    color: var(--hsr-primary);
+
+}
+
+/* =====================================
+   Title
+===================================== */
+
+.hero-title {
+
+    margin: 0;
+
+    max-width: 700px;
+
+    font-size: clamp(2.75rem, 6vw, 4.75rem);
+
+    font-weight: 800;
+
+    line-height: 1.02;
+
+    letter-spacing: -0.035em;
+
+    font-family: var(--font-display);
+
+    background: linear-gradient(
+        135deg,
+        var(--color-text) 30%,
+        var(--hsr-primary) 60%,
+        var(--hsr-accent) 100%
+    );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+
+    background-clip: text;
+
+}
+
+/* =====================================
+   Description
+===================================== */
+
+.hero-description {
+
+    margin: 0;
+
+    max-width: 540px;
+
+    font-size: 1.05rem;
+
+    line-height: 1.7;
+
+    color: var(--color-text-muted);
+
+}
+
+/* =====================================
+   Hero Actions
+===================================== */
+
+.hero-actions {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 1rem;
+
+    margin-top: 0.5rem;
+
+    flex-wrap: wrap;
+
+}
+
+/* =====================================
+   Hero Media
+===================================== */
+
+.hero-media {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-height: 420px;
+
+}
+
+/* =====================================
+   Hero Media Card
+===================================== */
+
+.hero-media-card {
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: flex-end;
+
+    width: min(100%, 390px);
+
+    min-height: 390px;
+
+    padding: 2rem;
+
+    overflow: hidden;
+
+    border: 1px solid rgba(192, 132, 252, 0.25);
+
+    border-radius: var(--radius-lg);
+
+    background:
+
+        radial-gradient(
+            circle at 70% 25%,
+            rgba(192, 132, 252, 0.15),
+            transparent 35%
+        ),
+
+        var(--glass-background);
+
+    backdrop-filter: var(--glass-backdrop);
+
+    -webkit-backdrop-filter: var(--glass-backdrop);
+
+    box-shadow: var(--shadow-card);
+
+    transition: all var(--transition-normal) ease;
+
+}
+
+.hero-media-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: rgba(192, 132, 252, 0.40);
+
+    box-shadow: var(--hsr-glow);
+
+}
+
+/* =====================================
+   Decorative Circles
+===================================== */
+
+.hero-media-card::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+
+    height: 220px;
+
+    top: -70px;
+
+    right: -50px;
+
+    border: 1px solid rgba(192, 132, 252, 0.20);
+
+    border-radius: 50%;
+
+}
+
+.hero-media-card::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 140px;
+
+    height: 140px;
+
+    top: -30px;
+
+    right: 15px;
+
+    border: 1px solid rgba(192, 132, 252, 0.12);
+
+    border-radius: 50%;
+
+}
+
+/* =====================================
+   Media Label
+===================================== */
+
+.hero-media-label {
+
+    position: relative;
+
+    z-index: 1;
+
+    margin-bottom: 0.75rem;
+
+    font-size: 0.75rem;
+
+    font-weight: 700;
+
+    letter-spacing: 0.14em;
+
+    text-transform: uppercase;
+
+    color: var(--hsr-primary);
+
+}
+
+/* =====================================
+   Media Title
+===================================== */
+
+.hero-media-title {
+
+    position: relative;
+
+    z-index: 1;
+
+    font-family: var(--font-display);
+
+    font-size: 1.8rem;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+    color: var(--color-text);
+
+}
+
+/* =====================================
+   Media Subtitle
+===================================== */
+
+.hero-media-subtitle {
+
+    position: relative;
+
+    z-index: 1;
+
+    max-width: 280px;
+
+    margin-top: 0.75rem;
+
+    font-size: 0.85rem;
+
+    line-height: 1.6;
+
+    color: var(--color-text-muted);
+
+}
+
+/* =====================================
+   Responsive
+===================================== */
+
+@media screen and (max-width: 1024px) {
+
+    .hero-content {
+
+        grid-template-columns: 1fr;
+
+        gap: 3rem;
+
+        min-height: auto;
+
+    }
+
+    .hero-text {
+
+        align-items: center;
+
+        text-align: center;
+
+    }
+
+    .hero-description {
+
+        max-width: 100%;
+
+    }
+
+    .hero-actions {
+
+        justify-content: center;
+
+    }
+
+    .hero-media {
+
+        min-height: 320px;
+
+    }
+
+    .hero-media-card {
+
+        min-height: 320px;
+
+        max-width: 340px;
+
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    .hero-section {
+
+        padding-block: 3.5rem 3rem;
+
+    }
+
+    .hero-title {
+
+        font-size: clamp(2.4rem, 8vw, 3.5rem);
+
+    }
+
+    .hero-description {
+
+        font-size: 0.95rem;
+
+    }
+
+    .hero-media-card {
+
+        min-height: 280px;
+
+        padding: 1.5rem;
+
+        max-width: 300px;
+
+    }
+
+    .hero-media-title {
+
+        font-size: 1.4rem;
+
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+
+    .hero-section {
+
+        padding-block: 2.5rem 2rem;
+
+    }
+
+    .hero-title {
+
+        font-size: 2rem;
+
+    }
+
+    .hero-actions {
+
+        flex-direction: column;
+
+        width: 100%;
+
+    }
+
+    .hero-actions .btn {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+    .hero-media-card {
+
+        min-height: 220px;
+
+        padding: 1.25rem;
+
+        max-width: 100%;
+
+    }
+
+    .hero-media-card::before,
+    .hero-media-card::after {
+
+        display: none;
+
+    }
+
+}
